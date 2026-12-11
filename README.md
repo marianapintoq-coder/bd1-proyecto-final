@@ -35,7 +35,7 @@ CONTRIBUCIONES.md  -> registro de aportes de cada integrante
 
 ## Requisitos
 
-- SGBD: _(nombre y versión, p. ej. PostgreSQL 16 / MySQL 8 / SQL Server 2022)_
+- SGBD principal: **MySQL 8.0** (los scripts deben correr ahí; PostgreSQL como alternativa)
 - Otros: _(Python 3.x + pandas, si se usa para la limpieza)_
 
 ## Reconstruir la base desde cero
@@ -52,8 +52,8 @@ Ejecutar los scripts **en este orden**:
 
 ## Fuente de datos
 
-- Nombre: _(pendiente)_
-- Enlace: _(pendiente)_
+- Nombre: **Superstore Dataset** (9.994 filas, 21 columnas, ventas de una tienda de EE. UU.)
+- Enlace: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 - Fecha de consulta: _(pendiente)_
 - Licencia: _(pendiente)_
 
