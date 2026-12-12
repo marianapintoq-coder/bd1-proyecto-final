@@ -52,10 +52,10 @@ Ejecutar los scripts **en este orden**:
 
 ## Fuente de datos
 
-- Nombre: **Superstore Dataset** (9.994 filas, 21 columnas, ventas de una tienda de EE. UU.)
-- Enlace: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
-- Fecha de consulta: _(pendiente)_
-- Licencia: _(pendiente)_
+- Nombre: **Trámites del portal único de trámites de Bolivia (gob.bo)**. 1.315 trámites de 125 instituciones, 26 columnas (archivo `gobbo_tramites_pre.csv`)
+- Enlace: https://huggingface.co/datasets/strymsg/gob.bo (datos originales del portal https://www.gob.bo)
+- Fecha de consulta: 12/12/2026
+- Licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
 
 ## Reglas del equipo
 

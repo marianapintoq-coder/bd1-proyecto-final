@@ -1,119 +1,155 @@
-# Diccionario de datos – Superstore (Integrante 2: Mariana Pinto)
+# Diccionario de datos – Trámites gob.bo
 
-Motor: **MySQL 8.0**, motor de tablas InnoDB, `utf8mb4`.
-Convenciones: nombres en `snake_case` y en español; `PK` = clave primaria, `FK` = clave foránea, `UQ` = único, `AI` = AUTO_INCREMENT.
+Motor: **MySQL 8.0**, InnoDB, `utf8mb4`.
+Convenciones: `snake_case` en español. PK = clave primaria, FK = clave foránea, UQ = único, AI = AUTO_INCREMENT.
 
 **Claves naturales vs. sustitutas**
-- **Naturales**: `cliente.cliente_id` (`CG-12520`), `pedido.pedido_id` (`CA-2016-152156`) y `codigo_postal.codigo_postal`. Son estables, únicas en la fuente y conocidas por el negocio, así que la carga y las consultas de los ejercicios son más simples.
-- **Sustitutas (INT AI)**: los catálogos y `producto`. En los catálogos, el nombre puede cambiar de escritura. En `producto`, el código de la fuente puede repetirse con nombres distintos (ver normalización, sección 4).
-- `detalle_pedido.detalle_id` reutiliza el `row_id` original para mantener la trazabilidad con la fuente.
+- **Natural:** `tramite.tramite_id`, que es el número del trámite en el portal (`/tramite/851` → 851). Es estable, único y permite reconstruir la URL.
+- **Sustitutas (AI):** el resto. Los nombres, direcciones y textos de requisitos son largos y pueden corregirse; usarlos como PK haría pesadas las FK.
+- `requisito` y `norma` tienen textos de hasta 1.709 y 752 caracteres. MySQL no permite UNIQUE directo sobre textos tan largos, así que se usa una **columna generada** con su hash SHA-256 y se le pone UNIQUE.
 
 ---
-
-## pais
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| pais_id | Identificador del país | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Nombre del país | VARCHAR(60) | No | UQ | — |
-
-## region
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| region_id | Identificador de la región | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Región comercial (East, West, Central, South) | VARCHAR(30) | No | UQ | — |
-
-## estado
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| estado_id | Identificador del estado | SMALLINT UNSIGNED | No | PK | AI |
-| nombre | Nombre del estado (p. ej. Texas) | VARCHAR(60) | No | UQ | — |
-| region_id | Región a la que pertenece | TINYINT UNSIGNED | No | FK → region | ON UPDATE CASCADE, ON DELETE RESTRICT |
-| pais_id | País al que pertenece | TINYINT UNSIGNED | No | FK → pais | ON DELETE RESTRICT |
-
-## ciudad
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| ciudad_id | Identificador de la ciudad | INT UNSIGNED | No | PK | AI |
-| nombre | Nombre de la ciudad | VARCHAR(80) | No | — | UQ(nombre, estado_id) |
-| estado_id | Estado al que pertenece | SMALLINT UNSIGNED | No | FK → estado | ON DELETE RESTRICT |
-
-## codigo_postal
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| codigo_postal | Código postal de 5 dígitos, con ceros a la izquierda | CHAR(5) | No | PK | CHECK (codigo_postal REGEXP '^[0-9]{5}$') |
-| ciudad_id | Ciudad del código postal | INT UNSIGNED | No | FK → ciudad | ON DELETE RESTRICT |
-
-## segmento
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| segmento_id | Identificador del segmento | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Tipo de cliente (Consumer, Corporate, Home Office) | VARCHAR(30) | No | UQ | — |
-
-## cliente
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| cliente_id | Código del cliente en la fuente (p. ej. CG-12520) | VARCHAR(10) | No | PK | — |
-| nombre | Nombre completo del cliente | VARCHAR(100) | No | — | — |
-| segmento_id | Segmento del cliente | TINYINT UNSIGNED | No | FK → segmento | ON DELETE RESTRICT |
-
-## modo_envio
-| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
-|---|---|---|---|---|---|
-| modo_envio_id | Identificador del modo de envío | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Modo (Same Day, First Class, Second Class, Standard Class) | VARCHAR(30) | No | UQ | — |
 
 ## categoria
 | Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
 |---|---|---|---|---|---|
-| categoria_id | Identificador de la categoría | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Categoría (Furniture, Office Supplies, Technology) | VARCHAR(40) | No | UQ | — |
+| categoria_id | Identificador | TINYINT UNSIGNED | No | PK | AI |
+| nombre | Categoría del trámite (Educación, Salud, Justicia…; 11 valores) | VARCHAR(40) | No | UQ | — |
 
-## subcategoria
+## institucion
 | Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
 |---|---|---|---|---|---|
-| subcategoria_id | Identificador de la subcategoría | TINYINT UNSIGNED | No | PK | AI |
-| nombre | Subcategoría (p. ej. Chairs, Phones) | VARCHAR(40) | No | UQ | — |
-| categoria_id | Categoría a la que pertenece | TINYINT UNSIGNED | No | FK → categoria | ON DELETE RESTRICT |
+| institucion_id | Identificador | SMALLINT UNSIGNED | No | PK | AI |
+| nombre | Nombre de la institución sin la sigla | VARCHAR(120) | No | UQ | — |
+| sigla | Sigla (SIN, SEGIP, UMSS…) | VARCHAR(30) | Sí | — | 24 instituciones no tienen sigla |
+| correo | Correo de contacto institucional | VARCHAR(120) | No | — | CHECK (correo LIKE '%_@_%._%') |
+| sitio_web | Página web | VARCHAR(200) | Sí | — | — |
 
-## producto
+## unidad_tiempo
 | Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
 |---|---|---|---|---|---|
-| producto_id | Identificador interno del producto | INT UNSIGNED | No | PK | AI |
-| codigo | Código del producto en la fuente (p. ej. FUR-BO-10001798) | VARCHAR(20) | No | — | UQ(codigo, nombre) |
-| nombre | Nombre del producto | VARCHAR(255) | No | — | — |
-| subcategoria_id | Subcategoría del producto | TINYINT UNSIGNED | No | FK → subcategoria | ON DELETE RESTRICT |
+| unidad_tiempo_id | Identificador | TINYINT UNSIGNED | No | PK | AI |
+| nombre | minuto, hora, día, mes | VARCHAR(10) | No | UQ | — |
+| equivalente_minutos | Minutos que equivale una unidad (1, 60, 1440, 43200) | INT UNSIGNED | No | — | CHECK (equivalente_minutos > 0) |
 
-## pedido
+## tramite
 | Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
 |---|---|---|---|---|---|
-| pedido_id | Código del pedido en la fuente (p. ej. CA-2016-152156) | VARCHAR(20) | No | PK | — |
-| fecha_pedido | Fecha en que se hizo el pedido | DATE | No | — | — |
-| fecha_envio | Fecha en que se envió | DATE | No | — | CHECK (fecha_envio >= fecha_pedido) |
-| modo_envio_id | Modo de envío elegido | TINYINT UNSIGNED | No | FK → modo_envio | ON DELETE RESTRICT |
-| cliente_id | Cliente que hizo el pedido | VARCHAR(10) | No | FK → cliente | ON DELETE RESTRICT |
-| codigo_postal | Dirección de entrega (código postal) | CHAR(5) | No | FK → codigo_postal | ON DELETE RESTRICT |
+| tramite_id | Número del trámite en gob.bo | INT UNSIGNED | No | PK | — |
+| titulo | Nombre del trámite | VARCHAR(255) | No | UQ | — |
+| descripcion | Para qué sirve | TEXT | Sí | — | 63 nulos en la fuente |
+| procedimiento | Pasos a seguir | TEXT | Sí | — | — |
+| observaciones | Notas adicionales | TEXT | Sí | — | — |
+| es_presencial | Se hace en oficina | BOOLEAN | No | — | DEFAULT 0 |
+| es_en_linea | Se hace por internet | BOOLEAN | No | — | DEFAULT 0; CHECK (es_presencial = 1 OR es_en_linea = 1) |
+| duracion_cantidad | Tiempo estimado (número) | SMALLINT UNSIGNED | Sí | — | CHECK (duracion_cantidad > 0) |
+| unidad_tiempo_id | Unidad de la duración | TINYINT UNSIGNED | Sí | FK → unidad_tiempo | CHECK ((duracion_cantidad IS NULL) = (unidad_tiempo_id IS NULL)) |
+| calificacion | Calificación promedio de usuarios (0 = sin calificar) | TINYINT UNSIGNED | No | — | DEFAULT 0, CHECK (calificacion BETWEEN 0 AND 5) |
+| fecha_actualizacion | Última actualización en el portal | DATETIME | Sí | — | Fuente: `DD-MM-AAAA hh:mm` → `STR_TO_DATE(x, '%d-%m-%Y %H:%i')` |
+| institucion_id | Institución responsable | SMALLINT UNSIGNED | No | FK → institucion | ON DELETE RESTRICT |
+| categoria_id | Categoría | TINYINT UNSIGNED | No | FK → categoria | ON DELETE RESTRICT |
 
-## detalle_pedido
+> Una FK que tiene acción `CASCADE` o `SET NULL` no puede usarse dentro de un CHECK en MySQL. Por eso `unidad_tiempo_id` usa `ON DELETE RESTRICT`.
+
+## requisito
 | Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
 |---|---|---|---|---|---|
-| detalle_id | Línea del pedido; conserva el `row_id` de la fuente | INT UNSIGNED | No | PK | — |
-| pedido_id | Pedido al que pertenece la línea | VARCHAR(20) | No | FK → pedido | ON DELETE CASCADE |
-| producto_id | Producto vendido | INT UNSIGNED | No | FK → producto | ON DELETE RESTRICT |
-| cantidad | Unidades vendidas | SMALLINT UNSIGNED | No | — | CHECK (cantidad > 0) |
-| descuento | Descuento aplicado (0 = sin descuento, 0.20 = 20 %) | DECIMAL(4,2) | No | — | DEFAULT 0, CHECK (descuento BETWEEN 0 AND 1) |
-| venta | Importe de la línea en USD | DECIMAL(12,4) | No | — | CHECK (venta >= 0) |
-| ganancia | Ganancia (o pérdida, si es negativa) en USD | DECIMAL(12,4) | No | — | Puede ser negativa |
-| — | — | — | — | — | UQ(pedido_id, producto_id) si Q1 = 0 |
+| requisito_id | Identificador | INT UNSIGNED | No | PK | AI |
+| descripcion | Texto limpio del requisito (sin numeración ni puntuación final) | TEXT | No | — | — |
+| descripcion_hash | Hash para evitar requisitos duplicados | CHAR(64) | No | UQ | `GENERATED ALWAYS AS (SHA2(descripcion, 256)) STORED` |
 
-> `ON DELETE CASCADE` solo en `detalle_pedido.pedido_id`: si se anula un pedido, sus líneas no tienen sentido sin él. En las demás FK se usa `RESTRICT` para no perder clientes, productos ni ubicaciones por accidente.
+## tramite_requisito (asociativa N:M)
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| tramite_id | Trámite | INT UNSIGNED | No | PK, FK → tramite | ON DELETE CASCADE |
+| requisito_id | Requisito | INT UNSIGNED | No | PK, FK → requisito | ON DELETE RESTRICT |
+| orden | Posición del requisito en la lista | SMALLINT UNSIGNED | No | — | CHECK (orden > 0) |
+
+> Si un mismo requisito aparece dos veces en un trámite, se carga una sola vez (se documenta).
+
+## oficina
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| oficina_id | Identificador | INT UNSIGNED | No | PK | AI |
+| institucion_id | Institución dueña de la oficina | SMALLINT UNSIGNED | No | FK → institucion | ON DELETE RESTRICT |
+| direccion | Dirección física | VARCHAR(400) | No | — | UQ(institucion_id, direccion) |
+| telefono | Teléfono(s) de la oficina | VARCHAR(100) | Sí | — | — |
+
+## horario
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| horario_id | Identificador | INT UNSIGNED | No | PK | AI |
+| oficina_id | Oficina | INT UNSIGNED | No | FK → oficina | ON DELETE CASCADE |
+| hora_inicio | Inicio del turno | TIME | No | — | UQ(oficina_id, hora_inicio) |
+| hora_fin | Fin del turno | TIME | No | — | CHECK (hora_fin > hora_inicio) |
+
+## tramite_oficina (asociativa N:M)
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| tramite_id | Trámite | INT UNSIGNED | No | PK, FK → tramite | ON DELETE CASCADE |
+| oficina_id | Oficina donde se atiende | INT UNSIGNED | No | PK, FK → oficina | ON DELETE CASCADE |
+
+## forma_pago
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| forma_pago_id | Identificador | TINYINT UNSIGNED | No | PK | AI |
+| nombre | EFECTIVO, DEPOSITO, CPT (Comprobante de Pago de Trámite) | VARCHAR(20) | No | UQ | — |
+
+## moneda
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| moneda_id | Identificador | TINYINT UNSIGNED | No | PK | AI |
+| codigo | BS, UFV, SUS | VARCHAR(5) | No | UQ | — |
+| nombre | Bolivianos, Unidades de Fomento de Vivienda, Dólares | VARCHAR(50) | No | — | — |
+
+## banco
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| banco_id | Identificador | TINYINT UNSIGNED | No | PK | AI |
+| nombre | Nombre del banco (en la fuente: Banco Unión) | VARCHAR(60) | No | UQ | — |
+
+## cuenta_bancaria
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| cuenta_id | Identificador | SMALLINT UNSIGNED | No | PK | AI |
+| numero | Número de cuenta limpio (sin espacios ni texto) | VARCHAR(20) | No | UQ | CHECK (numero REGEXP '^[0-9-]+$') |
+| banco_id | Banco | TINYINT UNSIGNED | No | FK → banco | ON DELETE RESTRICT |
+
+> Son cuentas **institucionales** publicadas en el portal, no datos personales.
+
+## costo
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| costo_id | Identificador | INT UNSIGNED | No | PK | AI |
+| tramite_id | Trámite al que corresponde | INT UNSIGNED | No | FK → tramite | ON DELETE CASCADE |
+| concepto | Concepto de pago (arancel, legalización…) | VARCHAR(400) | No | — | — |
+| monto | Importe | DECIMAL(12,2) | Sí | — | CHECK (monto >= 0); 116 costos sin monto en la fuente |
+| moneda_id | Moneda del monto | TINYINT UNSIGNED | Sí | FK → moneda | ON DELETE RESTRICT; CHECK ((monto IS NULL) = (moneda_id IS NULL)) |
+| forma_pago_id | Forma de pago | TINYINT UNSIGNED | No | FK → forma_pago | ON DELETE RESTRICT |
+| cuenta_id | Cuenta de depósito (si aplica) | SMALLINT UNSIGNED | Sí | FK → cuenta_bancaria | ON DELETE RESTRICT |
+
+## norma
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| norma_id | Identificador | INT UNSIGNED | No | PK | AI |
+| descripcion | Ley, decreto o resolución que respalda el trámite | TEXT | No | — | — |
+| descripcion_hash | Hash para evitar duplicados | CHAR(64) | No | UQ | `GENERATED ALWAYS AS (SHA2(descripcion, 256)) STORED` |
+
+## tramite_norma (asociativa N:M)
+| Columna | Descripción | Tipo | Nulo | Clave | Restricciones |
+|---|---|---|---|---|---|
+| tramite_id | Trámite | INT UNSIGNED | No | PK, FK → tramite | ON DELETE CASCADE |
+| norma_id | Norma | INT UNSIGNED | No | PK, FK → norma | ON DELETE RESTRICT |
 
 ---
 
-## Orden de creación y carga (respeta las dependencias)
+## Orden de creación y carga
 
-1. `pais`, `region`, `segmento`, `modo_envio`, `categoria`
-2. `estado`, `subcategoria`
-3. `ciudad`, `cliente`, `producto`
-4. `codigo_postal`
-5. `pedido`
-6. `detalle_pedido`
+1. `categoria`, `institucion`, `unidad_tiempo`, `forma_pago`, `moneda`, `banco`, `requisito`, `norma`
+2. `tramite`, `oficina`, `cuenta_bancaria`
+3. `horario`, `tramite_requisito`, `tramite_oficina`, `tramite_norma`, `costo`
+
+## Uso de ON DELETE
+
+- **CASCADE** en las tablas que dependen de un trámite (requisitos, oficinas, normas y costos del trámite) y en `horario`: si se borra el trámite o la oficina, esas filas ya no tienen sentido.
+- **RESTRICT** en los catálogos e instituciones: no se puede borrar una institución, categoría o cuenta que esté en uso.

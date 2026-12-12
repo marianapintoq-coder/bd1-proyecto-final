@@ -1,89 +1,118 @@
-# DER y notación Barker – Superstore
+# DER y notación Barker – Trámites gob.bo
 
-## 1. DER (se ve como diagrama directamente en GitHub)
+## 1. DER (GitHub lo muestra como diagrama)
 
 ```mermaid
 erDiagram
-    PAIS ||--o{ ESTADO : "contiene"
-    REGION ||--o{ ESTADO : "agrupa"
-    ESTADO ||--o{ CIUDAD : "tiene"
-    CIUDAD ||--|{ CODIGO_POSTAL : "tiene"
-    CODIGO_POSTAL ||--o{ PEDIDO : "es destino de"
-    SEGMENTO ||--o{ CLIENTE : "clasifica"
-    CLIENTE ||--o{ PEDIDO : "realiza"
-    MODO_ENVIO ||--o{ PEDIDO : "se usa en"
-    CATEGORIA ||--|{ SUBCATEGORIA : "se divide en"
-    SUBCATEGORIA ||--o{ PRODUCTO : "agrupa"
-    PEDIDO ||--|{ DETALLE_PEDIDO : "contiene"
-    PRODUCTO ||--o{ DETALLE_PEDIDO : "aparece en"
+    CATEGORIA ||--o{ TRAMITE : "clasifica"
+    INSTITUCION ||--o{ TRAMITE : "ofrece"
+    UNIDAD_TIEMPO |o--o{ TRAMITE : "mide la duración de"
+    INSTITUCION ||--o{ OFICINA : "tiene"
+    OFICINA ||--o{ HORARIO : "atiende en"
+    TRAMITE ||--o{ TRAMITE_OFICINA : "se atiende en"
+    OFICINA ||--o{ TRAMITE_OFICINA : "atiende"
+    TRAMITE ||--o{ TRAMITE_REQUISITO : "exige"
+    REQUISITO ||--o{ TRAMITE_REQUISITO : "es exigido en"
+    TRAMITE ||--o{ TRAMITE_NORMA : "se respalda en"
+    NORMA ||--o{ TRAMITE_NORMA : "respalda"
+    TRAMITE ||--o{ COSTO : "tiene"
+    FORMA_PAGO ||--o{ COSTO : "se paga con"
+    MONEDA |o--o{ COSTO : "expresa"
+    CUENTA_BANCARIA |o--o{ COSTO : "recibe"
+    BANCO ||--o{ CUENTA_BANCARIA : "administra"
 
-    PAIS {
-        tinyint pais_id PK
-        varchar nombre UK
-    }
-    REGION {
-        tinyint region_id PK
-        varchar nombre UK
-    }
-    ESTADO {
-        smallint estado_id PK
-        varchar nombre UK
-        tinyint region_id FK
-        tinyint pais_id FK
-    }
-    CIUDAD {
-        int ciudad_id PK
-        varchar nombre
-        smallint estado_id FK
-    }
-    CODIGO_POSTAL {
-        char codigo_postal PK
-        int ciudad_id FK
-    }
-    SEGMENTO {
-        tinyint segmento_id PK
-        varchar nombre UK
-    }
-    CLIENTE {
-        varchar cliente_id PK
-        varchar nombre
-        tinyint segmento_id FK
-    }
-    MODO_ENVIO {
-        tinyint modo_envio_id PK
-        varchar nombre UK
-    }
     CATEGORIA {
         tinyint categoria_id PK
         varchar nombre UK
     }
-    SUBCATEGORIA {
-        tinyint subcategoria_id PK
+    INSTITUCION {
+        smallint institucion_id PK
         varchar nombre UK
+        varchar sigla
+        varchar correo
+        varchar sitio_web
+    }
+    UNIDAD_TIEMPO {
+        tinyint unidad_tiempo_id PK
+        varchar nombre UK
+        int equivalente_minutos
+    }
+    TRAMITE {
+        int tramite_id PK
+        varchar titulo UK
+        text descripcion
+        text procedimiento
+        text observaciones
+        boolean es_presencial
+        boolean es_en_linea
+        smallint duracion_cantidad
+        tinyint unidad_tiempo_id FK
+        tinyint calificacion
+        datetime fecha_actualizacion
+        smallint institucion_id FK
         tinyint categoria_id FK
     }
-    PRODUCTO {
-        int producto_id PK
-        varchar codigo
+    REQUISITO {
+        int requisito_id PK
+        text descripcion
+        char descripcion_hash UK
+    }
+    TRAMITE_REQUISITO {
+        int tramite_id PK, FK
+        int requisito_id PK, FK
+        smallint orden
+    }
+    OFICINA {
+        int oficina_id PK
+        smallint institucion_id FK
+        varchar direccion
+        varchar telefono
+    }
+    HORARIO {
+        int horario_id PK
+        int oficina_id FK
+        time hora_inicio
+        time hora_fin
+    }
+    TRAMITE_OFICINA {
+        int tramite_id PK, FK
+        int oficina_id PK, FK
+    }
+    FORMA_PAGO {
+        tinyint forma_pago_id PK
+        varchar nombre UK
+    }
+    MONEDA {
+        tinyint moneda_id PK
+        varchar codigo UK
         varchar nombre
-        tinyint subcategoria_id FK
     }
-    PEDIDO {
-        varchar pedido_id PK
-        date fecha_pedido
-        date fecha_envio
-        tinyint modo_envio_id FK
-        varchar cliente_id FK
-        char codigo_postal FK
+    BANCO {
+        tinyint banco_id PK
+        varchar nombre UK
     }
-    DETALLE_PEDIDO {
-        int detalle_id PK
-        varchar pedido_id FK
-        int producto_id FK
-        smallint cantidad
-        decimal descuento
-        decimal venta
-        decimal ganancia
+    CUENTA_BANCARIA {
+        smallint cuenta_id PK
+        varchar numero UK
+        tinyint banco_id FK
+    }
+    COSTO {
+        int costo_id PK
+        int tramite_id FK
+        varchar concepto
+        decimal monto
+        tinyint moneda_id FK
+        tinyint forma_pago_id FK
+        smallint cuenta_id FK
+    }
+    NORMA {
+        int norma_id PK
+        text descripcion
+        char descripcion_hash UK
+    }
+    TRAMITE_NORMA {
+        int tramite_id PK, FK
+        int norma_id PK, FK
     }
 ```
 
@@ -91,49 +120,48 @@ erDiagram
 
 | Relación | Cardinalidad | Participación | Regla de negocio |
 |---|---|---|---|
-| Región – Estado | 1 : N | Estado **obligatorio** en una región; región puede no tener estados aún | Cada estado pertenece a exactamente una región comercial. |
-| País – Estado | 1 : N | Estado obligatorio en un país | Todos los estados son de EE. UU. |
-| Estado – Ciudad | 1 : N | Ciudad obligatoria en un estado | Una ciudad se identifica por nombre + estado. |
-| Ciudad – Código postal | 1 : N | Ciudad tiene al menos un CP; CP obligatorio en una ciudad | Una ciudad grande puede tener varios códigos postales. |
-| Código postal – Pedido | 1 : N | Pedido obligatorio con un CP; CP puede no tener pedidos | El pedido se entrega en una dirección. |
-| Segmento – Cliente | 1 : N | Cliente obligatorio en un segmento | Consumer, Corporate o Home Office. |
-| Cliente – Pedido | 1 : N | Pedido obligatorio con un cliente; cliente puede no tener pedidos (cliente nuevo) | Un cliente hace muchos pedidos. |
-| Modo de envío – Pedido | 1 : N | Pedido obligatorio con un modo | Cada pedido se envía con un solo modo. |
-| Categoría – Subcategoría | 1 : N | Subcategoría obligatoria en una categoría | 3 categorías, 17 subcategorías. |
-| Subcategoría – Producto | 1 : N | Producto obligatorio en una subcategoría | — |
-| **Pedido – Producto** | **N : M** | Pedido con al menos un producto; producto puede no venderse | Se resuelve con la entidad asociativa **DETALLE_PEDIDO**, que guarda cantidad, descuento, venta y ganancia. |
+| Categoría – Trámite | 1 : N | Trámite **obligatorio** en una categoría; categoría puede no tener trámites | Cada trámite pertenece a una sola categoría (Educación, Salud…). |
+| Institución – Trámite | 1 : N | Trámite obligatorio en una institución; institución puede no tener trámites | Cada trámite lo ofrece una sola institución. |
+| Unidad de tiempo – Trámite | 1 : N | **Opcional** en ambos lados (472 trámites no tienen duración) | La duración se expresa en minutos, horas, días o meses. |
+| Institución – Oficina | 1 : N | Oficina obligatoria en una institución | Una institución puede tener varias oficinas (p. ej. en cada departamento). |
+| Oficina – Horario | 1 : N | Horario obligatorio en una oficina; oficina puede no tener horario registrado | Una oficina puede tener turno mañana y turno tarde. |
+| **Trámite – Oficina** | **N : M** | Opcional en ambos lados (los trámites en línea pueden no tener oficina) | Entidad asociativa **TRAMITE_OFICINA**. |
+| **Trámite – Requisito** | **N : M** | Opcional para el trámite; requisito con al menos un trámite | Entidad asociativa **TRAMITE_REQUISITO** (guarda el orden). |
+| **Trámite – Norma** | **N : M** | Opcional para el trámite; norma con al menos un trámite | Entidad asociativa **TRAMITE_NORMA**. |
+| Trámite – Costo | 1 : N | Costo obligatorio en un trámite; trámite puede ser gratuito (sin costos) | Un trámite puede tener varios conceptos de pago. |
+| Forma de pago – Costo | 1 : N | Costo obligatorio con una forma de pago | Efectivo, depósito o CPT. |
+| Moneda – Costo | 1 : N | Opcional (costo sin monto) | Bs, UFV o $us. |
+| Cuenta bancaria – Costo | 1 : N | Opcional (pago en efectivo o CPT no usa cuenta) | Una cuenta puede recibir pagos de varios trámites e incluso de varias instituciones. |
+| Banco – Cuenta bancaria | 1 : N | Cuenta obligatoria en un banco | — |
 
 ## 3. Cómo dibujar el diagrama Barker
 
-Herramienta recomendada: **Oracle SQL Developer Data Modeler** (gratis, tiene Barker nativo) o **draw.io** (app.diagrams.net) con formas de "Entity Relation".
+Herramienta: **Oracle SQL Developer Data Modeler** (Barker nativo, gratis) o **draw.io** (https://app.diagrams.net).
 
-Reglas de la notación Barker para este modelo:
+Reglas de la notación:
+1. **Entidades:** caja con esquinas redondeadas, nombre en **singular y MAYÚSCULAS**.
+2. **Atributos** dentro de la caja: `#` identificador único, `*` obligatorio, `o` opcional.
+   Ejemplo TRAMITE: `# tramite_id`, `* titulo`, `o descripcion`, `* es_presencial`, `o duracion_cantidad`, `* calificacion`.
+3. **Relaciones:**
+   - Pata de gallo en el lado **"muchos"**.
+   - Línea **continua** en el lado obligatorio ("debe") y **punteada** en el opcional ("puede").
+4. **N:M:** en Barker se dibujan con la entidad de intersección. TRAMITE_REQUISITO, TRAMITE_OFICINA y TRAMITE_NORMA tienen **relaciones identificadoras** (barra que cruza la línea) hacia sus dos entidades, porque su UID está formado por las dos FK.
+5. **COSTO** tiene su propio UID (`# costo_id`); su relación con TRAMITE es obligatoria, pero no identificadora.
 
-1. **Entidades** = cajas con esquinas redondeadas, nombre en **singular y MAYÚSCULAS** (CLIENTE, PEDIDO…).
-2. **Atributos** dentro de la caja, con un símbolo delante:
-   - `#` = identificador único (UID): `# cliente_id`, `# pedido_id`.
-   - `*` = obligatorio: `* nombre`, `* fecha_pedido`.
-   - `o` = opcional (en este modelo no hay atributos opcionales).
-3. **Relaciones** = líneas entre entidades:
-   - Lado **"muchos"** → pata de gallo (crow's foot).
-   - Lado **obligatorio** → línea **continua**; lado **opcional** → línea **punteada**.
-   - Se lee en ambos sentidos: *"Cada PEDIDO **debe** ser realizado por **un solo** CLIENTE"* / *"Cada CLIENTE **puede** realizar **uno o más** PEDIDOS"*.
-4. **DETALLE_PEDIDO** tiene su propio UID (`# detalle_id`, que es el row_id de la fuente); sus relaciones con PEDIDO y PRODUCTO son obligatorias pero **no identificadoras** (sin barra), coherente con el esquema relacional.
-5. **N:M**: en Barker **no** se dibuja directamente; se muestra la entidad asociativa DETALLE_PEDIDO con dos relaciones 1:N.
-
-Frases para cada relación (sirven para el informe y para la defensa):
+Lecturas de cada relación (para el informe y la defensa):
 
 | Relación | Lectura |
 |---|---|
-| CLIENTE – PEDIDO | Cada CLIENTE puede realizar uno o más PEDIDOS. Cada PEDIDO debe ser realizado por un solo CLIENTE. |
-| PEDIDO – DETALLE_PEDIDO | Cada PEDIDO debe contener una o más líneas de DETALLE. Cada DETALLE debe pertenecer a un solo PEDIDO. |
-| PRODUCTO – DETALLE_PEDIDO | Cada PRODUCTO puede aparecer en uno o más DETALLES. Cada DETALLE debe referirse a un solo PRODUCTO. |
-| SUBCATEGORIA – PRODUCTO | Cada SUBCATEGORIA puede agrupar uno o más PRODUCTOS. Cada PRODUCTO debe pertenecer a una sola SUBCATEGORIA. |
-| CATEGORIA – SUBCATEGORIA | Cada CATEGORIA debe dividirse en una o más SUBCATEGORIAS. Cada SUBCATEGORIA debe pertenecer a una sola CATEGORIA. |
-| SEGMENTO – CLIENTE | Cada SEGMENTO puede clasificar a uno o más CLIENTES. Cada CLIENTE debe pertenecer a un solo SEGMENTO. |
-| MODO_ENVIO – PEDIDO | Cada MODO_ENVIO puede usarse en uno o más PEDIDOS. Cada PEDIDO debe enviarse por un solo MODO_ENVIO. |
-| CODIGO_POSTAL – PEDIDO | Cada CODIGO_POSTAL puede ser destino de uno o más PEDIDOS. Cada PEDIDO debe tener un solo CODIGO_POSTAL. |
-| CIUDAD – CODIGO_POSTAL | Cada CIUDAD debe tener uno o más CODIGOS_POSTALES. Cada CODIGO_POSTAL debe estar en una sola CIUDAD. |
-| ESTADO – CIUDAD | Cada ESTADO puede tener una o más CIUDADES. Cada CIUDAD debe estar en un solo ESTADO. |
-| REGION – ESTADO | Cada REGION puede agrupar uno o más ESTADOS. Cada ESTADO debe pertenecer a una sola REGION. |
-| PAIS – ESTADO | Cada PAIS puede contener uno o más ESTADOS. Cada ESTADO debe pertenecer a un solo PAIS. |
+| CATEGORIA – TRAMITE | Cada CATEGORIA puede clasificar uno o más TRAMITES. Cada TRAMITE debe pertenecer a una sola CATEGORIA. |
+| INSTITUCION – TRAMITE | Cada INSTITUCION puede ofrecer uno o más TRAMITES. Cada TRAMITE debe ser ofrecido por una sola INSTITUCION. |
+| UNIDAD_TIEMPO – TRAMITE | Cada UNIDAD_TIEMPO puede medir la duración de uno o más TRAMITES. Cada TRAMITE puede tener su duración en una sola UNIDAD_TIEMPO. |
+| INSTITUCION – OFICINA | Cada INSTITUCION puede tener una o más OFICINAS. Cada OFICINA debe pertenecer a una sola INSTITUCION. |
+| OFICINA – HORARIO | Cada OFICINA puede tener uno o más HORARIOS. Cada HORARIO debe pertenecer a una sola OFICINA. |
+| TRAMITE – TRAMITE_OFICINA | Cada TRAMITE puede atenderse en una o más OFICINAS (vía TRAMITE_OFICINA). Cada registro de TRAMITE_OFICINA debe referirse a un solo TRAMITE y a una sola OFICINA. |
+| TRAMITE – TRAMITE_REQUISITO | Cada TRAMITE puede exigir uno o más REQUISITOS. Cada REQUISITO debe ser exigido en uno o más TRAMITES. |
+| TRAMITE – TRAMITE_NORMA | Cada TRAMITE puede respaldarse en una o más NORMAS. Cada NORMA debe respaldar uno o más TRAMITES. |
+| TRAMITE – COSTO | Cada TRAMITE puede tener uno o más COSTOS. Cada COSTO debe pertenecer a un solo TRAMITE. |
+| FORMA_PAGO – COSTO | Cada FORMA_PAGO puede usarse en uno o más COSTOS. Cada COSTO debe pagarse con una sola FORMA_PAGO. |
+| MONEDA – COSTO | Cada MONEDA puede expresar uno o más COSTOS. Cada COSTO puede estar expresado en una sola MONEDA. |
+| CUENTA_BANCARIA – COSTO | Cada CUENTA_BANCARIA puede recibir uno o más COSTOS. Cada COSTO puede depositarse en una sola CUENTA_BANCARIA. |
+| BANCO – CUENTA_BANCARIA | Cada BANCO puede administrar una o más CUENTAS. Cada CUENTA_BANCARIA debe pertenecer a un solo BANCO. |
