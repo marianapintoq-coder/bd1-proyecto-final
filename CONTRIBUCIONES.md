@@ -6,3 +6,4 @@
 | 11-12/12/2026 | Mariana Pinto | Selección e investigación del dataset (trámites gob.bo) | README, datos/original |
 | 12/12/2026 | Mariana Pinto | Normalización 1FN→BCNF, diccionario de datos, DER y Barker | informe/, diagramas/ |
 | 12/12/2026 | Mariana Pinto | Script de transformación, DDL (01) y carga de datos (02) | scripts/ |
+| 12/12/2026 | Mariana Pinto | Vistas, funciones, triggers, procedimientos y pruebas automáticas (03–07) | scripts/ |
