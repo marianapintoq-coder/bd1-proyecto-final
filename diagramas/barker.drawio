@@ -1,0 +1,288 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Barker - Tramites gob.bo" id="barker">
+    <mxGraphModel dx="1777" dy="1658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eREQUISITO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;REQUISITO&lt;/b&gt;&lt;hr&gt;# requisito_id&lt;br&gt;* descripcion" vertex="1">
+          <mxGeometry height="70" width="230" x="340" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eNORMA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;NORMA&lt;/b&gt;&lt;hr&gt;# norma_id&lt;br&gt;* descripcion" vertex="1">
+          <mxGeometry height="70" width="230" x="660" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eCATEGORIA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;CATEGORIA&lt;/b&gt;&lt;hr&gt;# categoria_id&lt;br&gt;* nombre" vertex="1">
+          <mxGeometry height="70" width="230" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="eTRAMITE_REQUISITO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;TRAMITE_REQUISITO&lt;/b&gt;&lt;hr&gt;* orden" vertex="1">
+          <mxGeometry height="52" width="230" x="340" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="eTRAMITE_NORMA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;TRAMITE_NORMA&lt;/b&gt;&lt;hr&gt;(UID = trámite + norma)" vertex="1">
+          <mxGeometry height="52" width="230" x="660" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="eUNIDAD_TIEMPO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;UNIDAD_TIEMPO&lt;/b&gt;&lt;hr&gt;# unidad_tiempo_id&lt;br&gt;* nombre&lt;br&gt;* equivalente_minutos" vertex="1">
+          <mxGeometry height="88" width="230" y="307.5" as="geometry" />
+        </mxCell>
+        <mxCell id="eTRAMITE" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;TRAMITE&lt;/b&gt;&lt;hr&gt;# tramite_id&lt;br&gt;* titulo&lt;br&gt;o descripcion&lt;br&gt;o procedimiento&lt;br&gt;o observaciones&lt;br&gt;* es_presencial&lt;br&gt;* es_en_linea&lt;br&gt;o duracion_cantidad&lt;br&gt;* calificacion&lt;br&gt;o fecha_actualizacion" vertex="1">
+          <mxGeometry height="214" width="230" x="340" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="eCOSTO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;COSTO&lt;/b&gt;&lt;hr&gt;# costo_id&lt;br&gt;* concepto&lt;br&gt;o monto" vertex="1">
+          <mxGeometry height="88" width="230" x="640" y="526.5" as="geometry" />
+        </mxCell>
+        <mxCell id="eFORMA_PAGO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;FORMA_PAGO&lt;/b&gt;&lt;hr&gt;# forma_pago_id&lt;br&gt;* nombre" vertex="1">
+          <mxGeometry height="70" width="230" x="950" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="eMONEDA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;MONEDA&lt;/b&gt;&lt;hr&gt;# moneda_id&lt;br&gt;* codigo&lt;br&gt;* nombre" vertex="1">
+          <mxGeometry height="88" width="230" x="1060" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="eCUENTA_BANCARIA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;CUENTA_BANCARIA&lt;/b&gt;&lt;hr&gt;# cuenta_id&lt;br&gt;* numero" vertex="1">
+          <mxGeometry height="70" width="230" x="1020" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="eBANCO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;BANCO&lt;/b&gt;&lt;hr&gt;# banco_id&lt;br&gt;* nombre" vertex="1">
+          <mxGeometry height="70" width="230" x="1020" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="eINSTITUCION" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;INSTITUCION&lt;/b&gt;&lt;hr&gt;# institucion_id&lt;br&gt;* nombre&lt;br&gt;o sigla&lt;br&gt;* correo&lt;br&gt;o sitio_web" vertex="1">
+          <mxGeometry height="124" width="230" x="20" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="eTRAMITE_OFICINA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;TRAMITE_OFICINA&lt;/b&gt;&lt;hr&gt;(UID = trámite + oficina)" vertex="1">
+          <mxGeometry height="52" width="230" x="340" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="eOFICINA" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;OFICINA&lt;/b&gt;&lt;hr&gt;# oficina_id&lt;br&gt;* direccion&lt;br&gt;o telefono" vertex="1">
+          <mxGeometry height="88" width="230" x="340.5" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="eHORARIO" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#FFF8E1;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;HORARIO&lt;/b&gt;&lt;hr&gt;# horario_id&lt;br&gt;* hora_inicio&lt;br&gt;* hora_fin" vertex="1">
+          <mxGeometry height="88" width="230" x="740" y="890.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="295" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="r0CATEGORIA" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eCATEGORIA" value="clasifica">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="340" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r0TRAMITE" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE" value="pertenece a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="340" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="295" y="614.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r1INSTITUCION" edge="1" parent="1" source="p1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eINSTITUCION" value="ofrece">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1TRAMITE" edge="1" parent="1" source="p1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE" value="es ofrecido por">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="295" y="435.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r2UNIDAD_TIEMPO" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eUNIDAD_TIEMPO" value="mide">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="290" y="440" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2TRAMITE" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" value="se mide en">
+          <mxGeometry relative="1" x="-0.5251" y="-4" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <mxPoint x="290" y="440" as="sourcePoint" />
+            <mxPoint x="340.5" y="465.4989028213165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="295" y="843" as="geometry" />
+        </mxCell>
+        <mxCell id="r3INSTITUCION" edge="1" parent="1" source="p3" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eINSTITUCION" value="tiene">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3OFICINA" edge="1" parent="1" source="p3" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eOFICINA" value="pertenece a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="615" y="934" as="geometry" />
+        </mxCell>
+        <mxCell id="r4OFICINA" edge="1" parent="1" source="p4" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eOFICINA" value="tiene">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4HORARIO" edge="1" parent="1" source="p4" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eHORARIO" value="pertenece a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="455" y="606.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r5TRAMITE" edge="1" parent="1" source="p5" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eTRAMITE" value="se atiende en">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5TRAMITE_OFICINA" edge="1" parent="1" source="p5" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_OFICINA" value="corresponde a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="455" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="r6OFICINA" edge="1" parent="1" source="p6" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eOFICINA" value="atiende">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6TRAMITE_OFICINA" edge="1" parent="1" source="p6" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_OFICINA" value="corresponde a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="455" y="346.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r7TRAMITE" edge="1" parent="1" source="p7" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eTRAMITE" value="exige">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7TRAMITE_REQUISITO" edge="1" parent="1" source="p7" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_REQUISITO" value="corresponde a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="455" y="140.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r8REQUISITO" edge="1" parent="1" source="p8" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eREQUISITO" value="es exigido en">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r8TRAMITE_REQUISITO" edge="1" parent="1" source="p8" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_REQUISITO" value="se refiere a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p9" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="615" y="346.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r9TRAMITE" edge="1" parent="1" source="p9" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eTRAMITE" value="se respalda en">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r9TRAMITE_NORMA" edge="1" parent="1" source="p9" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_NORMA" value="corresponde a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p10" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="775" y="140.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r10NORMA" edge="1" parent="1" source="p10" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eNORMA" value="respalda">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r10TRAMITE_NORMA" edge="1" parent="1" source="p10" style="endArrow=ERoneToMany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eTRAMITE_NORMA" value="se refiere a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p11" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="615" y="465.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r11TRAMITE" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;entryX=1;entryY=0.421;entryDx=0;entryDy=0;entryPerimeter=0;" target="eTRAMITE" value="tiene">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="640" y="490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r11COSTO" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eCOSTO" value="pertenece a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="640" y="490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p12" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="935" y="389.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r12FORMA_PAGO" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eFORMA_PAGO" value="se usa en">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="940" y="460" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r12COSTO" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" value="se paga con">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="940" y="461.5" as="sourcePoint" />
+            <mxPoint x="867.5" y="534" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="935" y="469" as="geometry" />
+        </mxCell>
+        <mxCell id="r13MONEDA" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" value="expresa">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="970" y="570" as="sourcePoint" />
+            <mxPoint x="1059.996772486772" y="570.2999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r13COSTO" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" value="se expresa en">
+          <mxGeometry relative="1" x="-0.0016" y="-2" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="970" y="570" as="sourcePoint" />
+            <mxPoint x="870.0036633663364" y="574" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p14" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="935" y="549.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r14CUENTA_BANCARIA" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="eCUENTA_BANCARIA" value="recibe">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="890" y="670" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r14COSTO" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" value="se deposita en">
+          <mxGeometry relative="1" x="-0.3019" y="-3" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="890" y="670" as="sourcePoint" />
+            <mxPoint x="790" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p15" parent="1" style="point;size=1;strokeColor=none;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1095" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="r15BANCO" edge="1" parent="1" style="endArrow=none;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;dashed=1;labelBackgroundColor=#ffffff;" target="eBANCO" value="administra">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1135" y="840" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r15CUENTA_BANCARIA" edge="1" parent="1" style="endArrow=ERmany;endFill=0;startArrow=none;html=1;rounded=0;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" target="eCUENTA_BANCARIA" value="pertenece a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1135" y="840" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#F5F5F5;strokeColor=#999999;fontSize=11;" value="&lt;b&gt;Leyenda (Barker)&lt;/b&gt;&lt;br&gt;# identificador único (UID)&lt;br&gt;* atributo obligatorio&lt;br&gt;o atributo opcional&lt;br&gt;Línea continua = debe (obligatorio)&lt;br&gt;Línea punteada = puede (opcional)&lt;br&gt;Pata de gallo = muchos&lt;br&gt;Barra + pata de gallo = relación identificadora" vertex="1">
+          <mxGeometry height="150" width="260" x="980" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
