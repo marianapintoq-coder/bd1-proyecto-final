@@ -50,8 +50,8 @@ proc: BEGIN
 
   DECLARE EXIT HANDLER FOR SQLEXCEPTION
   BEGIN
-    ROLLBACK;
-    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;
+    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;  -- primero leer el error
+    ROLLBACK;                                              -- después deshacer
     SET p_mensaje = CONCAT('ERROR: ', p_mensaje);
   END;
 
@@ -115,8 +115,8 @@ proc: BEGIN
 
   DECLARE EXIT HANDLER FOR SQLEXCEPTION
   BEGIN
-    ROLLBACK;
-    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;
+    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;  -- primero leer el error
+    ROLLBACK;                                              -- después deshacer
     SET p_mensaje = CONCAT('ERROR: ', p_mensaje);
   END;
 
@@ -177,8 +177,8 @@ proc: BEGIN
 
   DECLARE EXIT HANDLER FOR SQLEXCEPTION
   BEGIN
-    ROLLBACK;
-    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;
+    GET DIAGNOSTICS CONDITION 1 p_mensaje = MESSAGE_TEXT;  -- primero leer el error
+    ROLLBACK;                                              -- después deshacer
     SET p_mensaje = CONCAT('ERROR: ', p_mensaje);
   END;
 
@@ -260,3 +260,4 @@ CALL sp_buscar_tramites('certificado', 'Educación', 'Cochabamba');
 -- Limpieza de los datos sintéticos de este ejemplo
 DELETE FROM tramite WHERE tramite_id = 900001;      -- borra también sus requisitos (CASCADE)
 DELETE FROM requisito r WHERE NOT EXISTS (SELECT 1 FROM tramite_requisito tr WHERE tr.requisito_id = r.requisito_id);
+DELETE FROM auditoria_costo WHERE tramite_id = 900001;

@@ -23,6 +23,8 @@ DROP TRIGGER IF EXISTS trg_costo_bi_validar_pago;
 DROP TRIGGER IF EXISTS trg_costo_au_auditoria;
 DROP TRIGGER IF EXISTS trg_costo_ad_auditoria;
 DROP TRIGGER IF EXISTS trg_tramite_bu_fecha;
+DROP TRIGGER IF EXISTS trg_costo_bu_validar_pago;
+DROP TRIGGER IF EXISTS trg_tramite_bd_auditoria;
 
 DELIMITER $$
 
@@ -66,7 +68,7 @@ FOR EACH ROW
 BEGIN
   IF NOT (OLD.monto <=> NEW.monto) THEN
     INSERT INTO auditoria_costo (costo_id, tramite_id, operacion, monto_anterior, monto_nuevo, usuario)
-    VALUES (OLD.costo_id, OLD.tramite_id, 'UPDATE', OLD.monto, NEW.monto, CURRENT_USER());
+    VALUES (OLD.costo_id, OLD.tramite_id, 'UPDATE', OLD.monto, NEW.monto, USER());
   END IF;
 END$$
 
@@ -79,7 +81,7 @@ AFTER DELETE ON costo
 FOR EACH ROW
 BEGIN
   INSERT INTO auditoria_costo (costo_id, tramite_id, operacion, monto_anterior, monto_nuevo, usuario)
-  VALUES (OLD.costo_id, OLD.tramite_id, 'DELETE', OLD.monto, NULL, CURRENT_USER());
+  VALUES (OLD.costo_id, OLD.tramite_id, 'DELETE', OLD.monto, NULL, USER());
 END$$
 
 -- ---------------------------------------------------------------------
@@ -98,6 +100,48 @@ BEGIN
           AND OLD.es_presencial <=> NEW.es_presencial AND OLD.es_en_linea <=> NEW.es_en_linea) THEN
     SET NEW.fecha_actualizacion = NOW();
   END IF;
+END$$
+
+-- ---------------------------------------------------------------------
+-- T5. trg_costo_bu_validar_pago   (BEFORE UPDATE ON costo)
+-- La regla de T1 también al modificar, para que no se salte con UPDATE.
+-- Solo revisa si cambia la forma de pago o la cuenta: así a los depósitos
+-- históricos sin cuenta todavía se les puede corregir el monto.
+-- ---------------------------------------------------------------------
+CREATE TRIGGER trg_costo_bu_validar_pago
+BEFORE UPDATE ON costo
+FOR EACH ROW
+BEGIN
+  DECLARE v_forma VARCHAR(20);
+
+  IF NOT (OLD.forma_pago_id <=> NEW.forma_pago_id AND OLD.cuenta_id <=> NEW.cuenta_id) THEN
+    SELECT nombre INTO v_forma FROM forma_pago WHERE forma_pago_id = NEW.forma_pago_id;
+
+    IF v_forma = 'DEPOSITO' AND NEW.cuenta_id IS NULL THEN
+      SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = 'Un pago por DEPOSITO debe indicar la cuenta bancaria';
+    END IF;
+
+    IF v_forma = 'EFECTIVO' AND NEW.cuenta_id IS NOT NULL THEN
+      SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = 'Un pago en EFECTIVO no lleva cuenta bancaria';
+    END IF;
+  END IF;
+END$$
+
+-- ---------------------------------------------------------------------
+-- T6. trg_tramite_bd_auditoria   (BEFORE DELETE ON tramite)
+-- MySQL NO activa triggers en los borrados en CASCADA: al borrar un
+-- trámite, T3 no se ejecuta. Aquí se auditan sus costos antes de que
+-- desaparezcan.
+-- ---------------------------------------------------------------------
+CREATE TRIGGER trg_tramite_bd_auditoria
+BEFORE DELETE ON tramite
+FOR EACH ROW
+BEGIN
+  INSERT INTO auditoria_costo (costo_id, tramite_id, operacion, monto_anterior, monto_nuevo, usuario)
+  SELECT costo_id, tramite_id, 'DELETE', monto, NULL, USER()
+    FROM costo WHERE tramite_id = OLD.tramite_id;
 END$$
 
 DELIMITER ;

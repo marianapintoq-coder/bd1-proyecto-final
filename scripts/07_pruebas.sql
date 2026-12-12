@@ -139,6 +139,16 @@ CALL sp_probar('C-09', 'T4: modificar la descripción de un trámite',
 CALL sp_verificar('C-10', 'T4: la fecha de actualización se puso sola en la fecha actual',
   '(SELECT fecha_actualizacion FROM tramite WHERE tramite_id = 990001) >= NOW() - INTERVAL 1 MINUTE');
 
+CALL sp_probar('C-11', 'T5: no se puede quitar la cuenta a un depósito con UPDATE',
+  'UPDATE costo SET cuenta_id = NULL WHERE cuenta_id IS NOT NULL AND forma_pago_id = (SELECT forma_pago_id FROM forma_pago WHERE nombre = ''DEPOSITO'') LIMIT 1', 'ERROR');
+INSERT INTO costo (tramite_id, concepto, monto, moneda_id, forma_pago_id)
+VALUES (990001, 'Costo en cascada (SINTÉTICO)', 25, 1, (SELECT forma_pago_id FROM forma_pago WHERE nombre = 'CPT'));
+SET @c3 = LAST_INSERT_ID();
+CALL sp_probar('C-12', 'T6: borrar un trámite que tiene costos',
+  'DELETE FROM tramite WHERE tramite_id = 990001', 'OK');
+CALL sp_verificar('C-13', 'T6: el costo borrado en cascada quedó en la auditoría',
+  '(SELECT COUNT(*) FROM auditoria_costo WHERE costo_id = @c3 AND operacion = ''DELETE'') = 1');
+
 -- ---------------------------------------------------------------------
 -- D. Procedimientos almacenados
 -- ---------------------------------------------------------------------
@@ -166,6 +176,9 @@ CALL sp_probar('D-09', 'P3: rechaza un monto negativo',
 CALL sp_probar('D-10', 'P3: rechaza una moneda inexistente',
   'CALL sp_actualizar_costo(@c2, 10, ''EUR'', @msg)', 'ERROR');
 
+CALL sp_probar('D-11', 'P1: un error del motor (duración sin unidad) devuelve su mensaje',
+  'CALL sp_registrar_tramite(990013, ''Sin unidad'', ''SEGIP'', ''Salud'', 1, 0, 5, NULL, @msg)', 'ERROR');
+
 -- ---------------------------------------------------------------------
 -- E. Funciones y vistas
 -- ---------------------------------------------------------------------
@@ -192,6 +205,7 @@ CALL sp_verificar('F-02', 'CASCADE: no quedan requisitos ni costos del trámite 
 
 DELETE FROM tramite WHERE tramite_id BETWEEN 990000 AND 999999;
 DELETE FROM requisito WHERE descripcion = 'Requisito sintético de prueba';
+DELETE FROM auditoria_costo WHERE tramite_id BETWEEN 990000 AND 999999;
 
 -- ---------------------------------------------------------------------
 -- MATRIZ DE PRUEBAS (evidencia para el informe)
