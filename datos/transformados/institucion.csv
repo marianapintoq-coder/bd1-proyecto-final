@@ -1,0 +1,125 @@
+institucion_id,nombre,sigla,correo,sitio_web
+1,Servicio de Impuestos Nacionales,SIN,informaciontributaria@impuestos.gob.bo,https://www.impuestos.gob.bo/
+2,Autoridad de Impugnación Tributaria,AIT,econde@ait.gob.bo,www.ait.gob.bo
+3,Gobierno Autónomo Departamental de Cochabamba,GADC,gobernacion@gobernaciondecochabamba.bo,www.gobernaciondecochabamba.bo
+4,Empresa Pùblica Departamental de Servicios Eléctricos Tarija SETAR,SETAR,setar@setar.com.bo,https://www.setar.com.bo
+5,Consejo de la Magistratura,CM,eguzmanc@organojudicial.gob.bo,http://magistratura.organojudicial.gob.bo/
+6,Agencia Estatal de Vivienda,AEVIVIENDA,info@aevivienda.gob.bo,https://www.aevivienda.gob.bo
+7,Consejo Nacional de Vivienda Policial,COVIPOL,achavez@covipol.gob.bo,www.covipol.gob.bo
+8,Tribunal Departamental de Justicia de Santa Cruz,TDJ-SCZ,portalyersina@gmail.com,
+9,"Ministerio de Obras Públicas, Servicios y Vivienda",MINOPSV,ventanilla@oopp.gob.bo,https://www.oopp.gob.bo/
+10,Centro de Comunicaciones La Paz,CCLP,cclp@cclp.gob.bo,www.cclp.gob.bo
+11,Ministerio de Culturas y Turismo,MINCULT,,http://www.minculturas.gob.bo/
+12,Autoridad de Desarrollo del Cine y Audiovisuales,ADECINE,info@adecine.com,www.adecine.com
+13,"Ministerio de Trabajo, Empleo y Previsión Social",MTEPS,amaceda@mintrabajo.gob.bo,https://www.mintrabajo.gob.bo
+14,Servicio Nacional de Propiedad Intelectual,SENAPI,plataforma@senapi.gob.bo,www.senapi.gob.bo
+15,Ministerio de Desarrollo Productivo y Economía Plural,MDPyEP,info@produccion.gob.bo,https://produccion.gob.bo
+16,Pro – Bolivia,PRO-BOL,info@probolivia.gob.bo,https://www.probolivia.gob.bo/
+17,Servicio de Desarrollo de las Empresas Públicas Productivas,SEDEM,damariz.reyes@sedem.gob.bo,www.sedem.gob.bo
+18,Ministerio de Desarrollo Rural y Tierras,MDRyT,contacto@ruralytierras.gob.bo,www.ruralytierras.gob.bo
+19,Servicio Nacional de Registro y Control de la Comercialización de Minerales y Metales,SENARECOM,jorge.jimenez@senarecom.gob.bo,www.senarecom.gob.bo/
+20,Lotería Nacional de Beneficencia y Salubridad,loteria,contacto@lonabol.com,www.lonabol.gob.bo
+21,Autoridad de Fiscalización del Juego,AJ,info@aj.gob.bo,www.aj.gob.bo
+22,Aduana Nacional,AN,ccastro@aduana.gob.bo,https://www.aduana.gob.bo
+23,Autoridad de Fiscalización y Control de Pensiones y Seguros,APS,contactenos@aps.gob.bo,www.aps.gob.bo
+24,Servicio Nacional de Verificación de Exportaciones,SENAVEX,rojeda@senavex.gob.bo,https://senavex.gob.bo
+25,Yacimientos Petrolíferos Fiscales Bolivianos,YPFB,ventasurea@ypfb.gob.bo,www.ypfb.gob.bo
+26,Institución Pública Desconcentrada de Pesca y Acuicultura “PACU”,PACU,correo@gmail.com,https://pacu.gob.bo/
+27,Banco Central de Bolivia,BCB,bancocentraldebolivia@bcb.gob.bo,www.bcb.gob.bo
+28,Fondo de Desarrollo del Sistema Financiero y Apoyo al Sector Productivo,FONDESIF,fondesif@fondesif.gob.bo,http://www.fondesif.gob.bo
+29,Instituto Nacional de Innovación Agropecuaria y Forestal,INIAF,wilson.mamani@iniaf.gob.bo,https://www.iniaf.gob.bo/
+30,Fondo de Financiamiento para la Minería,FOFIM,contacto@fofim.gob.bo,www.fofim.gob.bo
+31,Mutual de Servicios al Policia,MUSERPOL,info@muserpol.gob.bo,https://www.muserpol.gob.bo
+32,Empresa Pública Quipus,QUIPUS,jose.ona@quipus.gob.bo,www.quipus.gob.bo
+33,Instituto Boliviano de Metrología,IBMETRO,ibmetrosistemas@gmail.com,http://www.ibmetro.gob.bo
+34,Instituto Boliviano de Normalizacion y Calidad,IBNORCA,,http://www.ibnorca.org/index.php/ibnorca/
+35,Gobierno Autonomo Municipal de Trinidad,GAMT,contacto@trinidad.gob.bo,www.trinidad.gob.bo
+36,Ministerio de Gobierno,MINGOB,ivanadolforojasvega@gmail.com,www.mingobierno.gob.bo
+37,Ministerio de Educación de Bolivia,MINEDU,informacion@minedu.gob.bo,www.minedu.gob.bo
+38,Instituto Plurinacional de Estudio de Lenguas y Culturas,IPELC,ipelc@ipelc.gob.bo,www.ipelc.gob.bo
+39,Comando General de la Policía Boliviana -,,satorisidartha@gmail.com,www.policia.bo
+40,Dirección Departamental de Educación Tarija,DDE-TAR,peorog@gmail.com,http://www.ddetarija.com/
+41,Universidad Mayor de San Simón,UMSS,j.chacon@umss.edu,https://www.umss.edu.bo/
+42,Universidad Técnica de Oruro,UTO,ronald.rosales@uto.edu.bo,
+43,Universidad Amazónica de Pando,UAP,carloshuanca@gmail.com,
+44,Universidad Autónoma Tomás Frías,UATF,escarlet_rios@hotmail.com,
+45,Dirección Departamental de Educación La Paz,DDE-LPZ,,
+46,Comité Ejecutivo de la Universidad Boliviana,CEUB,tit@ceub.edu.bo,http://ceub.edu.bo/
+47,Escuela de Gestión Pública Plurinacional,EGPP,javihil2012@gmail.com,https://egpp.gob.bo/
+48,Universidad Católica Boliviana San Pablo,U.C.B.,mensajes@ucb.edu.bo,http://www.ucb.edu.bo/
+49,Universidad Pública de El Alto (UPEA),UPEA,info@upea.bo,https://www.upea.bo/
+50,Dirección Departamental de Educación Cochabamba,DDE–CBB,davidramallo@hotmail.com,ddecochabamba.gob.bo
+51,Universidad Mayor de San Andrés,UMSA,macornejo3@umsa.bo,www.umsa.bo
+52,Dirección Departamental de Educación Chuquisaca,DDE-CHU,regularsubdireccion@gmail.com,www.ddechuquisaca.gob.bo
+53,Escuela Militar de Ingeniería,EMI,epalenquer@adm.emi.edu.bo,www.emi.edu.bo
+54,MINISTERIO DE EDUCACIÓN,MINEDU,informacion@minedu.gob.bo,https://www.minedu.gob.bo/
+55,Dirección General de Migración,DIGEMIG,comunicacion@migracion.gob.bo,http://www.migracion.gob.bo/
+56,Universidad Indígena Boliviana Quechua Casimiro Huanca,UNIBOL-CH,info@unibolquechua.edu.bo,http://unibolquechua.edu.bo/
+57,Universidad Mayor Real y Pontificia de San Francisco Xavier,UMSFX,dtic@usfx.bo,
+58,Universidad Autónoma Gabriel René Moreno,UAGRM,,
+59,Gestora Pública de la Seguridad Social de Largo Plazo,GESTORA,contacto@gestora.bo,https://www.gestora.bo
+60,Servicio Plurinacional de Registro de Comercio,SEPREC,sergio.ossio@seprec.gob.bo,miempresa.seprec.gob.bo
+61,Servicio Nacional de Patrimonio del Estado,SENAPE,romulo.huanca@senape.gob.bo,www.senape.gob.bo
+62,Administración de Servicios Portuarios – Bolivia,ASP-B,sistemas@aspb.gob.bo,https://www.aspb.gob.bo
+63,Contraloría General del Estado,CGE,patricia_mendieta@contraloria.gob.bo,https://www.contraloria.gob.bo
+64,Autoridad de Fiscalización y Control de Cooperativas,AFCOOP,wgutierrez@afcoop.gob.bo,www.afcoop.gob.bo
+65,Servicio Nacional del Sistema de Reparto,SENASIR,webfidel@gmail.com,www.senasir.gob.bo
+66,Agencia para el Desarrollo de la Sociedad de la Información en Bolivia,ADSIB,contacto@adsib.gob.bo,https://adsib.gob.bo/
+67,Fondo Nacional de Desarrollo Regional,FNDR,transparencia@fndr.gob.bo,https://www.fndr.gob.bo/
+68,Autoridad de Fiscalización de Empresas,AEMP,mrios@autoridadempresas.gob.bo,www.autoridadempresas.gob.bo
+69,Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes,ATT,mhinojosa@att.gob.bo,https://www.att.gob.bo/
+70,Gobierno Autónomo Municipal de Oruro,ORU,adimer101@gmail.com,https://gamoruro.com/
+71,Unidad de Proyectos Especiales,UPRE,vlopez@upre.gob.bo,www.upre.gob.bo
+72,Entidad Pública Desconcentrada Unidad Ejecutora de Pozos,UE-Pozos,marco.acarapi@ruralytierras.gob.bo,www.nuestropozo.gob.bo
+73,Instituto Geográfico Militar,IGM,epenaranda@igmbolivia.gob.bo,www10.igmbolivia.gob.bo
+74,Instituto Nacional de Estadística,INE,info@ine.gob.bo,https://www.ine.gob.bo
+75,Servicio Nacional de Aerofotogrametría,SNAF,informaciones@snabol.com,snabol.com.bo
+76,Autoridad Jurisdiccional Administrativa Minera,AJAM,pavel.fuentes@autoridadminera.gob.bo,
+77,Registro Internacional Boliviano de Buques,RIBB,bolivia@ribb.gob.bo,www.ribb.gob.bo
+78,Corporación Minera de Bolivia,COMIBOL,,http://www.comibol.gob.bo/
+79,Gobierno Autónomo Municipal de Villa Tunari,TUN,,
+80,Ministerio de Deportes,MINDEP,sistemas@mindeportes.gob.bo,http://www.mindeportes.gob.bo/
+81,Servicio General de Identificación Personal,SEGIP,noemi.ruiz@segip.gob.bo,https://www.segip.gob.bo/
+82,Agencia de Gobierno Electrónico y Tecnologías de la Información y Comunicación,AGETIC,contacto@agetic.gob.bo,https://www.agetic.gob.bo
+83,Autoridad de Supervisión del Sistema Financiero,ASFI,ccuevas@asfi.gob.bo,www.asfi.gob.bo
+84,Servicio General de Licencias de Conducir,SEGELIC,maria.tudela@segip.gob.bo,www.segip.gob.bo
+85,Dirección Nacional del Servicio de Registro Cívico – SERECI,SERECI,windsor.saire@oep.org.bo,https://www.oep.org.bo/registro-civico/servicios-registro-civil/
+86,Servicio Nacional de Meteorología e Hidrología,SENAMHI,utic@senamhi.gob.bo,http://www.senamhi.gob.bo
+87,Zona Franca Comercial e Industrial de Cobija,ZOFRACOBIJA,MAEZOFRACOBIJA@GMAIL.COM,https://www.zofracobija.gob.bo/
+88,Ministerio de Justicia y Transparencia Institucional,MINJTI,comunicaciondigital@justicia.gob.bo,www.justicia.gob.bo
+89,Ministerio Público - Fiscalía General del Estado,MINPUB,info@legal.fiscalia.gob.bo,www.fiscalia.gob.bo
+90,Dirección del Notariado Plurinacional,DIRNOPLU,sistemas@dirnoplu.gob.bo,https://dirnoplu.gob.bo
+91,Tribunal Supremo de Justicia,TSJ,soporteogp@organojudicial.gob.bo,https://tsj.bo
+92,Tribunal Agroambiental -,,ventanillata@gmail.com,www.tribunalagroambiental.bo
+93,Ministerio de la Presidencia,MINPRES,,http://www.mpr.gob.es/
+94,Ministerio de Defensa,MINDEF,utransparencia@mindef.gob.bo,https://www.mindef.gob.bo/mindef/
+95,Defensoría del Pueblo,DP,correspondencia@defensoria.gob.bo,www.defensoria.gob.bo
+96,Fondo Nacional de Solidaridad y Equidad - FNSE,FNSE,raquel.condori@fnse.gob.bo,fnse.gob.bo
+97,Autoridad de Fiscalización de Electricidad y Tecnología Nuclear,AETN,ypomier@aetn.gob.bo,www.aetn.gob.bo
+98,Servicio Plurinacional de Defensa Pública,SEPDEP,o.torrico@sepdep.gob.bo,http://www.sepdep.gob.bo
+99,Autoridad de Fiscalización y Control del Sistema Nacional de Salud,ASINSA,julio.prieto@asinsa.gob.bo,https://www.asinsa.gob.bo/
+100,Ministerio de Medio Ambiente y Agua,MINMAA,quinochavez@hotmail.com,www.mmaya.gob.bo
+101,Servicio Nacional de Riego (SENARI),SENARI,senari.bol@gmail.com,www.senari.gob.bo
+102,Servicio Nacional de Hidrografía Naval,SNHN,minditeca@gmail.com,www.hidronav.org
+103,Autoridad de Fiscalización y Control Social de Bosques y Tierras,ABT,btapia@abt.gob.bo,abt.gob.bo
+104,Autoridad de Fiscalización y Control Social de Agua Potable y Saneamiento Básico,AAPS,correspondencia@aaps.gob.bo,http://www.aaps.gob.bo/
+105,Ministerio de Planificación del Desarrollo,MINPD,contactanos@planificacion.gob.bo,http://www.planificacion.gob.bo/
+106,Ministerio de Salud y Deportes,MSyD,rene.laura@bja.gob.bo,www.minsalud.gob.bo
+107,Seguro Social Universitario de Sucre,SSUSUC,afiliacion@bo.ssu-sucre.org,
+108,Instituto Boliviano de la Ceguera,IBC,erlucia@ibcbolivia.org,www.ibc.gob.bo
+109,Agencia Estatal de Medicamentos y Tecnologías en Salud,AGEMED,yuquisbert@minsalud.gob.bo,www.agemed.gob.bo
+110,Seguro Social Universitario de Potosí,SSUPTS,segurosocialuniversitario@ssupotosi.com.bo,ssupotosi.com.bo
+111,Seguro Social Universitario de Cochabamba,SSUCBBA,lfigueroa@ssucbba.org,
+112,Programa Bono Juana Azurduy,BJA,miriamchv_lpv@hotmail.com,www.bja.gob.bo
+113,Autoridad de Supervisión de la Seguridad Social de Corto Plazo,ASUSS,,
+114,Seguro Social Universitario de Oruro,SSUORU,deptosegurosssuo@gmail.com,www.ssuoruro.gob.bo
+115,Escuela Nacional de Salud,ENS,ens@minsalud.gob.bo,https://ens.minsalud.gob.bo/
+116,Instituto Nacional de Salud Ocupacional,INSO,inso@minsalud.gob.bo,https://www.inso.gob.bo/
+117,Seguro Social Universitario de Tarija,SSUTAR,ssutarija@ssutarija.org.bo,www.ssutarija.org.bo
+118,Seguro Social Universitario de Beni,SSUBENI,ssutrinidad@hotmail.com,
+119,Agencia Nacional de Hidrocarburos,ANH,svidal@anh.gob.bo,
+120,Transportes Aéreos Bolivianos,TAB,informatica@tab-bolivia.com,https://tab-bolivia.com
+121,Administradora Boliviana de Carreteras,ABC,wgutierrez@abc.gob.bo,www.abc.gob.bo
+122,Dirección General de Aeronáutica Civil,DGAC,contacto@dgac.gob.bo,www.dgac.gob.bo/
+123,Entidad Ejecutora de Conversión a Gas Natural Vehicular,EEC-GNV,eecgnv@eecgnv.gob.bo,https://www.eecgnv.gob.bo
+124,"Empresa Municipal de Áreas Verdes, Parques y Forestación",EMAV-S,emav-s@hotmail.com,www.emavsucre.com

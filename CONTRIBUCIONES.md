@@ -2,3 +2,7 @@
 
 | Fecha | Integrante | Aporte | Evidencia (commit/archivo) |
 |---|---|---|---|
+| 11/12/2026 | Mariana Pinto | Organización del grupo, repositorio y estructura del proyecto | Commit inicial |
+| 11-12/12/2026 | Mariana Pinto | Selección e investigación del dataset (trámites gob.bo) | README, datos/original |
+| 12/12/2026 | Mariana Pinto | Normalización 1FN→BCNF, diccionario de datos, DER y Barker | informe/, diagramas/ |
+| 12/12/2026 | Mariana Pinto | Script de transformación, DDL (01) y carga de datos (02) | scripts/ |

@@ -2,10 +2,10 @@
 
 Responsable: Mariana Pinto (Integrante de modelado)
 Fuente: *Trámites del portal único de trámites de Bolivia (gob.bo)*, publicado en Hugging Face (`strymsg/gob.bo`), archivo `gobbo_tramites_pre.csv`, licencia **CC BY 4.0**.
-Volumen analizado: **1.315 trámites**, **26 columnas**, **125 instituciones**, **11 categorías**.
+Volumen analizado: **1.315 trámites**, **26 columnas**, **125 nombres de institución** (124 instituciones reales), **11 categorías**, oficinas en los **9 departamentos**.
 Motor objetivo: **MySQL 8**.
 
-> Todas las cifras de este documento se obtuvieron analizando el archivo original. Las consultas para repetir las comprobaciones en MySQL están en el **Anexo A**.
+> Todas las cifras de este documento se obtuvieron analizando el archivo original con `scripts/transformacion/transformar.py`, que también genera `datos/transformados/reporte_limpieza.md`.
 
 ---
 
@@ -31,7 +31,8 @@ TRAMITES_RAW( titulo, institucion, descripcion, contacto, web,
 | Clave | Comprobación |
 |---|---|
 | `{url}` | 1.315 valores distintos en 1.315 filas. Termina en un número (`https://www.gob.bo/tramite/851`) que es el **identificador del trámite** en el portal. |
-| `{titulo}` | 1.315 valores distintos. Es clave candidata, pero es un texto largo (hasta 236 caracteres) y podría repetirse en el futuro. |
+| `{titulo}` | **No es clave.** Hay 3 títulos que se repiten en instituciones distintas si se ignoran tildes y mayúsculas (p. ej. "DIPLOMA ACADEMICO" de la UMSS y "DIPLOMA ACADÉMICO" de la UATF). |
+| `{institucion, titulo}` | Sin repeticiones: es **clave candidata**. Se declara como `UNIQUE(institucion_id, titulo)`. |
 
 Se elige como clave el **identificador numérico extraído de la URL** (`tramite_id`).
 
@@ -40,8 +41,8 @@ Se elige como clave el **identificador numérico extraído de la URL** (`tramite
 | # | Dependencia | Verificación con los datos |
 |---|---|---|
 | DF1 | `tramite_id → titulo, descripcion, institucion, categoria, es_presencial, es_en_linea, procedimiento, duracion, calificacion, ultima_actualizacion, observaciones` | Clave de la tabla. |
-| DF2 | `institucion → contacto, web` | ✔ 0 instituciones con más de un correo o sitio web. |
-| DF3 | `(institucion, direccion_oficina) → telefono` | ✔ 0 violaciones en 263 oficinas distintas. |
+| DF2 | `institucion → contacto, web` | ✔ 0 instituciones con más de un correo o sitio web. 24 filas dicen "Sin correo electrónico". |
+| DF3 | `(institucion, direccion_oficina) → telefono, departamento` | ✔ 0 violaciones en 397 oficinas distintas. |
 | DF4 | `(direccion_oficina, hora_inicio) → hora_fin` | Horarios propios de cada oficina. |
 | DF5 | `cuenta_bancaria → banco` | ✔ Todas las cuentas son del Banco Unión. |
 | DF6 | `unidad_tiempo → equivalente_en_minutos` | 1 hora = 60, 1 día = 1.440, etc. |
@@ -57,7 +58,7 @@ Se elige como clave el **identificador numérico extraído de la URL** (`tramite
 | Columna | Problema | Datos |
 |---|---|---|
 | `requisitos` | Lista separada por saltos de línea, con numeración ("2.- …") y comas sobrantes. | 10.517 requisitos; hasta 94 en un solo trámite. |
-| `ubicaciones` | Varias oficinas en una celda, cada una con dirección, teléfono y horario. | 2.139 menciones de oficinas, pero solo **263 oficinas distintas**. |
+| `ubicaciones` | Varias oficinas en una celda, cada una con departamento (a veces), dirección, teléfono y horario. | 3.500 menciones de oficinas, pero solo **397 oficinas distintas**; 175 indican el departamento. |
 | `costo_descripcion` | Varios costos en una celda, cada uno con concepto, forma de pago, cuenta y monto. | 1.384 costos. |
 | `costo_montos`, `costo_formas`, `costo_conceptos`, `costo_ctas_bancarias`, `costo_bancos` | **Listas paralelas** que repiten lo que ya está en `costo_descripcion`. | Ej.: "Banco Unión" se repite hasta 38 veces en una celda. |
 | `horarios_atencion` | Lista de horarios que repite lo que ya está en `ubicaciones`. | — |
@@ -73,20 +74,24 @@ Se elige como clave el **identificador numérico extraído de la URL** (`tramite
 | **Inserción** | No se puede registrar una institución, una oficina o una cuenta bancaria si no tiene ningún trámite publicado. |
 | **Actualización** | El Ministerio de Educación tiene 170 trámites: si cambia su correo, hay que modificar 170 filas. Una oficina aparece en muchos trámites: si cambia su teléfono, hay que corregirlo en cada celda `ubicaciones`. |
 | **Eliminación** | Si se elimina el único trámite de una institución, se pierden su correo, su sitio web y sus oficinas. |
-| **Inconsistencia** | `num_ubicaciones` no coincide con las oficinas listadas en 244 trámites, y hay 7 oficinas con horarios distintos según el trámite. |
+| **Inconsistencia** | `num_ubicaciones` no coincide con las oficinas listadas en 4 trámites. El "Ministerio de Desarrollo Rural y Tierras" aparece con dos siglas distintas (MDRyT y MINDRT). |
 
 ### 0.5 Problemas de calidad (insumo para la limpieza)
 
 | Problema | Cantidad | Regla de limpieza propuesta |
 |---|---|---|
-| `marco_legal` contiene "Última actualización de la Información: …" (dato de otro campo, mal extraído). | 306 | Mover a `NULL`; la fecha ya está en `ultima_actualizacion`. |
+| `marco_legal` contiene "Última actualización de la Información: …" (dato de otro campo, mal extraído). | 304 | Mover a `NULL`; la fecha ya está en `ultima_actualizacion`. |
 | `marco_legal` contiene "Observaciones: …". | 153 | Mover el texto a `observaciones` si está vacío; si no, `NULL`. |
-| Costos sin monto. | 116 | Conservar con `monto = NULL`; no se eliminan. |
+| Costos sin monto. | 251 | Conservar con `monto = NULL` y `moneda = NULL`; no se eliminan. |
+| Costos sin concepto. | 328 | Concepto = "Sin concepto especificado". |
+| Contacto "Sin correo electrónico". | 24 filas | `correo = NULL`. |
+| Institución escrita con dos siglas (MDRyT / MINDRT). | 1 | Se unifica en una sola institución. |
+| Requisito repetido dentro del mismo trámite. | 650 | Se carga una sola vez por trámite. |
 | Costos totalmente vacíos (sin concepto, forma ni monto). | 70 | No se cargan; se documentan en el informe. |
-| Montos con punto ambiguo ("6.112 BS" vs. "38.50 BS"). | 15 con formato `9.999` | `9.999` = separador de miles; `999.99` = decimales. |
+| Montos con punto ambiguo ("6.112 BS" vs. "38.50 BS"). | 12 con formato `9.999` | `9.999` = separador de miles; `999.99` = decimales. |
 | Cuentas con espacios o texto ("1- 3400897", "1-4668220 (Banco Union)", "-"). | — | Quitar espacios y texto; "-" o vacío = sin cuenta (`NULL`). |
 | Requisitos con numeración y comas sobrantes ("3.- fotocopia de carnet de identidad.,"). | — | Quitar numeración y puntuación final, y unificar espacios. |
-| `num_ubicaciones` inconsistente. | 244 | **No se guarda**: se calcula con `COUNT(*)` en `tramite_oficina`. |
+| `num_ubicaciones` inconsistente. | 4 | **No se guarda**: se calcula con `COUNT(*)` en `tramite_oficina`. |
 | Valores nulos: `descripcion` 63, `requisitos` 82, `procedimiento` 194, `duracion` 472, `ultima_actualizacion` 71. | — | Se permiten `NULL` en esas columnas. |
 
 ### 0.6 Columnas derivadas o redundantes que se eliminan
@@ -123,7 +128,7 @@ PK = tramite_id
 TRAMITE_REQUISITO( tramite_id, orden, requisito )
 PK = (tramite_id, orden)
 
-TRAMITE_OFICINA_1FN( tramite_id, direccion, nombre_institucion, telefono, hora_inicio, hora_fin )
+TRAMITE_OFICINA_1FN( tramite_id, direccion, nombre_institucion, departamento, telefono, hora_inicio, hora_fin )
 PK = (tramite_id, direccion, hora_inicio)
 
 TRAMITE_COSTO( tramite_id, nro_costo, concepto, monto, moneda, forma_pago, cuenta, banco )
@@ -145,21 +150,21 @@ PK = (tramite_id, norma)
 |---|---|---|
 | TRAMITE | `tramite_id` (simple) | No puede haber: la clave es de un solo atributo. |
 | TRAMITE_REQUISITO | `(tramite_id, orden)` | No: el requisito depende de ambos. |
-| **TRAMITE_OFICINA_1FN** | `(tramite_id, direccion, hora_inicio)` | **Sí:** `direccion → nombre_institucion, telefono` (DF3) y `(direccion, hora_inicio) → hora_fin` (DF4). **Ninguno** depende del trámite. |
+| **TRAMITE_OFICINA_1FN** | `(tramite_id, direccion, hora_inicio)` | **Sí:** `direccion → nombre_institucion, departamento, telefono` (DF3) y `(direccion, hora_inicio) → hora_fin` (DF4). **Ninguno** depende del trámite. |
 | TRAMITE_COSTO | `(tramite_id, nro_costo)` | No: todos los atributos dependen del costo completo. |
 | TRAMITE_NORMA | `(tramite_id, norma)` | No tiene atributos no primos. |
 
 **Descomposición de TRAMITE_OFICINA_1FN:**
 
 ```
-OFICINA( direccion, nombre_institucion, telefono )   PK = direccion*
+OFICINA( direccion, nombre_institucion, departamento, telefono )   PK = direccion*
 HORARIO( direccion, hora_inicio, hora_fin )          PK = (direccion, hora_inicio)
 TRAMITE_OFICINA( tramite_id, direccion )             PK = (tramite_id, direccion)
 ```
 
 \* En el esquema físico la oficina recibe una clave sustituta (`oficina_id`), porque la dirección es un texto largo.
 
-**¿Qué resuelve?** Las 2.139 menciones de oficinas pasan a ser **263 oficinas** guardadas una sola vez. Cambiar el teléfono o el horario de una oficina es **una sola fila**. Se resuelve la relación **N:M entre trámite y oficina** con la entidad asociativa `TRAMITE_OFICINA`.
+**¿Qué resuelve?** Las 3.500 menciones de oficinas pasan a ser **397 oficinas** guardadas una sola vez. Cambiar el teléfono o el horario de una oficina es **una sola fila**. Se resuelve la relación **N:M entre trámite y oficina** con la entidad asociativa `TRAMITE_OFICINA`.
 
 ---
 
@@ -171,6 +176,7 @@ TRAMITE_OFICINA( tramite_id, direccion )             PK = (tramite_id, direccion
 |---|---|---|
 | TRAMITE | `tramite_id → nombre_institucion → sigla, contacto, web` (DF2) | Nueva tabla **INSTITUCION**. |
 | TRAMITE | `tramite_id → categoria` (texto repetido 11 valores) | Catálogo **CATEGORIA**. |
+| OFICINA | `departamento` (texto repetido, 9 valores) | Catálogo **DEPARTAMENTO**. |
 | TRAMITE | `tramite_id → unidad_tiempo → equivalente_minutos` (DF6) | Catálogo **UNIDAD_TIEMPO**. |
 | TRAMITE_COSTO | `(tramite_id, nro_costo) → cuenta → banco` (DF5) | Nueva tabla **CUENTA_BANCARIA** y catálogo **BANCO**. |
 | TRAMITE_COSTO | `forma_pago`, `moneda` (dominios cerrados repetidos) | Catálogos **FORMA_PAGO** y **MONEDA**. |
@@ -180,6 +186,7 @@ TRAMITE_OFICINA( tramite_id, direccion )             PK = (tramite_id, direccion
 **Esquema en 3FN:**
 
 ```
+DEPARTAMENTO(departamento_id, nombre)
 CATEGORIA(categoria_id, nombre)
 INSTITUCION(institucion_id, nombre, sigla, correo, sitio_web)
 UNIDAD_TIEMPO(unidad_tiempo_id, nombre, equivalente_minutos)
@@ -188,7 +195,7 @@ TRAMITE(tramite_id, titulo, descripcion, procedimiento, observaciones, es_presen
         fecha_actualizacion, institucion_id, categoria_id)
 REQUISITO(requisito_id, descripcion)
 TRAMITE_REQUISITO(tramite_id, requisito_id, orden)
-OFICINA(oficina_id, institucion_id, direccion, telefono)
+OFICINA(oficina_id, institucion_id, departamento_id, direccion, telefono)
 HORARIO(horario_id, oficina_id, hora_inicio, hora_fin)
 TRAMITE_OFICINA(tramite_id, oficina_id)
 FORMA_PAGO(forma_pago_id, nombre)
@@ -212,11 +219,11 @@ TRAMITE_NORMA(tramite_id, norma_id)
 
 | Tabla | Determinantes | ¿Superclave? |
 |---|---|---|
-| categoria, forma_pago, banco | `id`, `nombre` | Sí (PK y UNIQUE) |
+| departamento, categoria, forma_pago, banco | `id`, `nombre` | Sí (PK y UNIQUE) |
 | moneda | `moneda_id`, `codigo` | Sí |
 | unidad_tiempo | `unidad_tiempo_id`, `nombre` | Sí |
 | institucion | `institucion_id`, `nombre` | Sí |
-| tramite | `tramite_id`, `titulo` | Sí (ambos son claves candidatas: PK y UNIQUE) |
+| tramite | `tramite_id`, `(institucion_id, titulo)` | Sí (ambos son claves candidatas: PK y UNIQUE) |
 | requisito, norma | `id`, `descripcion` | Sí (UNIQUE por hash, ver diccionario) |
 | tramite_requisito | `(tramite_id, requisito_id)` | Sí |
 | oficina | `oficina_id`, `(institucion_id, direccion)` | Sí |
@@ -227,7 +234,7 @@ TRAMITE_NORMA(tramite_id, norma_id)
 
 **Conclusión: todas las tablas están en BCNF.**
 
-**Excepción razonada – `direccion → institucion`:** en los datos, ninguna dirección aparece en dos instituciones, así que esa DF "se cumple" por casualidad. **No** se toma como regla de negocio, porque en la realidad dos instituciones pueden compartir edificio. Por eso la clave alternativa de `oficina` es `(institucion_id, direccion)` y no solo `direccion`. Si se aceptara la DF como regla, `direccion` sería clave candidata y la tabla seguiría en BCNF, así que la decisión no rompe la forma normal.
+**Por qué la oficina se identifica con `(institucion_id, direccion)` y no solo con la dirección:** en los datos hay **4 direcciones compartidas por más de una institución** (edificios donde funcionan varias entidades). Por lo tanto `direccion → institucion` **no** se cumple, y la dirección sola no puede ser clave. La clave alternativa correcta es `(institucion_id, direccion)`, declarada como UNIQUE, y la tabla queda en BCNF.
 
 **Nota sobre cuentas compartidas:** 2 cuentas bancarias aparecen en trámites de **más de una institución**. Por eso `cuenta_bancaria` **no** tiene `institucion_id`: si lo tuviera, `numero → institucion_id` no se cumpliría.
 
@@ -248,7 +255,7 @@ Comprobación práctica (Anexo A):
 |---|---|
 | DF1 | `tramite` |
 | DF2 | `institucion` |
-| DF3 | `oficina` |
+| DF3 | `oficina` (incluye el departamento) |
 | DF4 | `horario` |
 | DF5 | `cuenta_bancaria` |
 | DF6 | `unidad_tiempo` |
@@ -258,18 +265,20 @@ Todas las dependencias se preservan.
 
 ---
 
-## 6. Esquema relacional final (16 tablas)
+## 6. Esquema relacional final (17 tablas)
 
 ```
+departamento(departamento_id PK, nombre UQ)
 categoria(categoria_id PK, nombre UQ)
 institucion(institucion_id PK, nombre UQ, sigla, correo, sitio_web)
 unidad_tiempo(unidad_tiempo_id PK, nombre UQ, equivalente_minutos)
-tramite(tramite_id PK, titulo UQ, descripcion, procedimiento, observaciones,
+tramite(tramite_id PK, titulo, descripcion, procedimiento, observaciones,
         es_presencial, es_en_linea, duracion_cantidad, unidad_tiempo_id FK,
-        calificacion, fecha_actualizacion, institucion_id FK, categoria_id FK)
+        calificacion, fecha_actualizacion, institucion_id FK, categoria_id FK,
+        UQ(institucion_id, titulo))
 requisito(requisito_id PK, descripcion, descripcion_hash UQ)
 tramite_requisito(tramite_id FK, requisito_id FK, orden)  PK(tramite_id, requisito_id)
-oficina(oficina_id PK, institucion_id FK, direccion, telefono, UQ(institucion_id, direccion))
+oficina(oficina_id PK, institucion_id FK, departamento_id FK, direccion, telefono, UQ(institucion_id, direccion))
 horario(horario_id PK, oficina_id FK, hora_inicio, hora_fin, UQ(oficina_id, hora_inicio))
 tramite_oficina(tramite_id FK, oficina_id FK)  PK(tramite_id, oficina_id)
 forma_pago(forma_pago_id PK, nombre UQ)
@@ -285,28 +294,17 @@ Tipos y restricciones: ver `diccionario_datos.md`.
 
 ---
 
-## Anexo A – Consultas de verificación (sobre la tabla de staging `tramites_raw`)
+## Anexo A – Comprobación de la transformación
+
+1. `python scripts/transformacion/transformar.py` vuelve a generar las tablas desde el CSV original y escribe todas las cifras en `datos/transformados/reporte_limpieza.md`.
+2. Al final de `scripts/02_carga_datos.sql` hay una consulta que compara las filas cargadas en MySQL con las esperadas. Todas deben decir **OK**.
+
+Filas resultantes: departamento 9 · categoria 11 · institucion 124 · unidad_tiempo 4 · forma_pago 3 · moneda 3 · banco 1 · requisito 6.944 · norma 382 · **tramite 1.315** · oficina 397 · cuenta_bancaria 50 · horario 605 · tramite_requisito 9.863 · tramite_oficina 3.500 · tramite_norma 1.134 · costo 1.314.
+
+Reconstrucción sin pérdida (debe devolver 1.315):
 
 ```sql
--- Q1: url y titulo son únicos (esperado: 1315 y 1315)
-SELECT COUNT(DISTINCT url), COUNT(DISTINCT titulo) FROM tramites_raw;
-
--- Q2: una institución tiene un solo correo y web (esperado: 0 filas)
-SELECT institucion FROM tramites_raw GROUP BY institucion
-HAVING COUNT(DISTINCT contacto) > 1 OR COUNT(DISTINCT web) > 1;
-
--- Q3: campos con datos de otro campo en marco_legal (esperado: 306 y 153)
-SELECT SUM(marco_legal LIKE 'Última actualización%'),
-       SUM(marco_legal LIKE 'Observaciones%') FROM tramites_raw;
-
--- Q4: trámites por categoría (11 categorías)
-SELECT categoria, COUNT(*) FROM tramites_raw GROUP BY categoria ORDER BY 2 DESC;
-
--- Q5: reconstrucción (después de cargar las tablas normalizadas)
 SELECT COUNT(*) FROM tramite t
 JOIN institucion i ON i.institucion_id = t.institucion_id
-JOIN categoria c   ON c.categoria_id   = t.categoria_id;   -- = trámites cargados
-
--- Q6: oficinas distintas (esperado: 263, salvo correcciones de limpieza)
-SELECT COUNT(*) FROM oficina;
+JOIN categoria c   ON c.categoria_id   = t.categoria_id;
 ```

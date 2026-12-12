@@ -40,10 +40,18 @@ CONTRIBUCIONES.md  -> registro de aportes de cada integrante
 
 ## Reconstruir la base desde cero
 
-Ejecutar los scripts **en este orden**:
+**Opcional – volver a generar los datos limpios** (necesita Python 3, sin librerías extra):
 
-1. `scripts/01_creacion_esquema.sql`
-2. `scripts/02_carga_datos.sql`
+```
+python scripts/transformacion/transformar.py
+```
+
+Esto lee `datos/original/gobbo_tramites_pre.csv` y vuelve a crear `datos/transformados/*.csv`, `datos/transformados/reporte_limpieza.md` y `scripts/02_carga_datos.sql`.
+
+**En MySQL 8** (Workbench: *File → Open SQL Script* y ejecutar con el rayo ⚡; o en terminal: `mysql -u root -p < archivo.sql`), en este orden:
+
+1. `scripts/01_creacion_esquema.sql` → crea la base `tramites_bo` y las 17 tablas
+2. `scripts/02_carga_datos.sql` → carga los datos; al final muestra una tabla de verificación (todo debe decir **OK**)
 3. `scripts/03_vistas.sql`
 4. `scripts/04_funciones.sql`
 5. `scripts/05_triggers.sql`

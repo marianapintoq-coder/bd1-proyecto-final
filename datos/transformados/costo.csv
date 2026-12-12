@@ -1,0 +1,1315 @@
+costo_id,tramite_id,concepto,monto,moneda_id,forma_pago_id,cuenta_id
+1,1337,arancel,78.0,1,1,
+2,14,Instituciones estatales con oficinas en el edificio (entre semana por 8 horas),6112.0,1,2,1
+3,14,Instituciones estatales con oficinas en el edificio (entre semana por 4 horas),3056.0,1,2,1
+4,14,"Otras Instituciones estatales, instituciones privadas y particulares (entre semana por 4 horas)",3358.0,1,2,1
+5,14,"Otras Instituciones estatales, Instituciones privadas y particulares (entre semana por 8 horas)",6716.0,1,2,1
+6,14,"Costo mínimo (Autorizado por el Ministerio de Obras Publicas, Servicios y Vivienda) fines de semana y feriados",2216.0,1,2,1
+7,14,Instituciones estatales con oficinas en el edificio (Fines de semana y feriados por 4 horas),3361.0,1,2,1
+8,14,Instituciones estatales con oficinas en el edificio (Fines de semana y feriados por 8 horas),6723.0,1,2,1
+9,14,"Otras Instituciones estatales, Instituciones privadas y particulares (Fines de semana y feriados por 4 horas)",3693.0,1,2,1
+10,14,"Otras Instituciones estatales, Instituciones privadas y particulares (Fines de semana y feriados por 8 horas)",7388.0,1,2,1
+11,14,"Costo minimo (Autorizado por el Ministerio de Obras Publicas, Servicios y Vivienda)",2014.0,1,2,1
+12,1406,credencial de artista,25.0,1,2,2
+13,1408,cancelar previa revision y autorizacion,40.0,1,2,2
+14,1408,cancelar previa revision y autorizacion,8.0,1,2,2
+15,1407,se cancela previa autorizacion de técnico inspector.,40.0,1,2,2
+16,1407,se cancela previa autorizacion de técnico inspector.,8.0,1,2,2
+17,1409,cancelación previa revision y autorizacion,40.0,1,2,2
+18,1409,cancelación previa revision y autorizacion,8.0,1,2,2
+19,2659,Sin concepto especificado,697.0,1,2,3
+20,2662,Certificado de Distribución de obra Cinematográfica o Audiovisual Extranjera,21.0,1,2,3
+21,2624,Planillas de Bs. 1 a Bs. 100.000,23.0,1,2,4
+22,2624,Planillas de Bs. 100.001 en adelante,45.0,1,2,4
+23,695,NIVEL B Profesional Extranjero Nuevo,300.0,1,2,4
+24,695,NIVEL A Profesional Nacional Nuevo,300.0,1,2,4
+25,695,NIVEL A Profesional Nacional Renovación,200.0,1,2,4
+26,695,NIVEL A Profesional Extranjero Nuevo,400.0,1,2,4
+27,695,NIVEL A Profesional Extranjero Renovación,250.0,1,2,4
+28,695,NIVEL B Profesional Nacional Nuevo,200.0,1,2,4
+29,695,NIVEL B Profesional Nacional Renovación,100.0,1,2,4
+30,695,NIVEL B Profesional Extranjero Renovación,200.0,1,2,4
+31,695,NIVEL C Profesional Nacional Nuevo,100.0,1,2,4
+32,695,NIVEL C Profesional Nacional Renovación,75.0,1,2,4
+33,695,NIVEL C Profesional Extranjero Nuevo,200.0,1,2,4
+34,695,NIVEL C Profesional Extranjero Renovación,150.0,1,2,4
+35,695,Persona o Técnico Nacional Nuevo o Renovación,50.0,1,2,4
+36,695,Persona o Técnico Extranjero Nuevo o Renovación,100.0,1,2,4
+37,2461,Solicitud de registro de signo distintivo y titulo de Concesión,750.0,1,2,5
+38,2461,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+39,712,Montos menores a Bs. 10.000,20.0,1,2,4
+40,712,Montos mayores a Bs. 10.001,40.0,1,2,4
+41,16,Solicitud de Patente,800.0,1,2,5
+42,16,Anualidad,1000.0,1,2,5
+43,16,SENAPI (pago por segunda parte ),1000.0,1,2,5
+44,16,Pago a Gaceta oficial de Bolivia,400.0,1,2,6
+45,2926,PAGO POR SERVICIO,1000.0,1,2,7
+46,806,Costo del Certificado de Número de Identificación Minera – NIM,340.0,1,2,8
+47,1415,pago por (FORMM-02) de Compra y Venta Interna de Minerales y Metales,25.0,1,2,8
+48,2706,Costo de Actualizacion del Certificado de Número de Identificación Minera – NIM,230.0,1,2,8
+49,192,Declaración Jurada,,,3,
+50,19,Solicitud de Patente,400.0,1,2,5
+51,19,Pago a Gaceta oficial de Bolivia,200.0,1,2,6
+52,19,Pago de anualidad,500.0,1,2,5
+53,19,SENAPI (pago por segunda parte ),500.0,1,2,5
+54,80,Sin concepto especificado,90.0,1,2,
+55,2487,Pago de tasa de Oposición,200.0,1,2,5
+56,2487,Pago por notificación,50.0,1,2,5
+57,2707,Costo certificado de Número de Identificacion de Agente de Retención - NIAR,300.0,1,2,8
+58,2484,Pago de tasa de Oposición,200.0,1,2,5
+59,2484,Pago por notificación,50.0,1,2,5
+60,1397,pago por tramite de registro,50.0,1,2,9
+61,2459,Solicitud de registro de signo distintivo y titulo de Concesión,750.0,1,2,5
+62,2459,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+63,21,Solicitud de registro de signo distintivo y título de concesión,750.0,1,2,5
+64,21,Pago a Gaceta Oficial de Bolivia,255.0,1,2,6
+65,108,Sin concepto especificado,60.0,1,2,9
+66,111,Sin concepto especificado,100.0,1,2,9
+67,113,Sin concepto especificado,30.0,1,2,9
+68,2472,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+69,2472,Solicitud de Registro de marca colectiva,750.0,1,2,5
+70,2708,Costo de actualizacion de Número de Identificación de Agente de Retención - NIAR,300.0,1,2,8
+71,3169,Adquisición de folder y solicitud de pago en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+72,3169,Adquisición de folder y solicitud de pago en la cuenta fiscal de la MUSERPOL.,,,1,
+73,2485,Pago de tasa de Oposición,400.0,1,2,5
+74,2485,Pago por notificación,50.0,1,2,5
+75,3166,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+76,3166,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+77,615,Sin concepto especificado,300.0,1,2,11
+78,2464,Solicitud de registro de signo distintivo y titulo de Concesión,750.0,1,2,5
+79,2464,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+80,3086,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+81,3086,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+82,22,Solicitud de registro de signo distintivo y titulo de Concesión,750.0,1,2,5
+83,22,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+84,2471,Declaración de una Denominación de Origen,500.0,1,2,5
+85,2471,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+86,3167,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+87,3167,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+88,3167,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+89,20,Solicitud de diseño industrial,600.0,1,2,5
+90,20,Pago a Gaceta oficial de Bolivia,400.0,1,2,6
+91,2469,Solicitud de registro de signo distintivo (Lema comercial),750.0,1,2,5
+92,2469,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+93,3087,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+94,3087,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+95,3168,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,2,10
+96,3168,Adquisición de folder y formularios en la cuenta fiscal de la MUSERPOL.,25.0,1,1,
+97,2509,Pago por modificaciones de datos en registro de Marca - Renovación - Persona Natural y/o Jurídica Nacional,500.0,1,2,5
+98,2509,Pago por modificaciones de datos en registro de Marca - Renovación - Persona Natural y/o Jurídica Extranjera,1000.0,1,2,5
+99,18,Solicitud diseño industrial,300.0,1,2,5
+100,18,Pago a Gaceta oficial de Bolivia,200.0,1,2,6
+101,2505,Pago por modificaciones de datos en registro de Marca - Transferencia - Persona Natural y/o Jurídica Nacional,250.0,1,2,5
+102,2505,Pago por modificaciones de datos en registro de Marca - Transferencia - Persona Natural y/o Jurídica Extranjera,500.0,1,2,5
+103,2488,Pago de tasa de Oposición,400.0,1,2,5
+104,2488,TASA POR CONCEPTO DE NOTIFICACIÓN,50.0,1,1,5
+105,2489,Pago por modificaciones de datos en registro de Marca - cambio de domicilio Persona natural y/o Jurídica Nacional,200.0,1,2,5
+106,2489,Pago por modificaciones de datos en registro de Marca - cambio de domicilio Persona natural y/o Jurídica Extranjera,400.0,1,2,5
+107,2474,Pago de tasa de Oposición,250.0,1,2,5
+108,2474,Pago por notificación,50.0,1,2,5
+109,2479,Pago de tasa de Oposición,200.0,1,2,5
+110,2479,Pago por notificación,50.0,1,2,5
+111,2460,solicitud de registro de signo distintivo y titulo de Concesión,1500.0,1,2,5
+112,2460,Pago a Gaceta oficial de Bolivia,510.0,1,2,6
+113,17,Solicitud de Patente,700.0,1,2,5
+114,17,Anualidad,1000.0,1,2,5
+115,17,Senapi (pago por segunda parte),1000.0,1,2,5
+116,17,Pago a Gaceta oficial de Bolivia,400.0,1,2,6
+117,2561,"Registro de obras artísticas (fonogramas), para personas naturales y juridicas extranjeras.",200.0,1,2,5
+118,2561,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+119,2477,Pago de tasa de Oposición,250.0,1,2,5
+120,2477,Pago por notificación,50.0,1,2,5
+121,2462,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+122,2462,Solicitud de registro de signo distintivo y titulo de Concesión,750.0,1,2,5
+123,2493,Pago por modificaciones de datos en registro de Marca - Cambio de nombre - Persona Natural y/o Jurídica Nacional,200.0,1,2,5
+124,2493,Pago por modificaciones de datos en registro de Marca - Cambio de nombre - Persona Natural y/o Jurídica Extranjera,400.0,1,2,5
+125,2466,Solicitud de registro de lema comercial,750.0,1,2,5
+126,2466,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+127,2470,Solicitud de registro de signo distintivo (lema comercial),1500.0,1,2,5
+128,2470,Pago a Gaceta oficial de Bolivia,510.0,1,2,6
+129,2556,Registro de obras artísticas (escénicas),100.0,1,2,5
+130,2556,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+131,2467,Pago a Gaceta oficial de Bolivia,255.0,1,2,6
+132,2467,Solicitud de registro de lema comercial,750.0,1,2,5
+133,2482,Pago de tasa de Oposición,200.0,1,2,5
+134,2482,Pago por notificación,50.0,1,2,5
+135,2475,Pago de tasa de Oposición,500.0,1,2,5
+136,2475,Pago por notificación,50.0,1,2,5
+137,2478,Pago de tasa de Oposición,500.0,1,2,5
+138,2478,Pago por notificación,50.0,1,2,5
+139,2483,Pago de tasa de Oposición,400.0,1,2,5
+140,2483,Pago por notificación,50.0,1,2,5
+141,2497,Pago por modificaciones de datos en registro de Marca - Fusión - Persona Natural y/o Jurídica Nacional,200.0,1,2,5
+142,2497,Pago por modificaciones de datos en registro de Marca - Fusión - Persona Natural y/o Jurídica Extranjera,400.0,1,2,5
+143,294,Certificado de Registro o Inscripción,3100.0,1,2,12
+144,294,Certificado de Registro o Inscripción,1900.0,1,2,12
+145,294,Certificado de Registro o Inscripción,900.0,1,2,12
+146,294,Certificado de Registro o Inscripción,4500.0,1,2,12
+147,294,Certificado de Registro o Inscripción,300.0,1,2,12
+148,294,Certificado de Registro o Inscripción,60.0,1,2,12
+149,294,Certificado de Registro o Inscripción,20.0,1,2,12
+150,1538,Licencia Previa,80.0,1,2,12
+151,1368,pago por multa,1000.0,1,2,13
+152,2877,Legalización de Título de Bachiller - Gestiones Pasadas,62.0,1,1,
+153,2877,Sin concepto especificado,,,3,
+154,2810,Legalización de Título Profesional (Universidades Privadas),213.0,1,1,
+155,2810,Sin concepto especificado,,,3,
+156,60,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO SUPERIOR DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER PRIVADO.,550.0,1,1,14
+157,67,Sin concepto especificado,1200.0,1,2,15
+158,67,Sin concepto especificado,,,1,
+159,2705,Certificación de Lenguas,50.0,1,2,16
+160,2705,Sin concepto especificado,,,2,
+161,1550,Registro Domiciliario,15.0,1,2,17
+162,1663,LEGALIZACIÓN DE LOS CERTIFICADOS DE NOTAS Y/O LIBRETAS ELECTRONICAS.,6.0,1,1,
+163,160,Certificación,100.0,1,1,
+164,2548,"Registro, obras literarias, tesis, personas naturales y juridicas bolivianas.",100.0,1,2,5
+165,2548,Pago en la Gaceta,60.0,1,2,6
+166,64,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO DE UNIVERSIDAD PEDAGÓGICA,1200.0,1,2,15
+167,2558,"Registro de obras artísticas (musicales), para personas naturales y juridicas bolivianas.",100.0,1,2,5
+168,2558,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+169,1673,Valorado para Fotocopia Legalizada de Diploma de Bachiller,94.0,1,1,
+170,1482,Legalización,30.0,1,1,
+171,1660,PAGO DE VALORADO,20.0,1,1,
+172,2199,Valorado para Apostilla de fotocopia legalizada de Diploma de Bachiller,109.0,1,1,
+173,1638,Trámite de Título Profesional de Maestro (a),220.0,1,2,15
+174,1638,Trámite de Título Profesional de Maestro (a),20.0,1,1,
+175,2085,VALORADO PARA APOSTILLA DIPLOMA ACADEMICO,304.0,1,1,
+176,2564,"Registro de programas de ordenador, para personas naturales y juridicas bolivianas.",150.0,1,2,5
+177,2564,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+178,471,Sin concepto especificado,955.0,1,1,
+179,2918,Certificación de la Copia del Diploma de Bachiller,62.0,1,1,
+180,2918,Sin concepto especificado,,,3,
+181,2089,TITULO EN PROVISION NACIONAL - APOSTILLA,314.0,1,1,
+182,2027,Costo por la elaboración de la Resolución Administrativa,100.0,1,1,
+183,2114,Valorado para Apostilla Certificado de Notas,330.0,1,1,
+184,480,Sin concepto especificado,100.0,1,1,
+185,3227,Pago por Curso de Lengua Indígena Originario IPELC,,,2,
+186,2202,Valorado para Apostilla de fotocopia legalizada de titulo en Provisión Nacional,199.0,1,1,
+187,2554,"Registro de obras artísticas (Obras Dramáticas, Obras Coreográficas Pantomímicas, Pintura, Dibujo y otras), para personas naturales y juridicas bolivianas.",100.0,1,2,5
+188,2554,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+189,2875,Certificación de Certificados de Estudio de Unidades Educativas,13.0,1,1,
+190,2875,Sin concepto especificado,,,3,
+191,476,Sin concepto especificado,370.0,1,1,
+192,2843,Legalización de Títulos Profesionales - Técnico Superior,38.0,1,1,
+193,2843,Sin concepto especificado,,,1,
+194,2321,Papeleta Valorada,1407.0,1,1,
+195,1678,Derecho a Legalización,30.0,1,2,18
+196,1678,Folder Celeste mas timbre,10.0,1,2,18
+197,553,Sin concepto especificado,200.0,1,2,
+198,2562,"Registro de obras cinematográficas, para personas naturales y juridicas bolivianas.",150.0,1,2,5
+199,2562,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+200,803,Legalizaciones,150.0,1,1,
+201,502,Sin concepto especificado,1007.0,1,1,
+202,2103,Valorado Apostilla certificado Conversion de Notas,150.0,1,1,
+203,2106,Valorado Apostilla Certificado de Universidad Plena,134.0,1,1,
+204,2972,Pago por concepto de matriculacion estudiantes regulares antiguos,22.0,1,2,19
+205,2086,VALORADO PARA LA APOSTILLA DIPLOMA DE BACHILLER,219.0,1,1,
+206,53,"Diplomados, cursos especializados, cursos cortos y otros eventos de capacitación (cada evento de capacitación tiene un costo definido)",0.0,1,2,
+207,2876,Certificación de Certificado Global de Notas,54.0,1,1,
+208,2876,Sin concepto especificado,,,3,
+209,2898,Certificación de Libretas Escolares o Electrónicas,12.0,1,1,
+210,2898,Sin concepto especificado,,,3,
+211,2550,"Registro de obras literarias (libros), para personas naturales y juridicas bolivianas.",200.0,1,2,5
+212,2550,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+213,3027,Matriculacion,22.0,1,2,19
+214,2923,Legalización de Resolución Ministerial de Centros de Capacitación Técnica,107.0,1,1,
+215,2923,Sin concepto especificado,,,3,
+216,464,Sin concepto especificado,905.0,1,1,
+217,2317,Papeleta Valorada,1307.0,1,1,
+218,2841,Legalización de Títulos Profesionales - Técnico Medio,38.0,1,1,
+219,2841,Sin concepto especificado,,,3,
+220,804,Certificación de legal funcionamiento de la Universidad Boliviana,150.0,1,1,
+221,2842,Sin concepto especificado,213.0,1,1,
+222,2842,Sin concepto especificado,,,3,
+223,2836,Legalización de Resolución Ministerial de Titulo Profesional por Revalidación (otorgado por el Ministerio de Educación),213.0,1,1,
+224,2836,Sin concepto especificado,,,3,
+225,1679,Derecho a tramite por gestión,5.0,1,2,18
+226,1679,Folder Celeste mas timbre,10.0,1,2,18
+227,1679,Derecho a la Resolución Administrativa,100.0,1,2,18
+228,2917,Sin concepto especificado,54.0,1,1,
+229,2917,Sin concepto especificado,,,1,
+230,2917,Sin concepto especificado,,,3,
+231,2322,Papeleta Valorada,1807.0,1,1,
+232,521,Sin concepto especificado,61.0,1,1,
+233,2795,"DEPÓSITO BANCARIO- TRÁMITE DE CERTIFICADO SUPLETORIO DE TÍTULO EN PROVISIÓN NACIONAL, ACTUAL TÍTULO PROFESIONAL - PROFOCOM",400.0,1,1,14
+234,2902,Legalización de Título Profesional Magisterio,22.0,1,1,
+235,2902,Sin concepto especificado,,,3,
+236,2834,Legalización de Título Profesional por Revalidación (otorgado por el Ministerio de Educación),213.0,1,1,
+237,2834,Sin concepto especificado,,,1,
+238,2879,Certificación de Carga Horaria (Institutos),107.0,1,1,
+239,2879,Sin concepto especificado,,,3,
+240,47,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL UNIVERSIDADES PRIVADAS - TITULACIÓN CONJUNTA,1200.0,1,2,14
+241,2812,Legalización Certificados de Calificaciones de Universidad Estatal o Privada (Por Gestión),22.0,1,1,
+242,2812,Sin concepto especificado,,,3,
+243,69,"DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL LICENCIATURA, TÉCNICO SUPERIOR Y TÉCNICO MEDIO DE LA UNIVERSIDAD MILITAR ""MARISCAL BERNARDINO BILBAO RIOJA""",1300.0,1,1,14
+244,1690,Folder Celeste,10.0,1,2,18
+245,1690,Resolución Administrativa,100.0,1,2,18
+246,1690,Negligencia Administrativa U. E. Fiscal,200.0,1,2,18
+247,1690,Negligencia Administrativa U. E. Particular y de Convenio,500.0,1,2,18
+248,2922,Certificación de la copia del Certificado de Egreso (Institutos),62.0,1,1,
+249,2922,Sin concepto especificado,,,3,
+250,2551,"Registro de obras literarias (libro), para personas naturales y juridicas extranjeras.",400.0,1,2,5
+251,2551,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+252,2815,Legalización Carga horaria Universitaria (Por Gestón),,,1,
+253,2815,Legalización Certificado de Equivalencia de Notas,54.0,1,1,
+254,2815,Sin concepto especificado,,,3,
+255,142,Certificación,100.0,1,1,
+256,2323,Papeleta Valorada,2107.0,1,1,
+257,2853,Certificación Plan de Estudios Institutos,123.0,1,1,
+258,2853,Sin concepto especificado,,,3,
+259,1628,Recibo,10.0,1,1,
+260,1691,Folder Celeste,10.0,1,2,18
+261,1691,Resolución Administrativa,100.0,1,2,18
+262,1691,Costo tramite de 6to de Primaria a 4 de secundaria,121.0,1,2,18
+263,1691,Costo tramite de 5to de secundaria,154.0,1,2,18
+264,2675,Sin concepto especificado,47.0,1,1,
+265,3020,Pago Unico por Resolucion Administrativa para Rectificacion de Datos,100.0,1,1,
+266,2979,Pago para Legalización de Diploma de Bachiller,30.0,1,1,
+267,2998,Pago Unico para Inscripción a Escalafon RDA,47.0,1,1,
+268,1665,Por Concepto de costo de cartón de diploma supletorio,20.0,1,2,15
+269,1665,Por Concepto de costo de cartón de diploma supletorio,30.0,1,1,
+270,2113,Valorado Apostilla Plan de Estudios,120.0,1,1,
+271,3037,LEGALIZACION DE FOTOCOPIA DE CERTIFICADO DE TECNICO BASIO O AUXILIAR,20.0,1,1,
+272,2684,Sin concepto especificado,20.0,1,1,
+273,2825,Legalización de Títulos/Diplomas de Postgrado (Univerdidades Publicas),318.0,1,1,
+274,2825,Sin concepto especificado,,,3,
+275,2844,Sin concepto especificado,213.0,1,1,
+276,2844,Sin concepto especificado,,,3,
+277,2553,"Registro de obras literarias (Folletos y otras obras), para personas naturales y juridicas extranjeras.",100.0,1,2,5
+278,2553,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+279,2916,Legalización de Resolución de Revalidación de Titulo Extranjero de Técnico Superior en Educación,54.0,1,1,
+280,2916,Sin concepto especificado,,,3,
+281,2997,Pago Unico para Reconocimiento de Años de Servicio Para Director,71.0,1,1,
+282,2993,Pago Unico para Resolución Administrativa por horas paralelas,71.0,1,1,
+283,48,Sin concepto especificado,500.0,1,1,
+284,2996,COSTO UNICO,,,1,
+285,2996,Sin concepto especificado,20.0,1,1,
+286,2855,Certificación de Concentrado de Notas Historico Académico Record Académico,62.0,1,1,
+287,2855,Sin concepto especificado,,,3,
+288,2874,Certificación de Certificado de Notas (por Gestión) (Institutos),22.0,1,1,
+289,2874,Sin concepto especificado,,,3,
+290,1924,VALORADO PARA LEGALIZACIÓN DE FOTOCOPIA DE DIPLOMA ACADEMICO,154.0,1,1,
+291,2691,Sin concepto especificado,20.0,1,1,
+292,1489,Certificación,20.0,1,1,
+293,1632,Recibo,10.0,1,1,
+294,2818,Sin concepto especificado,,,1,
+295,2818,Legalización de Programa Analítico (Universidad Estatal o Privada),107.0,1,1,
+296,2818,Sin concepto especificado,,,3,
+297,2847,Sin concepto especificado,107.0,1,1,
+298,2847,Sin concepto especificado,,,3,
+299,1626,Recibo,10.0,1,1,
+300,2846,Legalización de Títulos Profesionales - Auxiliar de Enfermería,38.0,1,1,
+301,2846,Sin concepto especificado,,,3,
+302,2690,Sin concepto especificado,47.0,1,1,
+303,3180,"""Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Medio (Escuela Boliviana Intercultural de Música)""",38.0,1,1,
+304,3180,Sin concepto especificado,,,3,
+305,2883,Sin concepto especificado,54.0,1,1,
+306,2883,Sin concepto especificado,,,3,
+307,2920,Certificación de la Copia del Título Profesional de Maestría,318.0,1,1,
+308,2920,Sin concepto especificado,,,3,
+309,478,Sin concepto especificado,80.0,1,1,
+310,1510,Pago de trámite,0.0,2,1,
+311,1510,Pago de trámite,150.0,2,2,20
+312,2860,Legalización de Resolución Ministerial Instituto Privado,107.0,1,1,
+313,2860,Sin concepto especificado,,,3,
+314,2913,Sin concepto especificado,54.0,1,1,
+315,2913,Sin concepto especificado,,,3,
+316,2881,Certificación de Resolución Administrativa por Extravio de Diploma de Bachiller,62.0,1,1,
+317,2881,Sin concepto especificado,,,3,
+318,2904,"Legalización Licenciatura Magisterio (Profocom, Inicial)",22.0,1,1,
+319,2904,Sin concepto especificado,,,3,
+320,3095,Sin concepto especificado,,,1,
+321,3097,Sin concepto especificado,20.0,1,1,
+322,2566,"Registro de obras artísticas (obras contrato y otros actos), para personas naturales y juridicas bolivianas.",50.0,1,2,5
+323,2566,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+324,3098,Sin concepto especificado,80.0,1,1,
+325,2811,Legalización Diploma Académico (Universidades Privadas),213.0,1,1,
+326,2811,Sin concepto especificado,,,3,
+327,3096,Impresión de Formulario de Inscripción,,,1,
+328,66,"""DEPÓSITO BANCARIO- TÍTULO PROFESIONAL A NIVEL LICENCIATURA TÉCNICO MEDIO DE LA UNIVERSIDAD POLICIAL - TITULACIÓN CONJUNTA",550.0,1,1,14
+329,2565,"Registro de programas de ordenador, para personas naturales y juridicas extranjeras.",300.0,1,2,5
+330,2565,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+331,2827,Legalización de Copia de Resolución Ministerial de Títulos Profesionales (Universidades Privadas),213.0,1,1,
+332,2827,Sin concepto especificado,,,3,
+333,2854,Sin concepto especificado,213.0,1,1,
+334,2854,Sin concepto especificado,,,3,
+335,3072,LEG. FOTOC. RR-RCU-RS-RVR,54.0,1,1,
+336,2838,Certificación de Certificado de Universidad Plena de Universidades Privadas,107.0,1,1,
+337,2838,Sin concepto especificado,,,3,
+338,2858,Certificación de Convenio (Universidades),54.0,1,1,
+339,2858,Sin concepto especificado,,,3,
+340,2831,Certificación de original o fotocopia legalizada de Diploma de Bachiller,62.0,1,1,
+341,2831,Sin concepto especificado,,,3,
+342,2851,Certificación de Resolución Rectoral del Diploma Académico Original y/o Fotocopia,213.0,1,1,
+343,2851,Sin concepto especificado,,,3,
+344,479,Sin concepto especificado,100.0,1,1,
+345,2907,Sin concepto especificado,318.0,1,1,
+346,2907,Sin concepto especificado,,,3,
+347,2912,Otros Documentos Académicos,107.0,1,1,
+348,2912,Sin concepto especificado,,,3,
+349,2878,Sin concepto especificado,160.0,1,1,
+350,2878,Sin concepto especificado,,,3,
+351,2882,Certificación de Certificado de Estructura General del Internado Rotatorio,54.0,1,1,
+352,2882,Sin concepto especificado,,,3,
+353,2563,"Registro de obras cinematográficas, para personas naturales y juridicas extranjeras.",300.0,1,2,5
+354,2563,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+355,2813,Legalización Certificado Global de Notas (Universidad Estatal o Privada),54.0,1,1,
+356,2813,Sin concepto especificado,,,3,
+357,2567,"Registro de obras artísticas (obras contrato y otros actos), para personas naturales y juridicas extranjeras.",100.0,1,2,5
+358,2567,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+359,2108,Valorado Apostilla Certificación de Carga Horaria,150.0,1,1,
+360,2873,Certificación Certificado de Promedio General,22.0,1,1,
+361,2873,Sin concepto especificado,,,3,
+362,1631,Recibo,10.0,1,1,
+363,2098,Valorado para certificado acreditativo de Titulo en Provision Nacional,269.0,1,1,
+364,2552,"Registro de obras literarias (Folletos y otras obras), para personas naturales y juridicas bolivianas.",50.0,1,2,5
+365,2552,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+366,3024,Pago por Unidad Privada,500.0,1,1,
+367,3024,Pago por Unida Fiscal,100.0,1,1,
+368,456,Sin concepto especificado,900.0,1,1,
+369,2242,Valorado para Apostilla de programas Analiticos,684.0,1,1,
+370,2862,Legalización de Resolución Ministerial Instituto Público,54.0,1,1,
+371,2862,Sin concepto especificado,,,3,
+372,3062,Sin concepto especificado,24.0,1,1,
+373,2099,Valorado para certificado acreditativo de Diploma Academico,254.0,1,1,
+374,2200,Valorado para Apostilla de fotocopia legalizada de Diploma Academico,169.0,1,1,
+375,2555,"Registro de obras artísticas (Obras Dramáticas, Obras Coreográficas Pantomímicas, Pintura, Dibujo y otras), para personas naturales y juridicas extranjeras.",200.0,1,2,5
+376,2555,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+377,2559,"Registro de obras artísticas (musicales), para personas naturales y juridicas extranjeras.",200.0,1,2,5
+378,2559,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+379,962,Sin concepto especificado,100.0,1,2,
+380,1927,VALORADO PARA FOTOCOPIA LEGALIZADA DE TITULO DE POSGRADO,214.0,1,1,
+381,2869,Sin concepto especificado,128.0,1,1,
+382,2869,Sin concepto especificado,,,3,
+383,2886,Certificación de Certificado de Notas (Conservatorio Nacional de Música),54.0,1,1,
+384,2886,Sin concepto especificado,,,3,
+385,2989,Pago Fiscal y Convenio,0.0,1,1,
+386,2989,Pago de ingreso del Proyecto,500.0,1,1,
+387,2989,Pago de Inspección Ocular,400.0,1,1,
+388,1666,Por Concepto de convalidación estudios o Diploma extranjero,100.0,1,1,
+389,2999,Pago Unico para Tramite de Hoja de Categoria,47.0,1,1,
+390,2306,Papeleta Valorada,34.0,1,1,
+391,2549,"Registro de obras literarias (tesis), para personas naturales y juridicas extranjeras.",200.0,1,2,5
+392,2549,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+393,3063,LEG. FOTOC. TIT. PROV. NAL. ALUM. NAL,174.0,1,1,
+394,2560,"Registro de obras artísticas (fonogramas), para personas naturales y juridicas bolivianas.",100.0,1,2,5
+395,2560,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+396,2557,"Registro de obras artísticas (escénicas), para personas naturales y juridicas extranjeras.",200.0,1,2,5
+397,2557,Pago en la Gaceta Oficial de Bolivia,60.0,1,2,6
+398,2849,Certificación de Carga Horaria Institutos,123.0,1,1,
+399,2849,Sin concepto especificado,,,3,
+400,2105,Valorado para Apostilla de Certificacion al Mercosur,162.0,1,1,
+401,2324,Papeleta Valorada,203.0,1,1,
+402,1639,Certificado Supletorio de Título Profesional de Maestro(a),50.0,1,2,15
+403,1639,Certificado Supletorio de Título Profesional de Maestro(a),5.0,1,1,
+404,1949,"EL MONTO DE 50 BS ES PARA LA COMPRA DE CERTIFICADO DE EGRESO, EL 15 BS. ES PARA LEGALIZACIÓN DE CERTIFICADO DE EGRESO, 10 BS ES COMPRA DE CERTIFICADOS DE CALIFICACIONES Y EL DE 15 BS. ES PARA LA LEGALIZACIÓN DE CADA CERTIFICADO DE CALIFICACIONES",50.0,1,1,
+405,2840,Otros Documentos que cuente el Archivo Central,62.0,1,1,
+406,2840,Sin concepto especificado,,,3,
+407,2897,Legalización Título de Técnico Medio Bachiller - BTH,22.0,1,1,
+408,2897,Sin concepto especificado,,,3,
+409,457,Sin concepto especificado,870.0,1,1,
+410,1642,RECONOCIMIENTO DE AÑOS DOBLES EN FRONTERA,71.0,1,1,
+411,3064,LEG. FOTOC. RR POR EXCELENCIA,104.0,1,1,
+412,2901,Sin concepto especificado,107.0,1,1,
+413,2901,Sin concepto especificado,,,3,
+414,1630,Recibo,10.0,1,1,
+415,3060,LEG.FOTOC.DOC. VARIOS 1 EJEMPLARES,17.0,1,1,
+416,3065,VERIF. AUTENT. FOTOC. FOTOC. DIPL. ACADEMICO,10.0,1,1,
+417,3068,CERT. NO ATENTADO P/ESTUDIANTES,5.0,1,1,
+418,1633,Recibo,10.0,1,1,
+419,1641,RECONOCIMIENTO DE AÑOS DE SERVICIO DOCENTE PRESTADOS EN UNIDADES EDUCATIVAS PARTICULARES Y EN COMIBOL,71.0,1,1,
+420,1951,SE PAGA LOS 50 BS POR LA COMPRA DE CERTIFICADO DE CAPACITACIÓN Y 3 BS LA LEGALIZACION,50.0,1,1,
+421,3035,FORMULARIO UNICO,25.0,1,1,
+422,1634,Recibo,10.0,1,1,
+423,552,Sin concepto especificado,800.0,1,1,
+424,488,Sin concepto especificado,51.0,1,1,
+425,505,Sin concepto especificado,60.0,1,1,
+426,1920,LEGALIZACIÓN DE LA COPIA DE CERTIFICADO DE CAPACITACIÓN,3.0,1,1,
+427,2871,Certificación otros Documentos de Institutos.,54.0,1,1,
+428,2871,Sin concepto especificado,,,3,
+429,503,Sin concepto especificado,1107.0,1,1,
+430,3070,CERT. NO ATENTADO P/CONVOCAT DOCENCIA/AUXILIATURA,24.0,1,1,
+431,1640,INSCRIPCIÓN AL ESCALAFÓN DE LA CARRERA DOCENTE Y ASIGNACIÓN DE 5TA CATEGORÍA PARA DOCENTES EGRESADOS DE LAS ESCUELAS SUPERIORES DE FORMACIÓN DE MAESTROS (AS)),47.0,1,1,
+432,61,Institutos Técnicos Privados Técnico Medio,300.0,1,2,15
+433,61,Institutos Técnicos Fiscal Técnico Medio,100.0,1,2,15
+434,1627,Recibo,10.0,1,1,
+435,1947,EL DE 10 BS ES POR COMPRA DE VALORADO DE HISTORIAL ACADÉMICO Y EL DE 50 BS ES POR LA COMPRA DE CERTIFICADO DE EGRESO,10.0,1,1,
+436,2870,Certificación de Plan de Estudios con Carga Horaria (Institutos) .,160.0,1,1,
+437,2870,Sin concepto especificado,,,3,
+438,3061,LEG.FOTOC.DOC. VARIOS 2 EJEMPLARES,27.0,1,1,
+439,3067,VERIF. AUTENT. FOTOC. FOTOC. DIPL. BACHILLER,10.0,1,1,
+440,523,Sin concepto especificado,11.0,1,1,
+441,3012,Pago Unico por Resolución Administrativa,100.0,1,1,
+442,2318,Papeleta Valorada,1707.0,1,1,
+443,402,Sin concepto especificado,810.0,1,1,
+444,403,Sin concepto especificado,860.0,1,1,
+445,1629,Recibo,10.0,1,1,
+446,2310,Papeleta Valorada,5.0,1,1,
+447,2311,Papeleta Valorada,370.0,1,1,
+448,2319,Papeleta Valorada,2007.0,1,1,
+449,2859,Certificación de Certificado de Juramento (Instituto),62.0,1,1,
+450,2859,Sin concepto especificado,,,3,
+451,549,Sin concepto especificado,720.0,1,1,
+452,2981,Pago Unico para Legalización o Centralizadores de Notas,10.0,1,1,
+453,2994,Pago Unico para Resolución Administrativa de Horas Particulares,71.0,1,1,
+454,3066,VERIF. AUTENT. FOTOC. FOTOC. TIT. POSGRADO,10.0,1,1,
+455,3069,VERIF. AUTENT. FOTOC. FOTOC. TIT. PROV. NACIONAL,10.0,1,1,
+456,3071,CERT. NO ATENTADO P/ELEC. DOCENTES,14.0,1,1,
+457,3011,"Pago Unico por Resolucion Administrativa, Regularizacion y Rectificacion y Adicion de Notas",100.0,1,1,
+458,2995,Pago Unico para Reconocimiento de Años de Servicio para Personal Docente,71.0,1,1,
+459,2848,Certificación de Resolución Rectoral,213.0,1,1,
+460,2848,Sin concepto especificado,,,1,
+461,2867,Legalización Resolución Ministerial o Administrativa de Auxiliar de Enfermería,38.0,1,1,
+462,2867,Sin concepto especificado,,,3,
+463,3018,Pago Unico por Resolución de Homologación de Licencia Indefinida,100.0,1,1,
+464,2850,Certificación de Programas Analíticos Institutos,123.0,1,1,
+465,2850,Sin concepto especificado,,,3,
+466,2919,Certificación de la copia del Diploma Académico (Universidades Privadas),213.0,1,1,
+467,2919,Sin concepto especificado,,,3,
+468,1636,Recibo,10.0,1,1,
+469,2817,Legalización Plan de Estudios (Universidad Estatal y Privada),54.0,1,1,
+470,2817,Sin concepto especificado,,,3,
+471,2992,Pago de Valores Fiscales,521.0,1,1,
+472,2992,Pagos Unico para el Tramite de Titulo Profesional,47.0,1,1,
+473,2885,Certificación de Certificado de Plan de Estudio (Conservatorio Nacional de Música),54.0,1,1,
+474,2885,Sin concepto especificado,,,3,
+475,2977,POR CADA EJEMPLAR PREVIA AUTORICACION DE LA SUBDIRECCION DE EDUCACION SUPERIOR,20.0,1,1,
+476,3007,Pago Unico por el Memorial de Solicitud de Modificacion,100.0,1,1,
+477,2852,Sin concepto especificado,213.0,1,1,
+478,2852,Sin concepto especificado,,,1,
+479,2852,Sin concepto especificado,,,3,
+480,2852,Sin concepto especificado,,,3,
+481,3009,Pago Unico para el Certificado de Egreso de Supletorio,100.0,1,1,
+482,1635,Recibo,10.0,1,1,
+483,2914,Legalización de Resolución de Homologación de TPM Idioma Ingle Otorgados por las Universidades Públicas,54.0,1,1,
+484,2914,Sin concepto especificado,,,3,
+485,2987,Pago Unico para Certificados de Calificación,10.0,1,1,
+486,2983,"Pago Unico para Verifiación de Certifiaciones, Historiales Académicos, Defensa, Exámenes de Grado",,,1,
+487,2976,POR CADA EJEMPLAR,20.0,1,1,
+488,2991,Pago por Fiscal y Convenio Sin Costo,0.0,1,1,
+489,2991,Pago a Privados por Ingreso del Proyecto,500.0,1,1,
+490,2991,Pago por Inspección Ocular,400.0,1,1,
+491,3056,SUPLETORIO,30.0,1,1,
+492,3187,Legalización de Título Profesional - Licenciatura (Conservatorio Plurinacional de Música),213.0,1,1,
+493,3187,Sin concepto especificado,,,3,
+494,2865,Legalización Resolución Ministerial Técnico Medio,38.0,1,1,
+495,2865,Sin concepto especificado,,,3,
+496,2980,Pago de trámite para obtención de Supletorio,50.0,1,1,
+497,2985,Pago Unico por tramite para Legalización de Certificado de Egreso y Capacitación.,50.0,1,1,
+498,3008,Pago Unico del Memorial para la Solicitud de Modificación,100.0,1,1,
+499,2974,PAGO DE FORMULARIO UNICO DE TRAMITES,25.0,1,1,
+500,2868,Certificación del Certificado de Egreso de Escuelas Normalistas,80.0,1,1,
+501,2868,Sin concepto especificado,,,3,
+502,2816,Legalización de Certificado de Egreso,62.0,1,1,
+503,2816,Sin concepto especificado,,,3,
+504,2861,Sin concepto especificado,107.0,1,1,
+505,2861,Sin concepto especificado,,,3,
+506,2872,Sin concepto especificado,54.0,1,1,
+507,2872,Sin concepto especificado,,,3,
+508,3209,Legalización de Título Profesional - Técnico Superior (Escuela Boliviana Intercultural de Música),38.0,1,1,
+509,3209,Sin concepto especificado,,,3,
+510,719,Sin concepto especificado,240.0,1,2,
+511,2776,PAGO POR TÍTULO PROFESIONAL DE MAESTRO,240.0,1,1,
+512,2986,Pago Unico para compra de Certificado de Capacitación,50.0,1,1,
+513,3214,Legalización de Copia de Resolución Ministerial de Título Profesional - Licenciatura (Escuela Boliviana Intercultural de Danza),213.0,1,1,
+514,3214,Sin concepto especificado,,,3,
+515,2894,Sin concepto especificado,54.0,1,1,
+516,2894,Sin concepto especificado,,,3,
+517,2856,Certificación del Internado Hospitalario Rotatorio (Instituto),63.0,1,1,
+518,2856,Sin concepto especificado,,,3,
+519,2863,Legalización Resolución Ministerial Técnico Superior,38.0,1,1,
+520,2863,Sin concepto especificado,,,3,
+521,3216,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Superior (Escuela Boliviana Intercultural de Danza),38.0,1,1,
+522,3216,Sin concepto especificado,,,3,
+523,2839,Certificación de Documentos de las Escuelas Superiores de Formación de Maestros,93.0,1,1,
+524,2839,Sin concepto especificado,,,3,
+525,2887,Certificación de Certificado de Notas (Escuela de Bellas Artes),54.0,1,1,
+526,2887,Sin concepto especificado,,,3,
+527,2845,Legalización de Convenio que cuente el Archivo Central,62.0,1,1,
+528,2845,Sin concepto especificado,,,3,
+529,2915,Sin concepto especificado,54.0,1,1,
+530,2915,Sin concepto especificado,,,3,
+531,2857,Sin concepto especificado,160.0,1,1,
+532,2857,Sin concepto especificado,,,3,
+533,2864,Sin concepto especificado,107.0,1,1,
+534,2864,Sin concepto especificado,,,3,
+535,2785,DEPÓSITO BANCARIO- TÍTULO PROFESIONAL A NIVEL TÉCNICO SUPERIOR DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER FISCAL,250.0,1,1,14
+536,2880,Certificación de Certificado de Estructura General del Internado Rotatorio con Carga Horaria,160.0,1,1,
+537,2880,Sin concepto especificado,,,3,
+538,2796,"DEPÓSITO BANCARIO- TRÁMITE DE CERTIFICADO SUPLETORIO DE TÍTULO EN PROVISIÓN NACIONAL, ACTUAL TÍTULO PROFESIONAL - TÉCNICO SUPERIOR INSTITUTOS PRIVADOS",550.0,1,1,
+539,2900,Legalización de Título de Técnico Medio - Educación de Adultos,23.0,1,1,
+540,2900,Sin concepto especificado,,,3,
+541,2893,Sin concepto especificado,160.0,1,1,
+542,2893,Sin concepto especificado,,,3,
+543,2884,Certificación de Certificado de Alumno Regular (Conservatorio Nacional de Música),54.0,1,1,
+544,2884,Sin concepto especificado,,,3,
+545,2896,Legalización de Resoluciones Colegios/Escuelas,22.0,1,1,
+546,2896,Sin concepto especificado,,,3,
+547,2837,Certificado de Notas de Institutos,13.0,1,1,
+548,2837,Sin concepto especificado,,,1,
+549,2899,Legalización de Certificado de Competencias,23.0,1,1,
+550,2899,Sin concepto especificado,,,3,
+551,3217,Legalización de Título Profesional - Técnico Medio (Escuela Boliviana Intercultural de Danza),38.0,1,1,
+552,3217,Sin concepto especificado,,,3,
+553,2775,PAGO POR CERTIFICADOS SUPLETORIOS DE TÍTULO PROFESIONAL DE MAESTRO,55.0,1,1,
+554,2794,"DEPÓSITO BANCARIO- TRÁMITE DE CERTIFICADO SUPLETORIO DE TÍTULO EN PROVISIÓN NACIONAL, ACTUAL TÍTULO PROFESIONAL - UNIVERSIDADES INDÍGENAS",200.0,1,1,14
+555,2822,Legalización Resolución Ministerial de Apertura y/o Ampliación de Carreras,424.0,1,1,
+556,2822,Sin concepto especificado,,,3,
+557,2890,Sin concepto especificado,160.0,1,1,
+558,2890,Sin concepto especificado,,,3,
+559,2892,Sin concepto especificado,107.0,1,1,
+560,2892,Sin concepto especificado,,,3,
+561,2828,"Legalización de Copia de Estatuto de Universidades Privadas, Indígenas y de Régimen Especial",107.0,1,1,
+562,2828,Sin concepto especificado,,,3,
+563,3222,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Superior (Conservatorio Plurinacional de Música),38.0,1,1,
+564,3222,Sin concepto especificado,,,3,
+565,2905,Sin concepto especificado,107.0,1,1,
+566,2905,Sin concepto especificado,,,3,
+567,2909,Certificación de Nómina de Docentes,107.0,1,1,
+568,2909,Sin concepto especificado,,,3,
+569,2824,Legalización Acta de Defensa de Grado (Universidad Estatal y Privada),107.0,1,1,
+570,2824,Sin concepto especificado,,,3,
+571,3206,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Superior (Universidades Privadas),213.0,1,1,
+572,3206,Sin concepto especificado,,,3,
+573,2833,Certificación de Nota Ponderada,123.0,1,1,
+574,2833,Sin concepto especificado,,,3,
+575,2895,Sin concepto especificado,54.0,1,1,
+576,2895,Sin concepto especificado,,,3,
+577,2779,Derecho a Resolución Ministerial,500.0,1,2,21
+578,2779,Apertura del CCTP – Sede Central,2000.0,1,2,21
+579,2779,Interrupción y Reapertura,,,2,
+580,2779,Cambio de Domicilio de Sede Central o Subsede,600.0,1,2,21
+581,2779,Apertura de Subsede,2000.0,1,2,21
+582,2779,Cambio de Derecho Propietario,600.0,1,2,21
+583,2784,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO SUPERIOR DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER FISCAL Y DE CONVENIO,250.0,1,1,14
+584,2832,Legalización de Resoluciones Administrativas de Institutos,123.0,1,1,
+585,2832,Sin concepto especificado,,,3,
+586,2789,"DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL AUXILIAR EN ENFERMERÍA DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS PRIVADOS, PÚBLICOS, CONVENIO Y ESCUELAS NACIONALES DE SALUD",50.0,1,1,14
+587,2797,"DEPÓSITO BANCARIO- TRÁMITE DE CERTIFICADO SUPLETORIO DE TÍTULO EN PROVISIÓN NACIONAL, ACTUAL TÍTULO PROFESIONAL - TÉCNICO SUPERIOR INSTITUTOS PÚBLICOS",250.0,1,1,
+588,2783,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL UNIVERSIDADES PRIVADAS - TITULACIÓN CONJUNTA,1200.0,1,1,14
+589,2791,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO MEDIO (ÁREA DE SALUD) INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER PRIVADO,300.0,1,1,14
+590,2830,Certificación de Certificados de Calificaciones de Universidad (Semestral),11.0,1,1,
+591,2830,Sin concepto especificado,,,3,
+592,2835,Certificación de Título Profesional de Doctorado,318.0,1,1,
+593,2835,Sin concepto especificado,,,3,
+594,2889,Certificación de Tabla de Equivalencia con Carga Horaria,160.0,1,1,
+595,2889,Sin concepto especificado,,,1,
+596,2820,Legalización de Copia Resolución Secretarial o Ministerial (Universidades Privadas),213.0,1,1,
+597,2820,Sin concepto especificado,,,3,
+598,2908,Sin concepto especificado,54.0,1,1,
+599,2908,Sin concepto especificado,,,3,
+600,3207,Legalización de Título Profesional -Licenciatura (Escuela Boliviana Intercultural de Música),213.0,1,1,
+601,3207,Sin concepto especificado,,,3,
+602,2823,Legalización Resolución Rectoral de Convalidación de Materias,54.0,1,1,
+603,2823,Sin concepto especificado,,,3,
+604,2903,Sin concepto especificado,123.0,1,1,
+605,2903,Sin concepto especificado,,,3,
+606,2790,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO MEDIO (ÁREA DE SALUD) INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER FISCAL Y DE CONVENIO,100.0,1,1,14
+607,2891,Legalización Resolución Ministerial de Visación,12.0,1,1,
+608,2891,Sin concepto especificado,,,1,
+609,2788,"DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL DE LA ESCUELA NACIONAL DE SALUD Y ESCUELA TÉCNICA DE SALUD BOLIVIANO -JAPONESA DE COOPERACIÓN ANDINA, A NIVEL TÉCNICO MEDIO (ÁREA DE SALUD) (TITULACIÓN CONJUNTA)",100.0,1,1,14
+610,3203,Legalización de Título Profesional (UNIBOL),,,1,
+611,3203,Sin concepto especificado,,,3,
+612,3204,Legalización de Copia de Resolución Ministerial de Títulos Profesionales (UNIBOL).,213.0,1,1,
+613,3204,Sin concepto especificado,,,3,
+614,2786,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO MEDIO DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER FISCAL Y DE CONVENIO,100.0,1,1,14
+615,2787,DEPÓSITO BANCARIO- TRÁMITE DE TÍTULO PROFESIONAL A NIVEL TÉCNICO MEDIO DE INSTITUTOS TÉCNICOS Y TECNOLÓGICOS DE CARÁCTER PRIVADO,300.0,1,1,14
+616,3205,Legalización de Título Profesional - Técnico Superior (Universidades Privadas),213.0,1,1,
+617,3205,Sin concepto especificado,,,3,
+618,3208,Legalización de Copia de Resolución Ministerial de Título Profesional - Licenciatura (Escuela Boliviana Intercultural de Música),213.0,1,1,
+619,3208,Sin concepto especificado,,,3,
+620,3215,Legalización de Título Profesional - Técnico Superior (Escuela Boliviana Intercultural de Danza),38.0,1,1,
+621,3215,Sin concepto especificado,,,3,
+622,3221,Legalización de Título Profesional - Técnico Superior (Conservatorio Plurinacional de Música),38.0,1,1,
+623,3221,Sin concepto especificado,,,3,
+624,3212,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Medio (Escuela Boliviana Intercultural de Música),38.0,1,1,
+625,3212,Sin concepto especificado,,,3,
+626,3226,Certificación de Resolución Vicerrectoral,107.0,1,1,
+627,3226,Sin concepto especificado,,,3,
+628,3220,Legalización de Copia de Resolución Ministerial de Título Profesional - Licenciatura (Conservatorio Plurinacional de Música),213.0,1,1,
+629,3220,Sin concepto especificado,,,3,
+630,3211,Legalización de Título Profesional - Técnico Medio (Escuela Boliviana Intercultural de Música),38.0,1,1,
+631,3211,Sin concepto especificado,,,3,
+632,3210,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Superior (Escuela Boliviana Intercultural de Música),38.0,1,1,
+633,3210,Sin concepto especificado,,,3,
+634,3213,Legalización de Título Profesional - Licenciatura (Escuela Boliviana Intercultural de Danza),213.0,1,1,
+635,3213,Sin concepto especificado,,,3,
+636,3223,Legalización de Título Profesional - Técnico Medio (Conservatorio Plurinacional de Música),38.0,1,1,
+637,3223,Sin concepto especificado,,,3,
+638,3225,Certificación de Aprobación de Examen de Grado,107.0,1,1,
+639,3225,Sin concepto especificado,,,3,
+640,3218,Legalización de Copia de Resolución Ministerial de Título Profesional - Técnico Medio (Escuela Boliviana Intercultural de Danza),38.0,1,1,
+641,3218,Sin concepto especificado,,,3,
+642,3224,Legalización de Copia de Resolución Ministerial de Titulo Profesional - Técnico Medio (Conservatorio Plurinacional de Música),38.0,1,1,
+643,3224,Sin concepto especificado,,,3,
+644,2262,Solicitud en memorila,28.0,1,1,
+645,2255,solicitud en memorial,28.0,1,1,
+646,2256,Solicitud en memorial,28.0,1,1,
+647,2261,solicitud en memorial,28.0,1,1,
+648,2252,Solicitud en memorial,28.0,1,1,
+649,2257,solicitud en memorial,28.0,1,1,
+650,2260,Solicitud en memorial,28.0,1,1,
+651,2258,Solicitud en memorial,28.0,1,1,
+652,178,Arancel,36.0,1,1,
+653,3107,S.R.L./Soc. Colectiva y en Comandita Simple,455.0,1,3,
+654,3107,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+655,2528,Protocolización de minuta de transferencia.,300.0,1,1,
+656,1371,Pago del trámite en Administraciones Departamentales y DIGEMIG,300.0,2,2,20
+657,1371,Pago del trámite en Oficinas Fronterizas,300.0,2,1,
+658,3165,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+659,3165,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+660,3165,Sin concepto especificado,,,3,
+661,3165,Sin concepto especificado,,,3,
+662,3106,inscripción de comerciante individual o empresa unipersonal,130.0,1,3,
+663,179,Arancel,56.0,1,1,
+664,3113,Empresa Unipersonal,78.0,1,3,
+665,3113,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+666,3113,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+667,1373,Pago de trámite,250.0,2,2,20
+668,1373,Pago de trámite,250.0,2,2,20
+669,1373,Pago de trámite,250.0,2,2,20
+670,3158,Empresa Unipersonal,260.0,1,3,
+671,3158,S.R.L./Soc. Colectiva y en Comandita Simple,455.0,1,3,
+672,3158,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+673,3158,Prescripción (Sólo cuando la unidad económica deba más de 5 gestiones de actualización): S.R.L./Soc. Colectiva y en Comandita Simple,,,3,
+674,3158,Prescripción (Sólo cuando la unidad económica deba más de 5 gestiones de actualización): Empresa Unipersonal,78.0,1,3,
+675,3158,Prescripción (Sólo cuando la unidad económica deba más de 5 gestiones de actualización): S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+676,3158,"Publicación en la Gaceta Electrónica del Registro de Comercio: sin costo, solo aplicable cuando en la actualización se realice cambio de dirección.",0.0,1,3,
+677,1416,pago por formulario M-03,35.0,1,2,22
+678,3161,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+679,3161,Sin concepto especificado,584.5,1,3,
+680,3161,Sin concepto especificado,,,3,
+681,3161,Sin concepto especificado,,,3,
+682,3111,Empresa Unipersonal,78.0,1,3,
+683,3111,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+684,3111,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+685,1671,Formulario Valorado,10.0,1,1,
+686,3115,Empresa Unipersonal,78.0,1,3,
+687,3115,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+688,3115,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+689,2932,Autoridad de Fiscalización y Control de Cooperativas,1000.0,1,1,23
+690,230,Sin concepto especificado,300.0,1,2,23
+691,222,Sin concepto especificado,800.0,1,2,23
+692,3109,Empresa Unipersonal,78.0,1,3,
+693,3109,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+694,3109,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+695,229,Sin concepto especificado,100.0,1,2,23
+696,1574,Certificado de no propiedad,100.0,1,1,
+697,642,Certificado Digital para Persona Natural,80.0,1,2,24
+698,642,Sin concepto especificado,,,3,
+699,1418,Costo de trámite,950.0,2,2,20
+700,1418,Costo de trámite,950.0,2,2,20
+701,1418,Costo de trámite,1250.0,2,2,20
+702,1418,Costo de trámite,1550.0,2,2,20
+703,1418,Costo de trámite,100.0,2,2,20
+704,1418,Costo de trámite,100.0,2,2,20
+705,1418,Costo de trámite,1200.0,2,2,20
+706,1418,Costo de trámite,1900.0,2,2,20
+707,1418,Costo de trámite,0.0,2,2,20
+708,3114,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+709,3114,Empresa Unipersonal,78.0,1,3,
+710,3114,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+711,2457,Costo administrativo por devolución,50.0,1,2,25
+712,1420,Pago de trámite,250.0,2,2,20
+713,1420,Pago de trámite,250.0,2,2,20
+714,1420,Pago de trámite,150.0,2,2,20
+715,1420,Pago de trámite,150.0,2,2,20
+716,1420,Pago de trámite,350.0,2,2,20
+717,3112,Empresa Unipersonal,78.0,1,3,
+718,3112,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+719,3112,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+720,237,Sin concepto especificado,80.0,1,2,23
+721,2941,Autoridad de Fiscalización y Control de Cooperativas,,,1,
+722,2950,Autoridad de Fiscalización y Control de Cooperativas,,,1,
+723,2945,Autoridad de Fiscalización y Control de Cooperativas,500.0,1,1,23
+724,3126,S.R.L./Soc. Colectiva y en Comandita Simple,680.5,1,3,
+725,3126,S.A./S.A.M. y en Comandita por Acciones,875.0,1,3,
+726,3126,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+727,3126,Sin concepto especificado,,,3,
+728,3126,Sin concepto especificado,,,3,
+729,3126,Sin concepto especificado,,,3,
+730,2944,Autoridad de Fiscalización y Control de Cooperativas,500.0,1,1,23
+731,3119,Empresa Unipersonal,78.0,1,3,
+732,3119,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+733,3119,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+734,3147,Empresa Unipersonal,78.0,1,3,
+735,3147,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+736,3147,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+737,3147,Sin concepto especificado,,,3,
+738,3147,Sin concepto especificado,,,3,
+739,3147,Sin concepto especificado,,,3,
+740,1430,Pago de trámite,2000.0,2,2,20
+741,647,Certificado Digital para Persona Jurídica,95.0,1,3,24
+742,647,Sin concepto especificado,,,3,
+743,3054,Venta de Fotografías,,,2,
+744,1380,Pago de Trámite,500.0,2,2,20
+745,1380,Pago de Trámite,800.0,2,2,20
+746,1380,Pago de Trámite,1100.0,2,2,20
+747,1374,Pago de trámite,150.0,2,2,20
+748,1905,Carpeta de Compesación de Cotizaciones,25.0,1,1,
+749,3127,Empresa Unipersonal,272.0,1,3,
+750,3149,Empresa Unipersonal,140.0,1,3,
+751,3149,Publicación en la Gaceta Electrónica del Registro de Comercio,20.0,1,3,
+752,3149,Sin concepto especificado,,,3,
+753,3149,Sin concepto especificado,,,3,
+754,489,Compra de Folder,15.0,1,1,
+755,593,Certificado de Compensación de Cotizaciones,25.0,1,1,
+756,1372,Pago de trámite en DIGEMIG y Administraciones Departamentales,160.0,3,2,20
+757,1372,Pago de trámite de Oficina Fronteriza,160.0,3,1,
+758,3153,Empresa Unipersonal,140.0,1,3,
+759,3153,S.R.L./Soc. Colectiva y en Comandita Simple,245.0,1,3,
+760,3153,S.A./S.A.M. y en Comandita por Acciones,315.0,1,3,
+761,3153,Publicación en la Gaceta Electrónica del Registro de Comercio (Sólo para sociedad comercial),192.0,1,3,
+762,3153,Empresa Unipersonal: Cambio o Ampliación de Objeto SIN COSTO.,0.0,1,3,
+763,3153,Sin concepto especificado,,,3,
+764,3153,Sin concepto especificado,,,3,
+765,3153,Sin concepto especificado,,,3,
+766,3153,Sin concepto especificado,,,3,
+767,3153,Sin concepto especificado,,,3,
+768,3122,Certificado de área libre para industria minera estatal,100.0,1,2,26
+769,3122,Certificado de área libre para cooperativas mineras,100.0,1,2,26
+770,3142,Empresa Unipersonal,78.0,1,3,
+771,3142,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+772,3142,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+773,3142,Sin concepto especificado,,,3,
+774,3142,Sin concepto especificado,,,3,
+775,3142,Sin concepto especificado,,,3,
+776,1376,Pago de trámite,0.0,2,1,
+777,1376,Pago de trámite,500.0,2,2,20
+778,1376,Pago de trámite,0.0,2,1,
+779,1375,Pago de trámite,100.0,2,2,20
+780,1375,Pago de trámite,350.0,2,2,20
+781,1375,Pago de trámite,600.0,2,2,20
+782,3130,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+783,3130,Sin concepto especificado,,,3,
+784,1643,Formulario Valorado,10.0,1,1,
+785,1569,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+786,1622,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+787,1621,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+788,2958,Autoridad de Fiscalización y Control de Cooperativas,300.0,1,1,23
+789,1619,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+790,3110,Empresa Unipersonal,78.0,1,3,
+791,3110,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+792,3110,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+793,1617,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+794,3157,Empresa Unipersonal,260.0,1,3,
+795,3157,S.R.L./Soc. Colectiva y en Comandita Simple,455.0,1,3,
+796,3157,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+797,3157,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+798,3157,Sin concepto especificado,,,3,
+799,3157,Sin concepto especificado,,,3,
+800,3157,Sin concepto especificado,,,3,
+801,3157,Sin concepto especificado,,,3,
+802,1435,Pago de trámite,150.0,2,2,20
+803,1435,Pago de trámite,50.0,2,2,20
+804,1620,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+805,1624,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE TRIPULANTE,0.0,3,2,27
+806,2948,Autoridad de Fiscalización y Control de Cooperativas,300.0,1,1,23
+807,1623,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+808,2539,Protocolización de personería,400.0,1,1,
+809,1618,PAGO POR SERVICIO - EL COSTO DEPENDE DEL TIPO DE EMBARCACIÓN,,,2,
+810,2951,Autoridad de Fiscalización y Control de Cooperativas,100.0,1,1,23
+811,1672,Formulario Valorado,5.0,1,1,
+812,3152,Empresa Unipersonal,140.0,1,3,
+813,3152,S.R.L./Soc. Colectiva y en Comandita Simple,245.0,1,3,
+814,3152,S.A./S.A.M. y en Comandita por Acciones,315.0,1,3,
+815,3152,Publicación en la Gaceta Electrónica del Registro de Comercio (Sólo para sociedad comercial),192.0,1,3,
+816,3152,Sin concepto especificado,,,3,
+817,3152,Sin concepto especificado,,,3,
+818,3152,Sin concepto especificado,,,3,
+819,3152,Sin concepto especificado,,,3,
+820,3150,S.R.L.,245.0,1,3,
+821,3150,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+822,3150,Sin concepto especificado,,,3,
+823,3150,Sin concepto especificado,,,3,
+824,1668,Formulario Valorado,5.0,1,1,
+825,3108,Empresa Unipersonal,80.0,1,3,
+826,3108,S. R. L./Soc. Colectiva y en Comandita Simple,140.0,1,3,
+827,3108,"Si la solicitud versa sobre toda la base de datos del Registro de Comercio, más de un tipo societario, más de una actividad comercial",400.0,1,3,
+828,3108,S.A./S.A.M. y en Comandita por Acciones,180.0,1,3,
+829,3164,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+830,3164,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+831,3164,Sin concepto especificado,,,3,
+832,3164,Sin concepto especificado,,,3,
+833,3145,Empresa Unipersonal,78.0,1,3,
+834,3145,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+835,3145,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+836,3145,Sin concepto especificado,,,3,
+837,3145,Sin concepto especificado,,,3,
+838,3145,Sin concepto especificado,,,3,
+839,1379,Pago de Trámite,50.0,2,1,
+840,1379,Pago de Trámite,50.0,2,2,20
+841,3148,Empresa Unipersonal,130.0,1,3,
+842,3148,S.R.L./Soc. Colectiva y en Comandita Simple,455.0,1,3,
+843,3148,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+844,3148,Sin concepto especificado,,,3,
+845,3148,Sin concepto especificado,,,3,
+846,3148,Sin concepto especificado,,,3,
+847,3124,S.R.L./Soc. Colectiva y en Comandita Simple,680.5,1,3,
+848,3124,S.A./S.A.M. y en Comandita por Acciones y Entidad Financiera de Vivienda (E.F.V.),875.0,1,3,
+849,3124,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+850,3124,Sin concepto especificado,,,1,
+851,3124,Sin concepto especificado,,,3,
+852,3124,Sin concepto especificado,,,3,
+853,3146,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+854,3146,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+855,3146,Sin concepto especificado,,,3,
+856,3146,Sin concepto especificado,,,3,
+857,3135,Empresa Unipersonal,78.0,1,3,
+858,3135,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+859,3135,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+860,1644,Formulario Valorado,10.0,1,1,
+861,3160,Sin concepto especificado,584.5,1,3,
+862,3160,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+863,3160,Sin concepto especificado,,,3,
+864,3160,Sin concepto especificado,,,3,
+865,2939,Autoridad de Fiscalización y Control de Cooperativas,,,1,
+866,3134,Empresa Unipersonal,78.0,1,3,
+867,3134,S.R.L./Soc. Colectiva y en Comandita Simple,,,3,
+868,3134,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+869,3159,"Empresa Unipersonal, S.R.L./Soc. Colectiva y en Comandita Simple, S.A./S.A.M. y en Comandita por Acciones",584.5,1,3,
+870,3159,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+871,3159,Sin concepto especificado,,,3,
+872,3159,Sin concepto especificado,,,3,
+873,3117,Empresa Unipersonal,78.0,1,3,
+874,3117,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+875,3117,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+876,2942,Autoridad de Fiscalización y Control de Cooperativas,800.0,1,1,23
+877,2953,Autoridad de Fiscalización y Control de Cooperativas,200.0,1,1,23
+878,3144,Empresa Unipersonal,78.0,1,3,
+879,3144,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+880,3144,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+881,3144,Sin concepto especificado,,,3,
+882,3144,Sin concepto especificado,,,3,
+883,3144,Sin concepto especificado,,,3,
+884,2943,Autoridad de Fiscalización y Control de Cooperativas,500.0,1,1,23
+885,2956,Autoridad de Fiscalización y Control de Cooperativas,200.0,1,1,23
+886,3163,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+887,3163,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+888,3163,Sin concepto especificado,,,3,
+889,3163,Sin concepto especificado,,,3,
+890,3131,Empresa Unipersonal,78.0,1,3,
+891,3131,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+892,3131,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+893,2957,Autoridad de Fiscalización y Control de Cooperativas,200.0,1,1,23
+894,3121,Empresa Unipersonal,272.0,1,3,
+895,3121,S.R.L./Soc. Colectiva y en Comandita Simple,680.5,1,3,
+896,3121,S.A./S.A.M. y en Comandita por Acciones,875.0,1,3,
+897,3121,Sin concepto especificado,,,3,
+898,3121,Sin concepto especificado,,,1,
+899,3121,Sin concepto especificado,,,3,
+900,3156,S.R.L./Soc. Colectiva y en Comandita Simple,455.0,1,3,
+901,3156,S.A./S.A.M. y en Comandita por Acciones,584.5,1,3,
+902,3156,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+903,3156,Sin concepto especificado,,,3,
+904,3156,Sin concepto especificado,,,3,
+905,3156,Sin concepto especificado,,,3,
+906,3141,"Empresa Unipersonal, S.R.L./Soc. Colectiva y en Comandita Simple, S.A./S.A.M. y en Comandita por Acciones",175.0,1,3,
+907,3151,Empresa Unipersonal,140.0,1,3,
+908,3151,S.R.L./Soc. Colectiva y en Comandita Simple,245.0,1,3,
+909,3151,S.A./S.A.M. y en Comandita por Acciones,315.0,1,3,
+910,3151,Publicación en la Gaceta Electrónica del Registro de Comercio (Sólo para sociedad comercial),192.0,1,3,
+911,3151,Sin concepto especificado,,,3,
+912,3151,Sin concepto especificado,,,3,
+913,3151,Sin concepto especificado,,,3,
+914,3151,Sin concepto especificado,,,3,
+915,3125,S.A./S.A.M. y en Comandita por Acciones,875.0,1,3,
+916,3125,S.R.L./Soc. Colectiva y en Comandita Simple,680.5,1,3,
+917,3125,Sin concepto especificado,,,3,
+918,3125,Sin concepto especificado,,,3,
+919,3143,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+920,3143,Sin concepto especificado,,,3,
+921,3129,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+922,2540,Reconocimiento de firmas,40.0,1,1,
+923,3140,Empresa Unipersonal,78.0,1,3,
+924,3140,S.R.L./Soc. Colectiva y en Comandita Simple,109.0,1,3,
+925,3140,S.A./S.A.M. y en Comandita por Acciones,140.0,1,3,
+926,2538,Extensión de Testimonio,100.0,1,1,
+927,3123,Empresa Unipersonal/S.R.L./Soc. Colectiva y en Comandita Simple/S.A./S.A.M. y en Comandita por Acciones,875.0,1,3,
+928,3123,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+929,3123,Sin concepto especificado,,,3,
+930,3123,Sin concepto especificado,,,3,
+931,3154,S.R.L.,455.0,1,3,
+932,3154,S.A.,584.5,1,3,
+933,3154,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+934,3154,Sin concepto especificado,,,3,
+935,3154,Sin concepto especificado,,,3,
+936,3154,Sin concepto especificado,,,3,
+937,3139,Empresa Unipersonal,78.0,1,3,
+938,3139,S.R.L./Soc. Colectiva y en Comandita Simple,109.0,1,3,
+939,3139,S.A./S.A.M. y en Comandita por Acciones,140.0,1,3,
+940,3118,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+941,3118,Empresa Unipersonal,78.0,1,3,
+942,3118,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+943,3136,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+944,3136,Empresa Unipersonal,78.0,1,3,
+945,3136,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+946,3162,Entidad Financiera de Vivienda (E.F.V.),584.5,1,3,
+947,3162,Publicación en la Gaceta Electrónica del Registro de Comercio,192.0,1,3,
+948,3162,Sin concepto especificado,,,3,
+949,3162,Sin concepto especificado,,,3,
+950,3138,Empresa Unipersonal,78.0,1,3,
+951,3138,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+952,3138,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+953,3137,Empresa Unipersonal,78.0,1,3,
+954,3137,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+955,3137,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+956,3133,Empresa Unipersonal,78.0,1,3,
+957,3133,S.R.L./Soc. Colectiva y en Comandita Simple,136.5,1,3,
+958,3133,S.A./S.A.M. y en Comandita por Acciones,175.0,1,3,
+959,3128,"S.R.L., S.A./S.A.M. y en Comandita por Acciones",1575.0,1,3,
+960,3128,IFD,1575.0,1,3,
+961,3128,Sin concepto especificado,,,3,
+962,3128,Sin concepto especificado,,,3,
+963,3132,Auxiliares de Comercio,78.0,1,3,
+964,2537,Legalizaciones de fotocopias de protocolos,100.0,1,1,
+965,2513,Protocolización de minuta de cesión.,300.0,1,1,
+966,2514,Protocolización de minuta de avance.,300.0,1,1,
+967,2525,Protocolización de minuta de adjudicación.,300.0,1,1,
+968,2526,Protocolización de minuta de expropiación.,300.0,1,1,
+969,2529,Protocolización de minuta de consolidación.,300.0,1,1,
+970,1669,Formulario Valorado,5.0,1,1,
+971,1656,Kardex Valorado,30.0,1,1,
+972,1674,Compra de Carpeta,15.0,1,1,
+973,1670,Formulario Valorado,5.0,1,1,
+974,1540,Autorización de Uso de Vidrios Especiales,200.0,1,2,20
+975,1539,Registro de Armas de Fuego de Uso Civil,200.0,2,2,28
+976,1539,Registro de Armas de Fuego de Uso Civil,200.0,2,2,28
+977,1539,Registro de Armas de Fuego de Uso Civil,10.0,2,2,28
+978,1539,Registro de Armas de Fuego de Uso Civil,200.0,2,2,28
+979,1388,COMIBOL,100.0,1,2,
+980,1388,COMIBOL,50.0,1,2,
+981,1387,COMIBOL,50.0,1,2,
+982,1389,COMIBOL,30.0,1,2,
+983,432,Fotografía,10.0,1,2,17
+984,432,Certificado de Antecedentes Policiales,75.0,1,2,17
+985,1391,Renovación de Cédulas de Identidad,17.0,1,2,
+986,2938,Pago de bs. 20 para el trámite,,,2,
+987,1394,Duplicado de Cédula de Identidad,17.0,1,2,
+988,220,Emisión de Cédulas de Identidad,17.0,1,2,
+989,1393,NUEVOS Y RENOVADOS (Estudiantes y Personas con Discapacidad acreditada),300.0,1,2,29
+990,1393,Emisión de Cédulas de Identidad para Extranjeros Nuevos y Renovados (en general),600.0,1,2,29
+991,1393,Duplicado de Cedula de Identidad de Extranjero,200.0,1,2,29
+992,1338,Sin concepto especificado,200.0,1,2,
+993,1338,Sin concepto especificado,155.0,2,2,
+994,2936,Deposito de bs. 10 para la Certificación de Datos de Cédula de Identidad en bancos autorizados,,,2,
+995,186,Inscripción RUEX | Sociedades Comerciales,,,3,
+996,186,Inscripción RUEX | Empresa Unipersonal y demás,,,3,
+997,186,Renovación RUEX | Empresa Unipersonal y demás,,,3,
+998,186,Renovación RUEX | Sociedades Comerciales,,,3,
+999,1555,Sin concepto especificado,50.0,1,2,30
+1000,1557,Sin concepto especificado,30.0,1,2,30
+1001,1568,Certificación de Datos Cedulas de Identidad,10.0,1,2,
+1002,1568,Certificación de Datos Cedulas de Extranjeria,20.0,1,2,
+1003,193,Emisión C.O. | FOB (Menor a $750),,,3,
+1004,193,Emisión C.O. | FOB ($751 a $10000),,,3,
+1005,193,Emisión C.O. | FOB ($10001 a $50000),,,3,
+1006,193,Emisión C.O. | FOB ($50001 a $100000),,,3,
+1007,193,Emisión C.O. | FOB (Mayor a $100001),,,3,
+1008,1559,Sin concepto especificado,30.0,1,2,30
+1009,1558,Sin concepto especificado,10.0,1,2,30
+1010,1554,Sin concepto especificado,30.0,1,2,30
+1011,1423,Pago de trámite,450.0,2,2,20
+1012,1556,Sin concepto especificado,30.0,1,2,30
+1013,2465,"Solicitud registro de nombre comercial, rotulo comercial",1500.0,1,2,5
+1014,2465,Pago a Gaceta oficial de Bolivia,510.0,1,2,6
+1015,1378,Pago de trámite,150.0,2,2,20
+1016,654,"Registro y renovación de nombres de dominio de interés social, sunombre.musica.bo",55.0,1,3,
+1017,654,"Registro y renovación de nombres de dominio .gob.bo, sunombre.gob.bo",500.0,1,3,
+1018,654,"Registro de nombres de dominio de tercel nivel, sunombre.com.bo, sunombre.edu.bo, ...",280.0,1,3,
+1019,654,"Registro de nombres de dominio .BO de segundo nivel, sunombre.bo",980.0,1,3,
+1020,877,Certificado de Nacimiento (duplicado) en Oficilía de Registro Civil,51.0,1,1,
+1021,1422,Pago de trámite,450.0,2,2,20
+1022,203,SENAMHI,150.0,1,2,31
+1023,2405,pago por extracto,15.0,1,1,
+1024,2990,Pago por Ingreos del Proyecto,500.0,1,1,
+1025,2990,Pago por Inspeccion Ocular,400.0,1,1,
+1026,889,Certificado de Filiación (Descendencia),23.0,1,1,
+1027,879,Celebración y registro del matrimonio en Oficialía de Registro Civil o domicilio.,401.0,1,1,
+1028,879,Celebración de matrimonio en artículo mortis causa.,221.0,1,1,
+1029,879,Emisión del duplicado del certicado de matrimonio.,51.0,1,1,
+1030,879,Emisión de libreta de familia,41.0,1,1,
+1031,3023,Pago Unico por la Visación,5.0,1,1,
+1032,2082,Por legalizaciones,30.0,1,1,
+1033,885,Trámite más la emisión de la certificación de unión libre,206.0,1,1,
+1034,885,Emisión de la certificación de Unión Libre,47.0,1,1,
+1035,897,Trámite,46.0,1,1,
+1036,897,Por cada duplicado del certicado de matrimonio en ocinas autorizadas del (Serecí),34.0,1,1,
+1037,897,Por cada duplicado del certicado de matrimonio en Ocialías de Registro Civil colectivas e individuales.,51.0,1,1,
+1038,1936,Renovación y Reposición de Credenciales,200.0,1,3,
+1039,1933,Registro y Matriculación de Abogadas y Abogados,400.0,1,3,
+1040,1442,Pago de trámite,100.0,2,2,20
+1041,1442,Pago de trámite,0.0,2,1,
+1042,1433,Pago de trámite,40.0,2,2,20
+1043,2087,Sin concepto especificado,1.0,1,3,
+1044,1937,Importe por certificación,20.0,1,3,
+1045,1443,Pago de trámite,100.0,2,2,20
+1046,29,Comprobante de Caja original Bs.2 (Demanda nueva),2.0,1,1,
+1047,2666,Comprobante de Caja original Bs.2 (Demanda nueva),2.0,1,1,
+1048,1401,Sin concepto especificado,2400.0,1,2,32
+1049,1401,Sin concepto especificado,3600.0,1,2,32
+1050,1440,Pago de trámite,100.0,2,2,20
+1051,1440,Pago de trámite,50.0,2,2,20
+1052,2711,PAGO CERIFICADO DE NO TENER PROCESOS PENDIENTES,10.0,1,2,33
+1053,1404,cancelacion por registro de personalidad juridica para entes de coordinacion,3600.0,1,2,32
+1054,1404,cancelacion por registro de personalidad juridica para entes de coordinación,15000.0,1,2,32
+1055,1404,cancelacion por registro de personalidad juridica para entes de coordinación,15000.0,1,2,32
+1056,1403,Sin concepto especificado,6000.0,1,2,32
+1057,1434,Pago de trámite,0.0,2,1,
+1058,1445,Pago de trámite,150.0,2,2,20
+1059,1447,Pago de trámite,0.0,2,1,
+1060,1446,Pago de trámite,0.0,2,1,
+1061,1399,Sin concepto especificado,120.0,1,2,34
+1062,1402,Sin concepto especificado,7700.0,1,2,32
+1063,896,por registro de naturalización,230.0,1,1,
+1064,896,certificado de nacimiento,33.0,1,1,
+1065,896,copia legalizada del libro de registros.,23.0,1,1,
+1066,1400,Sin concepto especificado,120.0,1,2,34
+1067,3021,Pago Unico por Certificación,15.0,1,1,
+1068,1444,Pago de trámite,0.0,2,1,
+1069,1431,Pago de trámite,2000.0,2,2,20
+1070,891,Certificación Estado Civil,23.0,1,1,
+1071,1432,Pago de trámite,300.0,2,2,20
+1072,2515,Infracción,250.0,1,2,5
+1073,2515,Notificacion,50.0,1,2,5
+1074,1439,Pago de trámite,25.0,2,2,20
+1075,1441,Pago de trámite,0.0,2,1,
+1076,3010,Pago Unico por Resolución para Convalidación y Homologación,100.0,1,1,
+1077,2517,Infracción,250.0,1,2,5
+1078,2517,Notificacion,50.0,1,2,5
+1079,2516,Infraccion,450.0,1,2,5
+1080,2516,Notificacion,50.0,1,2,5
+1081,2518,Infracción,450.0,1,2,5
+1082,2518,Notificación,50.0,1,2,5
+1083,3022,Pago Unico por Certificacion para Legalizacion de Fotocopias de Resoluciones,15.0,1,1,
+1084,883,Certificado de Defunción (duplicado) en Oficilía de Registro Civil,52.0,1,1,
+1085,881,Certificado de Matrimonio (duplicado) en Oficilía de Registro Civil,52.0,1,1,
+1086,888,Sin concepto especificado,23.0,1,1,
+1087,3229,TRÁMITE,230.0,1,1,
+1088,1518,Sin concepto especificado,300.0,1,2,35
+1089,1524,Actualización en el RENCA,150.0,1,2,35
+1090,1524,Actualización en el RENCA,750.0,1,2,35
+1091,1524,Actualización en el RENCA,1000.0,1,2,35
+1092,1524,Actualización en el RENCA,250.0,1,2,35
+1093,1524,Actualización en el RENCA,250.0,1,2,35
+1094,777,CFO A1,35.0,1,2,36
+1095,777,CFO A2,70.0,1,2,36
+1096,777,CFO A3,140.0,1,2,36
+1097,777,CFO B1,140.0,1,2,36
+1098,777,CFO B2,140.0,1,2,36
+1099,777,CFO B3,140.0,1,2,36
+1100,777,CFO B4,140.0,1,2,36
+1101,777,CFO B5,140.0,1,2,36
+1102,777,CFO B6,10.0,1,2,36
+1103,777,CFO B7,35.0,1,2,36
+1104,777,CFO B8,70.0,1,2,36
+1105,777,CFO B9,140.0,1,2,36
+1106,777,CFO B10,10.0,1,2,36
+1107,777,CFO B11,35.0,1,2,36
+1108,777,CFO B12,70.0,1,2,36
+1109,777,CFO B13,140.0,1,2,36
+1110,777,CFO C1,70.0,1,2,36
+1111,777,CFO C2,30.0,1,2,36
+1112,777,CFO D1,140.0,1,2,36
+1113,777,CFO D2,140.0,1,2,36
+1114,777,CFO E1,380.0,1,2,36
+1115,777,CFO E2,700.0,1,2,36
+1116,777,CFO E3,140.0,1,2,36
+1117,777,CFO E4,1500.0,1,2,36
+1118,777,CFO E5,700.0,1,2,36
+1119,777,CFO E6,1200.0,1,2,36
+1120,777,CFO E7,2200.0,1,2,36
+1121,777,CFO E8,3200.0,1,2,36
+1122,777,CFO E9,7200.0,1,2,36
+1123,777,CFO E10,12200.0,1,2,36
+1124,603,Sin concepto especificado,300.0,1,2,11
+1125,1522,Sin concepto especificado,500.0,1,2,35
+1126,1523,Sin concepto especificado,500.0,1,2,35
+1127,1520,Sin concepto especificado,1500.0,1,2,35
+1128,1519,Sin concepto especificado,300.0,1,2,35
+1129,1521,Sin concepto especificado,2000.0,1,2,35
+1130,1525,Sin concepto especificado,5500.0,1,2,37
+1131,1426,Pago de trámite,450.0,2,2,20
+1132,1428,Pago de trámite,4000.0,2,2,20
+1133,1424,Pago de trámite,2500.0,2,2,20
+1134,1424,Pago de trámite,1250.0,2,2,20
+1135,1424,Pago de trámite,0.0,2,2,
+1136,1562,Certificación de la matricula profesional para el exterior,322.0,1,1,
+1137,2417,MEDICAMENTO IMPORTADO INSCRIPCION,1986.0,1,2,38
+1138,2417,MEDICAMENTO IMPORTADO REINSCRIPCION,1489.0,1,2,38
+1139,2417,MEDICAMENTO NACIONAL INSCRIPCION NACIONAL INSCRIPCION,993.0,1,2,38
+1140,2417,MEDICAMENTO NACIONAL REINSCRIPCION,745.0,1,2,38
+1141,2417,MEDICAMENTO ESENCIAL GENERICO IMPORTADO INSCRIPCION,1613.0,1,2,38
+1142,2417,MEDICAMENTO ESENCIAL GENERICO IMPORTADO REINSCRIPCION,1241.0,1,2,38
+1143,2417,MEDICAMENTO ESENCIAL GENERICO NACIONAL INSCRIPCION,807.0,1,2,38
+1144,2417,MEDICAMENTO ESENCIAL GENERICO NACIONAL REINSCRIPCION,621.0,1,2,38
+1145,2417,MEDICAMENTO GALENICO IMPORTADO INSCRIPCION,993.0,1,2,38
+1146,2417,MEDICAMENTO GALENICO IMPORTADO REINSCRIPCION,745.0,1,2,38
+1147,2417,MEDICAMENTO GALENICO NACIONAL INSCRIPCION,496.0,1,2,38
+1148,2417,MEDICAMENTO GALENICO NACIONAL REINSCRIPCION,372.0,1,2,38
+1149,2417,SUPLEMENTO VITAMINICO IMPORTADO INSCRIPCION,1737.0,1,2,38
+1150,2417,SUPLEMENTO VITAMINICO IMPORTADO REINSCRIPCION,1241.0,1,2,38
+1151,2417,SUPLEMENTO VITAMINICO NACIONAL INSCRIPCION,869.0,1,2,38
+1152,2417,SUPLEMENTO VITAMINICO NACIONAL REINSCRIPCION,621.0,1,2,38
+1153,2417,COSMETICO IMPORTADO INSCRIPCION,2482.0,1,2,38
+1154,2417,COSMETICO IMPORTADO REINSCRIPCION,1862.0,1,2,38
+1155,2417,COSMETICO NACIONAL INSCRIPCION,1241.0,1,2,38
+1156,2417,COSMETICO NACIONAL REINSCRIPCION,931.0,1,2,38
+1157,2417,DISPOSITIVO MEDICO IMPORTADO INSCRIPCION,1489.0,1,2,38
+1158,2417,DISPOSITIVO MEDICO IMPORTADO REINSCRIPCION,1117.0,1,2,38
+1159,2417,DISPOSITIVO MEDICO NACIONAL INSCRIPCION,993.0,1,2,38
+1160,2417,DISPOSITIVO MEDICO NACIONAL REINSCRIPCION,745.0,1,2,38
+1161,2417,PRODUCTO DE USO DOMESTICO IMPORTADO INSCRIPCION,745.0,1,2,38
+1162,2417,PRODUCTO DE USO DOMESTICO IMPORTADO REINSCRIPCION,558.0,1,2,38
+1163,2417,PRODUCTO DE USO DOMESTICO NACIONAL INSCRIPCION,496.0,1,2,38
+1164,2417,PRODUCTO DE USO DOMESTICO NACIONAL REINSCRIPCION,372.0,1,2,38
+1165,2417,REACTIVO PARA DIAGNOSTICO IMPORTADO INSCRIPCION,1241.0,1,2,38
+1166,2417,REACTIVO PARA DIAGNOSTICO IMPORTADO REINSCRIPCION,931.0,1,2,38
+1167,2417,REACTIVO PARA DIAGNOSTICO NACIONAL INSCRIPCION,621.0,1,2,38
+1168,2417,REACTIVO PARA DIAGNOSTICO NACIONAL REINSCRIPCION,465.0,1,2,38
+1169,2417,"PRODUCTO ARTESANAL, NATURAL TRADICIONAL INSCRIPCION",31.0,1,2,38
+1170,2417,PRODUCTO ARTESANAL NATURAL TRADICIONAL REINSCRIPCION,62.0,1,2,38
+1171,2417,PROTESIS O IMPLANTE IMPORTADO INSCRICPION,1737.0,1,2,38
+1172,2417,PROTESIS O IMPLANTE IMPORTADO REINSCRIPCION,1241.0,1,2,38
+1173,2417,PROTESIS O IMPLANTE NACIONAL INSCRIPCION,869.0,1,2,38
+1174,2417,PROTESIS O IMPLANTE NACIONAL REINSCRIPCION,621.0,1,2,38
+1175,2416,CERTIFICADO DE BPM´s´s,2482.0,1,2,38
+1176,2416,CERTIFICADO DE BPA´s,1241.0,1,2,38
+1177,2419,Certificado para desaduanización de Despacho Aduanero,149.0,1,2,39
+1178,2393,Certificación del Ejercicio Profesional,210.0,1,2,40
+1179,304,Afiliación al IBC,100.0,1,2,41
+1180,2392,certificación de certificado de trabajo,210.0,1,2,40
+1181,2742,CERTIFICADO PARA DESADUANIZACION DE MEDICAMENTOS RECONOCIDOS POR LEY TERMINADOS O A GRANEL,,,1,
+1182,15,Solicitud de Patente,350.0,1,2,5
+1183,15,Pago a Gaceta oficial de Bolivia,200.0,1,2,6
+1184,15,Anualidad,500.0,1,2,5
+1185,1419,Pago de trámite,450.0,2,2,20
+1186,1419,Pago de trámite,300.0,2,2,20
+1187,1653,Certificado de Libre Venta - CLV,62.0,1,2,38
+1188,1650,Certificado de exportación de medicamentos reconocidos por Ley,31.0,1,2,38
+1189,1429,Pago de trámite,2000.0,2,2,20
+1190,2418,Resoluciones Administrativas,25.0,1,2,38
+1191,307,Renovación o actualización de carnet de afiliación al IBC,15.0,1,2,41
+1192,1654,Certificado de Producto Farmacéutico,62.0,1,2,38
+1193,1654,Certificado de Producto Farmacéutico en dos idiomas,124.0,1,2,38
+1194,1425,Pago de trámite,6.0,2,2,20
+1195,390,Carnet de Asegurado,15.0,1,1,
+1196,390,Pago de examen de pre-empleo,412.0,1,1,
+1197,1651,Certificado de Exportación de Tejidos y Fluidos,31.0,1,2,38
+1198,2621,Cancelacion por concepto de emision de certificacion de ubicacion geograica--EL COSTO DEL TRAMITE ES DE 50 Bs. (Cincuenta 00/100 bolivianos) DEPOSITO A LA CUENTA BANCO UNIÓN No. 10000043544283 MIN. DEFENSA INSTITUTO GEOGRÁFICO MILITAR – INGRESOS VARIOS.,50.0,1,1,
+1199,2092,Cedula de asegurado,15.0,1,1,
+1200,1610,Legalización certificado de egreso,50.0,1,1,
+1201,1611,Legalización del certificado de egreso,50.0,1,1,
+1202,1611,Legalización del certificado de notas,45.0,1,1,
+1203,1652,Certificado de No Objeción,25.0,1,2,38
+1204,3155,TASA DE CONCEPTO DE CARNET DE APLICADOR,150.0,1,2,42
+1205,3155,TASA DE CONCEPTO DE CARNET DE APLICADOR,,,1,
+1206,2501,Pago por modificaciones de datos en registro de Marca - licencia de uso - Persona Natural y/o Jurídica Nacional,250.0,1,2,5
+1207,2501,Pago por modificaciones de datos en registro de Marca - licencia de uso - Persona Natural y/o Jurídica Extranjera,500.0,1,2,5
+1208,3195,TASA DE CONCEPTO DE ASESOR TECNICO,150.0,1,2,42
+1209,3195,TASA DE CONCEPTO DE ASESOR TECNICO,150.0,1,1,
+1210,3196,TAZA POR CONCEPTO DE CERTIFICADO DE REGISTRO DE EMPRESA APLICADORA,2000.0,1,1,
+1211,3196,TAZA POR CONCEPTO DE CERTIFICADO DE REGISTRO DE EMPRESA APLICADORA,2000.0,1,2,42
+1212,1693,pago de valores,195.0,1,1,
+1213,1377,Pago de trámite,450.0,2,2,20
+1214,1511,Pago de trámite,450.0,2,2,20
+1215,1694,Compra de valorado,5.0,1,1,
+1216,2093,Carnet de Asegurado Rentista,15.0,1,1,
+1217,2982,Pago Unico para Duplicado de Boleta,,,1,
+1218,1706,afiliación pasivo,195.0,1,1,
+1219,864,Sin concepto especificado,15.0,1,1,
+1220,1708,compra de formulario,3.0,1,1,
+1221,1703,PAgo de valores afiliacion 19,18.0,1,1,
+1222,2055,Habilitación al SSSRO,100.0,1,1,
+1223,2046,Apertura y funcionamiento de Farmacia hospitalaria e institucional,1000.0,1,1,
+1224,1704,compra de valores,195.0,1,1,
+1225,1699,pago de valores,18.0,1,1,
+1226,1334,Inspección técnica Vehicular,20.0,1,1,
+1227,1334,Inspección técnica Vehicular,30.0,1,1,
+1228,1381,Categorías “M” y “T”,80.0,1,2,
+1229,1381,"Categorías “P”, “A”, “B” y “C”",225.0,1,2,
+1230,231,Categoría M y T,80.0,1,2,
+1231,231,Categoría P y A,225.0,1,2,
+1232,1382,Categorías “M” y “T”,80.0,1,2,
+1233,1382,"Categorías “P”, “A”, “B” y “C”",160.0,1,2,
+1234,1383,Categorías “M” y “T”,80.0,1,2,
+1235,1383,"Categorías “P”, “A”, “B” y “C”",225.0,1,2,
+1236,1386,SEGIP,212.0,1,2,43
+1237,1386,Automóvil Club Boliviano,388.0,1,2,44
+1238,1548,Sin concepto especificado,30.0,1,2,17
+1239,1545,Sin concepto especificado,30.0,1,2,17
+1240,1385,Categorías “M” y “T”,80.0,1,2,
+1241,1385,Categorías “P” y “A”,225.0,1,2,
+1242,1384,"pago por cambio de categoria de ""P"" a ""A"" y por ascesos de categoria de ""A"" a ""B"" y de ""B"" a ""C""",225.0,1,1,
+1243,1571,INSCRIPCIÓN EMPRESA NACIONAL,250.0,3,2,45
+1244,1571,ACTUALIZACIÓN EMPRESA NACIONAL,125.0,3,2,45
+1245,1571,INSCRIPCIÓN EMPRESA EXTRANJERA,500.0,3,2,45
+1246,1571,ACTUALIZACIÓN EMPRESA EXTRANJERA,250.0,3,2,45
+1247,1571,INSCRIPCIÓN CONSULTOR UNIPERSONAL,50.0,1,2,45
+1248,1571,ACTUALIZACIÓN CONSULTOR UNIPERSONAL,50.0,1,2,45
+1249,330,reserva,60.0,1,2,46
+1250,1166,Socio o Empresa,190.0,3,2,47
+1251,1166,Socio o Empresa,76.0,3,2,47
+1252,1166,Socio o Empresa,106.0,3,2,47
+1253,1166,Socio o Empresa,114.0,3,2,47
+1254,1166,Socio o Empresa,152.0,3,2,47
+1255,1544,Certificado de Autenticidad de Vehículo,50.0,1,2,17
+1256,1175,Sin concepto especificado,1500.0,1,2,47
+1257,2738,Pago para obtener la Licencia de Pesca Marítima para Buques pesqueros con arqueo bruto de 0 a 500 toneladas,3000.0,1,2,48
+1258,2738,Pago para obtener la Licencia de Pesca Marítima para Buques pesqueros con arqueo bruto de 501 a 1.000 toneladas,4500.0,1,2,48
+1259,2738,Pago para obtener la Licencia de Pesca Marítima para 3. Buques pesqueros con arqueo bruto de 1.001 a 1.500 toneladas,6000.0,1,2,48
+1260,2738,Pago para obtener la Licencia de Pesca Marítima para Buques pesqueros con arqueo bruto de 1.501 a 2.000 toneladas,7500.0,1,2,48
+1261,2738,Pago para obtener la Licencia de Pesca Marítima para Buques pesqueros con arqueo bruto igual o mayor a 2.001 toneladas,9000.0,1,2,48
+1262,2726,"Pago para la obtención de Certificado de Registro de Asociaciones y Cooperativas , Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",200.0,1,2,33
+1263,2726,"Pago para la obtención de Certificado de Permiso de Operaciones Asociaciones y Cooperativas, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",100.0,1,2,33
+1264,2726,"Pago para la obtención de Certificado de Registro de Clubes náuticos, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",200.0,1,2,33
+1265,2726,"Pago para la obtención de Certificado de Permiso de Operaciones Clubes náuticos, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",100.0,1,2,33
+1266,2722,"Pago para la obtención de Certificado de Permiso de Operaciones de Agencia Naviera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",100.0,1,2,33
+1267,2722,"Pago para la obtención de Certificado de Registro de Agencia Naviera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",200.0,1,2,33
+1268,1437,Pago de trámite,0.0,2,1,
+1269,1437,Pago de trámite,100.0,2,2,20
+1270,1546,Sin concepto especificado,30.0,1,2,17
+1271,2737,"Concepto venta de servicios Unidad de Marina Mercante, Código CI 3F, Cod. Rep. 115300",130.0,1,2,48
+1272,1549,Sin concepto especificado,30.0,1,2,17
+1273,2761,Certificado de Aeronavegabilidad,4000.0,1,2,49
+1274,2735,"Concepto venta de servicios Unidad de Marina Mercante, Código CI 3F, Cod. Rep. 115300",150.0,1,2,48
+1275,412,Sin concepto especificado,28000.0,1,2,
+1276,1547,Sin concepto especificado,30.0,1,2,17
+1277,2721,"Pago para la obtención de Certificado de Registro de Línea Naviera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",300.0,1,2,33
+1278,2721,"Pago para la obtención de Certificado de Permiso de Operaciones de Línea Naviera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",150.0,1,2,33
+1279,279,Cuenta Unica de Carreteras,,,2,
+1280,2136,uso de balanza,100.0,1,1,
+1281,619,Sin concepto especificado,100.0,1,2,11
+1282,438,Sin concepto especificado,104.0,1,2,47
+1283,1595,Extensión de permiso,10.0,3,2,47
+1284,1595,Extensión de permiso,1.0,3,2,47
+1285,617,Sin concepto especificado,400.0,1,2,50
+1286,617,Sin concepto especificado,300.0,1,2,50
+1287,2739,Certificación/Renovación de Instructores de Facilitación del Transporte Aéreo,329.0,1,1,
+1288,618,Sin concepto especificado,300.0,1,2,11
+1289,2930,Sin concepto especificado,580.0,1,2,11
+1290,614,Sin concepto especificado,400.0,1,2,50
+1291,614,Sin concepto especificado,300.0,1,2,50
+1292,2725,"Pago para la obtención de Certificado de Permiso de Operaciones de habilitación de Astilleros, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",150.0,1,2,33
+1293,2725,"Pago para la obtención de Certificado de Registro y habilitación de Astilleros, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",300.0,1,2,33
+1294,2725,"Pago para la obtención de Certificado de Registro y habilitación de Talleres Navales, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",150.0,1,2,33
+1295,2725,"Pago para la obtención de Certificado de Permiso de Operaciones de habilitación Talleres Navales , Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",75.0,1,2,33
+1296,2725,"Pago para la obtención de Certificado de Registro y habilitación de Carpintería de Ribera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",100.0,1,2,33
+1297,2725,"Pago para la obtención de Certificado de Permiso de Operaciones habilitación Carpintería de Ribera, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",50.0,1,2,33
+1298,2723,Sin concepto especificado,,,1,
+1299,2723,"Pago para la obtención de Certificado de Registro de Forwarders y Brokers, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",150.0,1,2,33
+1300,2723,"Pago para la obtención de Certificado de Permiso de Operaciones de Forwarders y Brokers, Introducir código C13F a lado del nombre del depositante, cuenta fiscal del Ministerio de Defensa en el Banco Unión 1-24276087",75.0,1,2,33
+1301,1438,Pago de trámite,0.0,2,1,
+1302,2440,Certificado AOC,30000.0,1,2,49
+1303,2736,"Concepto venta de servicios Unidad de Marina Mercante, Código CI 3F, Cod. Rep. 115300",130.0,1,2,48
+1304,1596,Permiso ocasional,10.0,3,2,47
+1305,1596,Permiso ocasional,1.0,3,2,47
+1306,2765,Certificado de Organización de Mantenimiento Aprobada (OMA),5000.0,1,2,49
+1307,417,Sin concepto especificado,1392.0,1,2,47
+1308,415,Sin concepto especificado,45.0,1,2,47
+1309,2771,Emisión del Permiso Especial de Vuelo,4000.0,1,2,49
+1310,416,Sin concepto especificado,696.0,1,2,47
+1311,1174,Sin concepto especificado,41000.0,1,2,
+1312,439,Sin concepto especificado,209.0,1,2,47
+1313,1188,Sin concepto especificado,174.0,1,2,
+1314,1180,Sin concepto especificado,1392.0,1,2,47

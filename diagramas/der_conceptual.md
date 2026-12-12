@@ -8,6 +8,7 @@ erDiagram
     INSTITUCION ||--o{ TRAMITE : "ofrece"
     UNIDAD_TIEMPO |o--o{ TRAMITE : "mide la duración de"
     INSTITUCION ||--o{ OFICINA : "tiene"
+    DEPARTAMENTO |o--o{ OFICINA : "ubica"
     OFICINA ||--o{ HORARIO : "atiende en"
     TRAMITE ||--o{ TRAMITE_OFICINA : "se atiende en"
     OFICINA ||--o{ TRAMITE_OFICINA : "atiende"
@@ -21,6 +22,10 @@ erDiagram
     CUENTA_BANCARIA |o--o{ COSTO : "recibe"
     BANCO ||--o{ CUENTA_BANCARIA : "administra"
 
+    DEPARTAMENTO {
+        tinyint departamento_id PK
+        varchar nombre UK
+    }
     CATEGORIA {
         tinyint categoria_id PK
         varchar nombre UK
@@ -39,7 +44,7 @@ erDiagram
     }
     TRAMITE {
         int tramite_id PK
-        varchar titulo UK
+        varchar titulo
         text descripcion
         text procedimiento
         text observaciones
@@ -65,6 +70,7 @@ erDiagram
     OFICINA {
         int oficina_id PK
         smallint institucion_id FK
+        tinyint departamento_id FK
         varchar direccion
         varchar telefono
     }
@@ -124,6 +130,7 @@ erDiagram
 | Institución – Trámite | 1 : N | Trámite obligatorio en una institución; institución puede no tener trámites | Cada trámite lo ofrece una sola institución. |
 | Unidad de tiempo – Trámite | 1 : N | **Opcional** en ambos lados (472 trámites no tienen duración) | La duración se expresa en minutos, horas, días o meses. |
 | Institución – Oficina | 1 : N | Oficina obligatoria en una institución | Una institución puede tener varias oficinas (p. ej. en cada departamento). |
+| Departamento – Oficina | 1 : N | Opcional en ambos lados (solo 175 de 397 oficinas indican departamento) | Cada oficina está en un departamento de Bolivia. |
 | Oficina – Horario | 1 : N | Horario obligatorio en una oficina; oficina puede no tener horario registrado | Una oficina puede tener turno mañana y turno tarde. |
 | **Trámite – Oficina** | **N : M** | Opcional en ambos lados (los trámites en línea pueden no tener oficina) | Entidad asociativa **TRAMITE_OFICINA**. |
 | **Trámite – Requisito** | **N : M** | Opcional para el trámite; requisito con al menos un trámite | Entidad asociativa **TRAMITE_REQUISITO** (guarda el orden). |
@@ -156,6 +163,7 @@ Lecturas de cada relación (para el informe y la defensa):
 | INSTITUCION – TRAMITE | Cada INSTITUCION puede ofrecer uno o más TRAMITES. Cada TRAMITE debe ser ofrecido por una sola INSTITUCION. |
 | UNIDAD_TIEMPO – TRAMITE | Cada UNIDAD_TIEMPO puede medir la duración de uno o más TRAMITES. Cada TRAMITE puede tener su duración en una sola UNIDAD_TIEMPO. |
 | INSTITUCION – OFICINA | Cada INSTITUCION puede tener una o más OFICINAS. Cada OFICINA debe pertenecer a una sola INSTITUCION. |
+| DEPARTAMENTO – OFICINA | Cada DEPARTAMENTO puede ubicar una o más OFICINAS. Cada OFICINA puede estar ubicada en un solo DEPARTAMENTO. |
 | OFICINA – HORARIO | Cada OFICINA puede tener uno o más HORARIOS. Cada HORARIO debe pertenecer a una sola OFICINA. |
 | TRAMITE – TRAMITE_OFICINA | Cada TRAMITE puede atenderse en una o más OFICINAS (vía TRAMITE_OFICINA). Cada registro de TRAMITE_OFICINA debe referirse a un solo TRAMITE y a una sola OFICINA. |
 | TRAMITE – TRAMITE_REQUISITO | Cada TRAMITE puede exigir uno o más REQUISITOS. Cada REQUISITO debe ser exigido en uno o más TRAMITES. |

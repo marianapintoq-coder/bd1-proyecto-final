@@ -1,0 +1,5 @@
+unidad_tiempo_id,nombre,equivalente_minutos
+1,minuto,1
+2,hora,60
+3,día,1440
+4,mes,43200

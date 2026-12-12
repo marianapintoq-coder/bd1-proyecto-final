@@ -1,0 +1,398 @@
+oficina_id,institucion_id,departamento_id,direccion,telefono
+1,1,,Avenida José Aguirre Acha Edificio Servicio de Impuestos Nacionales Zona Los Pinos,2 2606060
+2,2,,"En la ciudad de Sucre: Calle Junín, esquina Ayacucho N° 699 (Ex edificio ECOBOL","(591-4) 6462299,6454573"
+3,2,,"En la ciudad de Cochabamba: Avenida Oquendo Nº 381 entre Venezuela y Ecuador, Zona Central Norte","(591-4) 4140011,4140012"
+4,2,,"En ciudad de Tarija Calle Mariscal Sucre y Virginio Lema Nº 397, Edif. ECOBOL (Mezzanine)",(591-4) 6112535
+5,2,,"En la ciudad de La Paz, Alzada y Jerarquico Calle Arturo Borda Nº 1933, Zona Cristo Rey (Alto Sopoca","(591-2) 2412613,2411973"
+6,2,,"En la ciudad de Oruro, Calle Arce N° 355 entre Brasil y Sargento Tejerina","(591-2) 5251720,72347803"
+7,2,,"En la ciudad de Santa Cruz, Pasaje 1 Este, Casa N° 14 – Zona Equipetrol","(591-3) 3145798,3113103"
+8,2,,"En la ciudad de Trinidad, Plaza Principal Nº 27, Comercial Plaza Of. 13, Acera Oeste","(591-3) 8422244,70329788"
+9,2,,"Ciudad de Cobija, Teniente Coronel Cornejo número 107 esq 16 de julio 1 piso oficina 1","38424717,71855260"
+10,2,,"En la ciudad de Potosi, Calle Bolívar N° 1012 (Casi esquina Simón Chacón) Edif. “Torre Fuerte Centro",(591-4) 6123028
+11,2,,"En la ciudad de La Paz, Jerarquico Av. Víctor Sanjinés Nº 2705 esq. Calle Méndez Arcos Plaza España","(591-2) 2412789,2412048"
+12,4,,"Av. Panamericana km 3.5, Zona Morros Blancos",
+13,6,2,"DEPARTAMENTAL LA PAZ: Av. 20 de Octubre, Nro. 2628 entre Calle Pinilla y Campos",2-2125356
+14,6,5,"DEPANTAMENTAL POTOSI: Calle America Nro. 75, 2do. Piso, Zona San Clemente",2-6120792
+15,6,6,DEPARTAMENTAL TARIJA: Av. Julio Delio Echazú esq. Calle Bautista Saavedra,4-6110978
+16,6,7,"DEPARTAMENTAL SANTA CRUZ: Av. Alameda Dionisio Foianini No. 324, Barrio Urbari",3-3436259
+17,6,9,"DEPARTAMENTAL PANDO: Calle Carmen Cabrejos esq. Maria Rivero, Barrio Madre Nazaria",3-8421497
+18,6,4,"DEPARTAMENTAL ORURO: Calle Cochabamba, Nro. 151 entre Av. 6 de Agosto y Av. Velazco, Acera Sur",2-5112500
+19,6,1,"DEPARTAMENTAL CHUQUISACA: Calle Regimiento Campos 6 de Infantería, No. 146 esq. Cleto Loayza",4-6914698
+20,6,3,DEPARTAMENTAL COCHABAMBA: Calle Antonio Villavicencio esq. Acre No. 127 (Zona Hipódromo),"4-4124032,4-4126060"
+21,6,8,"DEPARTAMENTAL BENI: Av. Ejercito, Nro. 427 entre Calles Sucre y Vaca Diez",3-4631445
+22,7,2,"AV. ARCE, PLAZA ISABEL LA CATOLICA, EDIFICIO LOS REYES N° 2489","2911818,2911820,2911821,2911822"
+23,10,2,AV MARISCAL SANTA CRUZ NRO 1260 EDIFICIO CENTRO DE COMUNICACIONES LA PAZ SALON AUDITORIUM,2367085
+24,12,,Av. 20 de Octubre. Edificio CONAVI. Piso 4. Oficina 1. Nº 2230. Zona Sopocachi. Esq. c/ Guachalla,"2421636,2426399"
+25,13,9,"PANDO - C. Columna Porvenir casi Av. 9 de febrero, frende a SEDCAM","38420262,38421117"
+26,13,2,"EL ALTO - Calle A, Nro.100 Entre Alfredo Sanginez y Diego de Ocaña, Zona Ciudad Satelite (parada CH)","2829553,2825820"
+27,13,1,CHUQUISACA - Av. Jaime Mendoza # 2510,46461003
+28,13,1,PANDO - Calle Columna Porvenir S/N frente a Sedcam,67198139
+29,13,3,COCHABAMBA - Calle Aniceto Arce Nº 828 esq. Pasaje Mejía,"44589455,44589450"
+30,13,3,"CHAPARE - En los ambientes de la Ex - USAID, Av. Cochabamba, S/N, a tres cuadras de la carretera",67346747
+31,13,4,Calle Petot y Murguia Nro 1795,5257329
+32,13,5,Calle Fortunato Gumiel Nº 46 lado Asamblea Departamental,"46226114,46223891"
+33,13,5,"VILLAMONTES - Calle Cochabamba, Nro 59. (entre calle florida y chuquisaca)",46945827
+34,13,5,"Calle Oruro Nº 132, entre Independencia y 20 de Mayo",25965725
+35,13,5,UYUNI - Avenida Ferroviaria s/n entré calles Abaroa y Bolívar,26932477
+36,13,5,"POTOSI - Calle Bustillo No1 esq. Camacho, Ex oficina del Registro Civil, Campamento 6B Siglo XX",25828811
+37,13,6,TARIJA - Calle Delgadillo entre Calle 15 de Abril y Virginio Lema,"46643178,46658577"
+38,13,6,BERMEJO - Calle Mariscal Santa Cruz entre Calle Argentina y Beni,46962816
+39,13,6,"YACUIBA - Calle Sucre entre Avenida Libertadores y Calle Beni, Barrio Los Lapachos",46825918
+40,13,6,Avenida Ingavi entre Mendez arcos y Sbtte. Barraux,46728721
+41,13,7,"SANTA CRUZ - Calle Quijarro No. 72, entre Calles Sucre y Bolivar","33343199,33343906"
+42,13,7,Delmira Cuellar Nro. 507,76069004
+43,13,7,CAMIRI - Calle Tcnl. Sánchez s/n esq. Manchego,33139257
+44,13,7,"MONTERO - Avenida Kennedy, pasillo el Ensueño (detras del Palacio de Justicia) S/N",39226264
+45,13,7,PUERTO SUAREZ - Avenida 6 de Agosto y Calle Vanguardia s/n,67347696
+46,13,8,BENI - calle Teniente Luis Cespedes esq. Rene Ibañez Nº 235,4628868
+47,13,8,"GUAYARAMERIN-Calle Julio Vieira Nro. 551, zona central entre calle Beni y Av. General Federico Roman",38554997
+48,13,8,Av. José Ballivián Nº 757,38524086
+49,13,2,"LA PAZ - Calle Yanacocha, esquina Mercado S/N","22408606,22409245"
+50,14,1,"CALLE KILÓMETRO 7, No. 366 CASI ESQUINA URRIOLAGOITIA, ZONA PARQUE BOLÍVAR - CHUQUISACA",72005873
+51,14,2,"Av. Montes, No 515, entre Av. Uruguay y C. Batallón Illimani, La Paz, Bolivia.","2115700,2119276,2119251"
+52,14,2,"Av. Juan Pablo II Edif. Multicentro EL CEIBO Piso 2, Oficina 5B Bloque B, Zona 16 de julio- EL ALTO",2141001
+53,14,3,"Calle Bolivar #737, entre Calle 16 de Julio y Antezana Zona Centra - CBBA",4141403
+54,14,7,"PROLONGACION QUIJARRO, ESQ. URUGUAY No. 29 EDIF. BICENTENARIO, 1er ANILLO- SANTA CRUZ",3121752
+55,14,6,"Av. La Paz, Edificio Santa Clara 243, entre calle Ciro Trigo y Avaroa, Zona Virgen de Fatima TARIJA",72015286
+56,14,4,"Galería Central 6 de Octubre entre Ayacucho y Junín No. 5837, Oficina 14 (Ex Banco Fie)- ORURO",67201288
+57,14,,Av. Villazón entre calles San Alberto y Wenceslao Alba Edificio AM SALINAS N° 242. P.1 OF 17- POTOSI,
+58,16,2,"SUCRE. CALLE CALVO #132, EDIFICIO FACULTAD DE AGRONOMÍA A UNA CUADRA DE LA PLAZA 25 DE MAYO",
+59,16,2,"EL ALTO. AV. HERNANI ESQUINA CALLE MATTOS, ZONA VILLA TUNARI-FAB",71554223
+60,16,1,"TARIJA. C. INGAVI #156 ENTRE C. COLÓN Y C. SUIPACHA, ZONA LAS PANOSAS EDIF. CORONADO PISO 2 OF. #203",71153833
+61,16,3,"CBBA. C. JUAN DE MENDOZA S/N ENTRE AV. LOS ANGELES Y MARIANO GUZMAN,Z. VALLE HERMOSO-VILLA VENEZUELA",4223561
+62,16,4,ORURO. CALLE 6 DE OCTUBRE ENTRE AYACUCHO Y JUNÍN. INTERIOR GALERÍA CENTRAL OF. 14 (SENAPI),
+63,16,5,"POTOSÍ. AVENIDA LAS BANDERAS S/N, ZONA LAS LECHERÍAS, FRENTE A LA NUEVA TERMINAL DE BUSES",71827970
+64,16,,"LA PAZ. AVENIDA CAMACHO ESQ BUENO, EDIFICIO EX-REFO # 1488, 3er y 4to PISO",2146687
+65,17,2,Av. Jaimes Freyre Nº 2341 calle 1 Zona Sopocachi,"2147001,2145707,2145697,800102434"
+66,19,2,OFICINA NACIONAL: Av. Mcal. Santa Cruz Esq. Calle Yanacocha Edif. Hansa Piso 11,"2-2112186,2-2154523"
+67,19,,OFICINA DEPARTAMENTAL POTOSÍ : Zona San Benito C. Nicolas Benito s/n Telf. 2-6122799,2-6122799
+68,19,,OFICINA DEPARTAMENTAL ORURO: Edif. de Correos Oruro Piso 2. C. Montes N° 1460 entre C Adolfo Mier,2-5112959
+69,19,,OFICINA DEPARTAMENTAL COCHABAMBA: Zona Chimba Av. Hernán Morales N° 1306 Esq. Nanawa,4-4123590
+70,19,,OFICINA DEPARTAMENTAL SANTA CRUZ: C. Teniente Rivero Nº 225 (2do piso) entre 1er. y 2do. anillo,3-3120788
+71,20,,"Edificio de Lotería Nacional de Bolivia, Av. Mariscal Santa Cruz No.525 esq. Cochabamba La Paz",+59122373060
+72,19,2,OFICINA DEPARTAMENTAL LA PAZ: Av. Mcal. Santa Cruz Esq. Calle Yanacocha Edif. Hansa Piso 7,2-2158599
+73,19,,"OFICINA REGIONAL UYUNI: Av. Abaroa, entre Av. Cabrera y Perú Nº 708",
+74,21,2,Regional La Paz-Calle 16 de Obrajes N° 220 Edif. Centro de Negocios Obrajes Piso 3,"2125385,2125057,2125081"
+75,21,3,"Regional Cochabamba-Calle Bolivar Nro. 737 Edificio Illanes Piso 2, entre Antezana y 16 de Julio","4661000,4661001"
+76,21,7,"Regional Santa Cruz, Calle Prolongación Campero #155 UV 1 Manzana 7 Zona Norte","3333031,3323031"
+77,22,,Adm. de Aduana donde importa la mercancía (Ejemplo: Interior Santa Cruz),
+78,21,,Direccion Nacional. La Paz-Calle 16 de Obrajes N° 220 Edif. Centro de Negocios Obrajes Piso 2,"2125081,2125057"
+79,23,,"Calle Prolongación Beni N° 20, Edificio Casanovas, Piso 2, Oficina 2. Frente al Palacio de Justicia","3394997,3394982"
+80,23,,"Calle Reyes Ortiz N°73 esq. Federico Zuazo, Torres Gundlach, Torre Este, Piso 2","2331212,800101620"
+81,22,,Adm. de Aduana Frontera (Ejemplo: Tambo Quemado),
+82,25,,"OFICINA CENTRAL, La Paz: Calle Bueno N° 185.","2176300,2370210"
+83,26,,"Edificio MDRyT Piso 2, Nro.1471, Zona Central entre calle Loayza y calle Bueno.","2200919,2200885,2111103"
+84,27,2,"Calle Ayacucho esquina Mercado s/n, edificio BCB",2409090
+85,27,3,"Calle Jordan Nº 202, esq. Nataniel Aguirre, Edif. Ex–BBA, Piso 4.","4506301,4506302"
+86,27,7,"Calle Las Jardineras No.10 Segundo Anillo, entre Av. La Salle y Av. San Martin.",3327231
+87,27,4,Calle 1º de Noviembre #221 entre Pagador y Velasco Galvarro,5255431
+88,27,,"Calle Colón #330, Edificio Colón, piso 7 - of. 706. (Solo para Trámites de Liquidación de Deuda)",2200656
+89,25,,UNIDAD DE COMERCIALIZACIÓN DE GLP A GRANEL - SANTA CRUZ,33564541
+90,25,,UNIDAD DE COMERCIALIZACIÓN DE GLP A GRANEL - COCHAMBAMBA,71488028
+91,25,,UNIDAD DE COMERCIALIZACIÓN DE GLP A GRANEL - LA PAZ,
+92,30,,"Calle Reyes Ortiz Nº 73 Edificio Gundlach, Torre Oeste Piso 24",24453329
+93,31,,"OFICINA CENTRAL LA PAZ - Zona Sopocachi, Av. 6 de agosto, Nº 2354","(2)2443506,(2)2441186,(2)2445156,(2)2442054"
+94,31,,"OFICINA REGIONAL COCHABAMBA - Zona Queru Queru, Av. Melchor Urquidi, Nº 1985","71721067,67716685"
+95,31,,"OFICINA REGIONAL SANTA CRUZ - Zona Este, Calle Ballivián, Nº 1229",72134627
+96,31,,"OFICINA REGIONAL SUCRE - Zona San Roque, Calle Loa, Nº 1070",72875480
+97,31,,"OFICINA REGIONAL ORURO - Zona Central, Av. 6 de Octubre entre oblitas y Belzu Nº 4836","60433741,67200819"
+98,31,,"OFICINA REGIONAL POTOSÍ - Zona Central, Calle 1ro. de Abril, Nº 615",72405059
+99,31,,"OFICINA REGIONAL TARIJA - Zona Senac, Av. Los Ceibos esq. Mario Cosio",71862987
+100,31,,"OFICINA REGIONAL TRINIDAD - Zona San Jose, Av. Cipriano Barece",71133639
+101,31,,"OFICINA REGIONAL COBIJA - Av. 9 de Febrero, Frente a la Plazuela Cobija, Planta Baja Nº 285",67669749
+102,33,,La Paz: Av. Camacho No. 1488 - Edificio Anexo,"2372046,2310037,2147945,69700133"
+103,35,,Oficinas en el Mercado 13 de Abril (Zona 13 de Abril),72826826
+104,37,2,"Ministerio de Educación La Paz, Av. Arce No. 2147",
+105,37,3,"Dirección Departamental de Educación de Cochabamba, Ecuador No. 442 Entre 25 de Mayo y San Martin",
+106,37,1,"Dirección Departamental de Educación de Chuquisac, Av. del Maestro No. 345, Lado ESFM Mariscal Sucre",
+107,37,7,"Dirección Departamental de Educación de Santa Cruz, C. La Paz, No. 766 Entre Gral. Saavedra y Moldes",
+108,37,5,"Dirección Departamental de Educación de Potosi, Calle Final América s/n, complejo educativo",
+109,37,6,"Dirección Departamental de Educación de Tarija, Av. Victor Paz Estenssoro, Esq. Mendez No. 260",
+110,37,,Dirección Departamental de Educación Beni - Trinidad Av. Esteban Ribera Esq. Av. David Shriqui,
+111,37,,"Dirección Departamental de Educación Pando, Cobija Av. 9 de Febrero",
+112,37,,"Dirección Departamental de Oruro, Calle Sucre Nº 577 entre Soria Galvarro y 6 de Octubre",
+113,38,,Plan 12 B/Hamacas Calle #1 N°4031 (4to anillo entre Av. Beni y Av. Alemana),71331543
+114,40,,AVENIDA VICTOR PAZ NUMERO 260 ENTRE LA CALLE MENDEZ Y SUIPACHA,"6635633,6643194,6643487,6641488"
+115,41,3,"AV. OQUENDO ESQ. JORDAN - CAMPUS UNIVERSITARIO EDIFICIO MULTIACADEMICO, PLANTA BAJA","4253901,4666631,4232541-44"
+116,32,,"AV. CAMACHO ESQ. BUENO EDIF. EXREFO NRO 1488, PISO 2",+591 22184000
+117,47,,"CALLE BOLIVAR NRO 724, ESQ. INDABURO ZONA/BARIO: CENTRAL",2200353
+118,49,,Zona Villa Ezperanza Av Juan Pablo II S/N,
+119,50,,Calle Ecuador Nº E-442 Telf: 4228777,4228777
+120,52,,Avenida del Maestro N° 345,"6454760,6461335"
+121,54,,Dirección Departamental de Educación de Chuquisaca,"6454760,6461335,69671579"
+122,54,,Dirección Departamental de Educación de Cochabamba,"4662018,71737919"
+123,54,,Dirección Departamental de Educación de La Paz,2201964
+124,54,,Dirección Departamental de Educación de Potosí,62-43536
+125,54,,Dirección Departamental de Educación de Santa Cruz,331-21267
+126,54,,Dirección Departamental de Educación de Tarija,66-41488
+127,56,,"a dos cuadras del restaurant la Jota, en frente del Surtidor","4-4136832,4-136317,73783790"
+128,35,,SMBI | Zona Villa Magdalena (la U.E. Villa Magdalena),69664495
+129,59,,Calle Reyes Ortiz Edificio Gundlach - Torre Oeste,22188400
+130,59,,Beni - Magdalena (C.Nataniel Garcia Chavez S/N entre Av.6 de agosto y calle 18 de noviembre),"800-10-1610,71132917"
+131,59,,"Beni - Riberalta (C. Placido Molina No 240, entre Av. Ejercito Nacional y Placido Mendez)","800-10-1610,71132832"
+132,59,,Beni - Rurrenabaque (Calle Vaca Diez S/N entre Comercio y Avaroa (Diagonal Banco Union)),"800-10-1610,71132841"
+133,59,,Beni - Santa Ana del Yacuma (Calle Manuelita Suarez esq. Nilo Montaño No 102),"800-10-1610,71132843"
+134,59,,"Beni - Trinidad ( Avenida 18 de Noviembre No 350, entre C. Sucre y C. Antonio Vaca Diez)","800-10-1610,71132845"
+135,59,,Chuquisaca - Camargo (Calle Ayacucho S/N (Frente al Banco Prodem)),"800-10-1610,71164186"
+136,59,,Chuquisaca - Sucre (Calle Ayacucho No. 699 entre las calles Loa y Junin),"800-10-1610,71164056"
+137,59,,Chuquisaca - Monteagudo ( Calle Sucre Nº 949 ),"800-10-1610,71163469"
+138,59,,"Cochabamba-Aiquile (Calle Junin entre c. Ingavi y c.Independencia, Plaza 20 De Diciembre Acera Este)","800-10-1610,71727034"
+139,59,,"Cochabamba ( Edif Vantage, Z.Muyurina, Calle Max Paredes y Heroes del Boqueron No. 1581)","800-10-1610,71727264"
+140,59,,Cochabamba - Ivirgarzama ( Av. Mortenzon S/N frente a la Plaza Principal (Cerca Ecofuturo)),"800-10-1610,71727192"
+141,59,,La Paz - Caranavi (Calle Litoral S/N Entre C. Cobija Y C. Sucre Zona Central),"800-10-1610,71562443"
+142,59,,La Paz - El Alto (Av. Juan Pablo II Esq. Calle Catacora No 3398 Diagonal Al Coliseo),"800-10-1610,71562785"
+143,59,,La Paz - Copacabana Av. 6 de Agosto Esq. Bolivar S/N,"800-10-1610,71562804"
+144,59,,"Oruro (Calle Presidente Montes, esquina Sucre No 1725)","800-10-1610,71844303"
+145,59,,"La Paz (Calle Batallon Colorados No. 40, Edif. 3 Cruces)","800-10-1610,71562796"
+146,59,,Pando - Cobija (Av. Tcnl. Emilio Fernandez M. S/N a una cuadra de La plaza Principal German Busch),"800-10-1610,67669927"
+147,59,,Potosi - Llallagua Av.10 De Noviembre No 66 entre Oblitas y 25 de mayo,"800-10-1610,71821335"
+148,59,,Potosi - Tupiza (Calle Sucre No 250 Zona Central),"800-10-1610,71821377"
+149,59,,"Potosi Calle Padilla No 11 entre Linares y Chuquisaca, lado Banco Sol","800-10-1610,71821354"
+150,59,,"Potosi - Uyuni (Av. Ferroviaria No 82 entre calle Bolivar y Avaroa , Galería Ortega)","800-10-1610,71821146"
+151,59,,Santa Cruz (Av. Pando Esq. Calle San Juaquin s/n - Zona Este (Segundo Anillo)),"800-10-1610,71659430"
+152,59,,Santa Cruz -San Ignacio (Calle La Paz S/N - Entre Calle Libertad Y Calle Bolivar),"800-10-1610,71659423"
+153,59,,Santa Cruz - Camiri (Av Busch No 281 Zona Central a cuadra y media de la plaza),"800-10-1610,71659268"
+154,59,,Santa Cruz - Vallegrande (Calle Pucara S/N a media cuadra antes de llegar a la calle Chaco),"800-10-1610,71659438"
+155,59,,Santa Cruz - Montero (Calle Isaías Parada S/N a media cuadra de la plaza principal),"800-10-1610,71659935"
+156,59,,Santa Cruz - Puerto Suárez (Av. Bolivar No 87 entre Vanguardia y Velasco),"800-10-1610,71659431"
+157,59,,Tarija (Calle General Trigo 429 Entre Virginio Lema y 15 de abril a media cuadra plaza principal),"800-10-1610,71862512"
+158,59,,Tarija - Bermejo (Calle La Paz entre Cochabamba y Tarija S/N Barrio Central),"800-10-1610,71862594"
+159,59,,Tarija - Villa Montes (Calle Potosi No 259 Entre Av. Heroes del Chaco y Cochabamba),"800-10-1610,71862534"
+160,35,,Oficina del SLIM ubicada en la Av. 27 de Mayo (lado Restaurant Flamingos),
+161,61,2,CALLE HUGO ESTRADA Nº 94 ZONA MIRAFLORES,2220081
+162,62,7,"Bolivia, Santa Cruz, Seoane 132, Edificio Don Jorge Planta Baja (entre Libertad y 21 de Mayo)","+591-3-3375124,+591-3-3353057"
+163,62,3,"Bolivia, Cochabamba, Blanco Galindo 1117, Edificio San Miguel 1er Piso (pasando Puente Quillacollo)","+591-4-4661011,+591-4-4259297"
+164,62,4,"Bolivia, Oruro, Avenida 6 de Octubre 5939 (entre Adolfo Mier y Junín)",+591-2-5275528
+165,62,2,"Bolivia, El Alto, Villa Bolivar A, Avenida 6 de Marzo, Edificio Bella Vista 2do. piso, Of. 2C",+591-2-2433731
+166,62,1,"Bolivia, Sucre, Calle Loa 682, Edificio Aclo (esquina Ayacucho)",+591-72889323
+167,62,2,"Bolivia, La Paz, Sopocachi, Avenida 6 de Agosto 2592","+591-2-2432961,+591-2-2432927"
+168,63,,Calle Indaburo esquina Calle Colon S/N,"(591-2) 2177400,2201011"
+169,63,,Gerencia Departamental de Cochabamba Calle Jordán Nº 351,"4234003,4234004,4234006"
+170,63,,2º Anillo/Av. Trinidad Nº 706,"3339094,3321406,3343355"
+171,63,,Calle 6 de Octubre entre Sucre y Murguía - Nº 6259,5277206
+172,63,,Calle La Madrid E Nº 182,"6642037,6645696,6643604"
+173,63,,Calle Frías Nº 66,"6227443,6223817,6223876"
+174,63,,Calle Bolívar Nº 701 esq. Dalence,"6453870,6454448,6913283"
+175,63,,Av. Nicolás Suarez Nº 517,"4620588,4620138,4623252"
+176,63,,Av. 9 de Febrero s/n,8422065
+177,60,,Edificio Torre 2255.Mezzanine. Oficina 202 Avenida 6 de Agosto. Zona Sopocachi. Oficina Central La P,
+178,64,,"Calle José Saravia N°1600, esquina Calle Pioneros de Roschdale (a unos pasos del Ex Cine Ebro)","2129205,2123560"
+179,64,,SANTA CRUZ Calle Potosí N° 395 of. C entre Republiquetas y Warnes.,72027476
+180,64,,COCHABAMBA Av. Papa Paulo N° 1151 Edif. Torre Isos Oficina PB – C,72029108
+181,64,,"POTOSI Calle: Bustillos, Casi esquina Calle: 10 de noviembre",72031377
+182,64,,"ORURO Calle: ARCE, entre: VELASCO GALVARRO y AV 6 de octubre",72025311
+183,64,,"TARIJA Calle: Delgadillo, entre: Virginio y 15 de abril",72046631
+184,64,,Chuquisaca Calle Rene Calvo Arana N°59 entre la German Mendoza y Capriles Zona Estadium Patria,72026833
+185,66,2,"Calle Jaime Mendoza No 981 casi esquina Peñaranda, Zona Sur - San Miguel","2200720,2200730"
+186,62,,"Chile, Puerto Arica, Máximo Lira 389 (Planificación)","+56-58-2257875,+56-58-2252780"
+187,67,2,"Sopocachi, calle Pedro Salazar esquina Ándres Muñoz No. 631","2417575,64064094,800101718"
+188,69,2,"CALLE 13 DE CALACOTO, ENTRE AV. LOS SAUCES Y AV. COSTANERA, N° 8260","277-2266,2772299"
+189,70,,La plata y Bolivar,+59125252791
+190,72,,Av. camacho entre Bueno y Loayza 1471 edificio contiguo,2111103 280
+191,62,,"Chile, Puerto Arica, Máximo Lira 389(interior Terminal Puerto Arica)","+56-58-2257875,+56-58-2252780"
+192,73,,Estado Mayor General del Ejercito,71564187
+193,35,,Edificio Central GAMT | Calle Pedro de la Rocha esq. La Paz,"4621322,4621477,4629653"
+194,75,,"Edificio Servicio Nacional de Aerofotogrametria, Calle Reyes Ortiz, Nro 41, piso 4",2358587
+195,62,,"Bolivia, La Paz, Sopocachi, Lisimaco Gutierrez 342 (Transparencia)","800160020,+591-2-2432971,+591-2-2432947"
+196,76,,Sopocachi - Oficina Central Calle Andres Muñoz No 2564; ajam@autoridadminera.gob.bo,(591)-2-3104411
+197,77,,"Av. 20 de octubre, Edificio Torreluz No 2627, Planta Baja","591 2434415,591 2434435"
+198,62,,"Bolivia, Oruro, Carretera Internacional Tambo Quemado (Recinto A.N.B. Lagunas)",+591-78847902
+199,35,,Segunda Entrada Barrio Nueva Trinidad (detrás de la Estación de Bomberos de la Policía) Calle N° 2,
+200,81,3,AV. CIRCUNVALACION Y FINAL AV. AMERICA ESTE,800101102
+201,81,9,"ZONA 11 DE OCTUBRE, CALLE ALFONSO FERNANDEZ ZUMARA",800101102
+202,81,7,PRINCIPAL DE EMISION DE CEDULAS DE IDENTIDAD INDANA 3ER ANILLO Y AV. PIRAI Z. MERCADO ABASTO,800101102
+203,81,1,CALLE ORURO NRO. 470 ENTRE CALLES OBVIDIO CESPEDES Y AZURDUY ZONA TEATRO AL AIRE LIBRE,800101102
+204,81,6,"AV. INTEGRACION BARRIO GUADALQUIVIR, EDIFICIO MEGACENTER",800101102
+205,81,4,CALLE ALEJANDRO TARTAWOSKI ENTRE AVENIDA DEHENE ZONA SUD,800101102
+206,81,8,ZONA CENTRAL CALLE LA PAZ ESQUINA AVENIDA SANTA CRUZ NRO 299,800101102
+207,81,5,ZONA SAN CRISTOBAL CALLE FINAL SAGARNAGA,800101102
+208,81,2,ZONA NORTE CALLE BOLIVAR ESQUINA AV. SUCRE,800101102
+209,81,2,ZONA SOPOCACHI CALLE MUÑOZ CORNEJO ESQ. CALLE VINCENTI # 2808,800101102
+210,82,,"Calle Pedro Salazar esquina Andrés Muñoz (Edificio FNDR pisos 3, 4 y 5)",2184026
+211,55,,Av. Camacho No 1480 entre calles Bueno y Loayza,2110960
+212,83,2,"La Paz-Oficina Central: Plaza Isabel la Católica N° 2507, zona San Jorge.","2431919,2174444,2430028"
+213,83,1,"Sucre-Centro Defensorial: Calle Ayacucho entre calles Loa y Junín, planta baja Edificio (ex) ECOBOL.","6439774,6439776"
+214,83,3,Cochabamba - Centro Defensorial: Calle Colombia N° 364 casi Calle 25 de Mayo.,"4584505,4584506,4583800"
+215,83,4,"Oruro-Centro Defensorial: Pasaje Guachalla, Edificio Cámara de Comercio, Piso 3, oficina 307.","5112468,5117706"
+216,83,5,"Potosí-Centro Defensorial: Plaza Alonzo de Ibáñez N° 20, Galería el Siglo, Planta Baja Zona Central.",6230858
+217,83,6,"Tarija-Centro Defensorial: Calle Alejandro del Carpio 138, entre Campos y Colón, Barrio Las Panosas.",6113709
+218,83,2,El Alto - Centro Defensorial: Estación 6 de marzo (Jach’a Thaki) Línea Morada de Mi Teleférico.,2834449
+219,83,9,"Cobija-Centro Defensorial: Av. Tcnl. Enrique Fernandez Cornejo, frente a la plaza principal, centro.",8424841
+220,83,7,"Santa Cruz-Centro Defensorial: Av. Irala esq. Av. Ejército Nacional, Edif. Irala 585, Oficina 201.","3336288,3336287,3336286,3336289"
+221,83,2,"Trinidad - Centro Defensorial: Calle Pedro de la Rocha esq. calle La Paz Nº 59, Zona Central.",4629659
+222,84,4,ZONA SAN CRISTOBAL CALLE FINAL SAGARNAGA,800 101 102
+223,84,5,"AV. INTEGRACION BARRIO GUADALQUIVIR, EDIFICIO MEGACENTER",800 101 102
+224,84,1,"CALLE ORURO, ENTRE CALLES OVIDIO CESPEDES Y AZURDUY Nro. 400",800 101 102
+225,84,6,ZONA CENTRAL CALLE LA PAZ ESQUINA AVENIDA SANTA CRUZ NRO 299,800 101 102
+226,84,7,VENTURA MALL 4TO ANILLO Y AV. SAN MARTIN,800 101 102
+227,84,8,"AV. 20 DE OCTUBRE, EDIFICIO MOLLINEDO ZONA SAN PEDRO",800 101 102
+228,84,9,"ZONA 11 DE OCTUBRE, CALLE ALFONSO FERNANDEZ ZUMARA ENTRE AV. 9 DE FEBRERO",800 101 102
+229,84,2,AV. BLANCO GALINDO KM 6 1/2; 3 CUADRAS AL NORTE TRAS BALNEARIO MARINA DEL REY (AV. PANTALEON DALENCE,800 101 102
+230,84,2,CALLE ALEJANDRO TARTAWOSKI ENTRE AV. DEHENE ZONA SUD FRENTE A LA FACULTAD DE AGRONOMIA,800 101 102
+231,85,2,"SERECI La Paz y Nacional, Zona Central, Av. 16 de Julio – El Prado Nº 23 frente a Plaza Venezuela","2316226,2311535"
+232,85,3,"SERECI Cochabamba, Ciudad de Cochabamba, Av. Simón López N° 325 Zona Cala Cala",4430551
+233,85,4,"SERECI Oruro, Ciudad de Oruro, Calle la Plata y Aldana N°6356",5283084
+234,85,6,"SERECI Tarija, Ciudad de Tarija, Calle Campero entre La Madrid y Esq. Ingavi","6633554,6633555"
+235,85,7,"SERECI Santa Cruz, Ciudad Santa Cruz, calle Andrés Ibáñez #160",3365070
+236,85,8,"SERECI Beni, ciudad de Trinidad, Calle 9 de Abril esq. Gil Coímbra",4626218
+237,85,9,"SERECI Pando, C/Federico Román N° 72, Diag Plaza 11 de octubre Entre Av. Manuripi y C/Lucio Montero",8422687
+238,85,,"SERECI Chuquisaca, Ciudad Sucre, C/El Salvador 32 (Zona Barrio Petrolero entre Av. Emilio Medizabal)","4(64) 53697,4 (64) 56395"
+239,85,,"SERECI Potosí, Calle Pando S/N (centro ferial Potosí) entre calle San Alberto y Av. Sevilla",62-42881
+240,39,,Av. Sucre esquina calle Bolivar,
+241,85,,"Ciudad La Paz, Zona Sur Calle 25 Arturo Fortún Sanjinez Nro. 129, Frente al Hospital Los Pinos",73264582
+242,89,1,Calle España N° 79 Esq. San Alberto,4-6461606
+243,89,1,"Calle Kilometro 7, N° 282",4-6453640
+244,89,2,Calle Potosí N° 2,2-2406100
+245,89,2,"Zona 12 de octubre, calle Raúl Salmón N° 24 Of. 13, 3er piso",22821120
+246,89,5,Calle Junín N° 2,2-6223878
+247,89,8,Calle La Paz N° 131,3-4621444
+248,89,6,Calle General Trigo (Edificio Gonzales) N° 820,4-6642649
+249,89,9,Av. 9 de febrero N° 211,3-8424014
+250,89,7,Av. Monseñor Rivero Esq. 2do. Anillo (ex Banco BIDESA) N° 55,3-3346865
+251,89,4,Calle Junín N° 46,2-5250034
+252,89,3,Calle Jordán N° 224,4-4504626
+253,90,,"Av. Costanerita, entre Calle 3 y 4 #65 Edificio Torre Siete (Frente al Mercado de la Flores)",2184080
+254,90,,"Av. Salamanca N° 0625 esquina Lanza, Edificio CIC (Centro Internacional de Convenciones), Piso 2",2184080
+255,90,,Calle Aroma N° 740 Primer piso. Entre av. Uruguay y Calle Celso Castedo.,2184080
+256,90,,"Calle Junin Nro. 658 entre c. La Plata y Soria Galvarro, Edif. Torres Morgana Piso 11",2184080
+257,90,,Calle Oruro #509 entre Bolivar y Frias,2184080
+258,90,,Zona el Molino sobre la Calle La Madrid Nº 472 entre Calle Campero Y Gral. Trigo primer piso,2184080
+259,90,,"Calle Gregorio Mendizabal Nº 325, Zona Parque Bolivar",2184080
+260,90,,"Calle Nicolás Suárez entre c. Vaca Diez y Av. 6 de Agosto, Centro Comercial Plaza, Of. 15, 16 y 17",2184080
+261,90,,"Barrio Progreso, Avenida Bahia Nº 49, entre Avenida 9 de febrero y calle Ernesto Nishikawa Pardo.",2184080
+262,91,,Tribunal Supremo de Justicia: Calle Luis Paz Arce Nº 352 (ex. Pilinco) Zona Parque Bolivar,46453200
+263,91,,Tribunal Departamental de Justicia de Chuquisaca: Av. Venezuela Esq. Ladislao Cabrera.,46454400
+264,91,,Tribunal Departamental de Justicia de La Paz: Calle Genaro Sanginés esquina Potosí,22124690
+265,91,,Tribunal Departamental de Justicia de Cochabamba: Av. San Martin entre Jordán y Sucre.,44503888
+266,91,,Tribunal Departamental de Justicia de Tarija: Plaza Luis Paz C/ Daniel Campos entre Bolívar e Ingavi,46645196
+267,91,,"Juzgados Penales y OGP de Oruro: Calle Ayacucho N° 762, entre La Plata y Presidente Montes.",25252712
+268,91,,Tribunal Departamental de Justicia de Potosí: Av. Sevilla esquina Villazón (Zona Ferroviaria),"26223700,26223224"
+269,91,,Tribunal Departamental de Justicia del Beni: Av. Germán Bush Esq. Calle Joaquín de Sierra.,34620045
+270,91,,"Tribunal Departamental de Justicia de Pando: Av. 16 de Julio N° 152, Zona Miraflores.","38422302,38422330"
+271,91,,Palacio de Justicia de Santa Cruz: Av. Uruguay Esq. Monseñor Rivero.,33365454
+272,91,,"Centro Integrado de Justicia de Riberalta-Beni: Av. Simón Bolívar Esq. Av. Nogal, Barrio 25 de Mayo",4621743
+273,91,,"Palacio de Justicia de Yacuiba-Tarija: Calle Comercio, entre Juan XXIII y San Pedro, Zona Central",46645196
+274,91,,"Casa Judicial de Sacaba-Cochabamba: Calle Porvenir, entre Aroma y Padilla.",4503888
+275,91,,"Juzgados Penales y OGP de Quillacollo-Cbb.: Edif Rios, Calle 6 de Agosto y Cleomedes Blanco",4503888
+276,91,,"Edif. Judicial de El Alto-La Paz: Cruce Viacha, Av. Franco Valle y Av. Satélite, Zona 12 de Octubre.",2124690
+277,91,,Juzgados y OGP de Montero-Santa Cruz: Pasillo Ensueño entre Calle Primavera y Av. Kennedy.,3365454
+278,91,,"Juzgados Penales y OGP La Paz: Edif. Mumanal, Calle Bolívar entre Sucre e Indaburo.",22124690
+279,91,,"Casa Judicial Zona Sur-La Paz: Calle 12 de Calacoto N° 10, entre Ricardo Bustamante y Julio Patiño.",22124690
+280,88,,"Edif. Capitán Ravelo, Piso 5",
+281,92,1,Calle Eduardo Pereira Nro. 1 entre Aniceto Solares y José Álvarez Inmediaciones del Coliseo Cerrado,"4-6425090,4-6425091,46425092,46425515,4-6427830"
+282,88,2,Av. 16 de Julio Nº 1769 (El Prado). Edif. Ministerio de Justicia y Transparencia Institucional,2158900
+283,88,,Edif. Cámara Nacional de Comercio. (PISO 11),
+284,5,1,Av. Venezuela esquina Ladislao Cabrera,6461600
+285,94,,CALLE BOLIVAR ESQUINA INDABURO NUMER0 697,2203612
+286,95,2,LLALLAGUA: Calle Oruro N° 29 entre Bolívar y Cochabamba,2 5821538
+287,95,2,"EL ALTO: Av. Juan Pablo II Esquina Calle 6, No 75 (Altura de la Cruz Papal)","2153264,2153179,2152352"
+288,95,2,PUERTO SUAREZ: Av. 6 de Agosto N° 29 entre La Paz y Santa Cruz (media cuadra Plaza 10 de Noviembre),67290016
+289,95,3,SANTA CRUZ: Calle Andrés Ibañez Nº 241 entre 21 de Mayo y España,"3 3111695,3 338808"
+290,95,3,"CHAPARE: Calle Hans Grether N° 10, Villa Tunari",4136334
+291,95,4,"CHUQUISACA: Calle J.J. Pérez N° 602 Esquina Trinidad, Zona San Roque","4 6918054,4 6916115"
+292,95,5,"POTOSI: Av. Serrudo N° 143 casi esquina Arce, Edificio Renovación (interior)","2 6120805,2 6124744"
+293,95,5,"TARIJA: Calle lngavi N° 789 Esq. Ramón Rojas, El Molino","4 6116444,4 6112441"
+294,95,6,"YACUIBA: Juan XXII, entre Cornelio Rios y Martín Barroso","4 6822142,4 6827166"
+295,95,6,"MONTEAGUDO: Barrio Paraíso, Avenida Costanera, Sin Número",4 6473352
+296,95,7,PANDO: Calle Cochabamba N° 86 detrás del templo de Nuestra Señora del Pilar,3 8423888
+297,95,7,BENI: Calle Félix Pinto Saucedo N° 68 entre Nicolás Suarez y 18 de Noviembre,"3 4652200,3 4652401"
+298,95,8,"RIBERALTA: Av. Placido Méndez Nro. 948 edificio Hotel Campos, entre Placido Oyola y Cosme Gutiérrez",73993148
+299,95,8,LA PAZ: Calle Capitán Ravelo Nº 2329 Edificio Excélsior Piso 5.,
+300,95,9,"DESAGUADERO: Avenida la paz en plena esquina de la.calle Ballivián, cerca de la parada de minibus",73210241
+301,95,1,"YUNGAS: Calle Tocopilla Nro 4-B, Edificio COSAPAC, Piso 1, Zona Central",2 8243934
+302,95,2,COCHABAMBA: Calle 16 de Julio N° 680 Plazuela Constitución,"44140745,4 4140751"
+303,95,2,ORURO: Calle Soria Galvarro N° 5212 entre Tupiza y León (Plaza de La Ranchería),"2 5112471,2 5112927"
+304,96,,EDIFICIO CENTRO DE COMUNICACIONES LA PAZ,"2788901,800101140"
+305,97,1,Calle Loa Nº 672 entre c. Arenales y c. Ayacucho - Sucre,(591-4) 6912473
+306,97,2,Av. 16 de Julio Nº 1571 (El Prado) - La Paz,"(591-2) 2312401,(591-2) 2119331"
+307,97,3,"Av. Humboldt Nº 746, casi Esq. Distribuidor Cobija - Cochabamba",(591-4) 4142100
+308,97,4,Calle 12 de Octubre y final c. Catacora Nº 440 Zona Sud - Oruro,(591-2) 5111948
+309,97,5,"Calle Padilla N° 20 (pasaje Boulevard) entre calle Linares y Hoyos, Edif. “EL SIGLO” - Potosí",(591-2) 6122809
+310,97,8,"Calle Gil Coimbra Nº 50, entre Calle 18 de Noviembre y Santa Cruz - Trinidad",(591-3) 4652406
+311,97,9,Av. José Manuel Pando s/n esquina Av. 27 de Mayo - Cobija,(591-2) 6122809
+312,97,6,"Calle Cochabamba Nº 433 entre Av. Santa Cruz y Ballivian, zona Central - Yacuiba",(591-4) 6831670
+313,97,3,"Calle Los Pinos esq. Calle Las Palmas, plaza principal de Chimoré (Lado Norte), S/N - Chimore",(591-4) 4136859
+314,97,2,"Calle Máximo Henicke esq. calle Dr. Martínez, S/N, zona Central - Riberalta",(591-3) 8523295
+315,97,,"Dirección: Av. 6 de Agosto, N°2905 - La Paz",
+316,97,,"Edif. Torre León Bloque A Of. A-17, Av. 6 de Marzo, N° 450 zona 12 de Octubre - El ALto",(591-2) 2119331
+317,97,,"Edif. Millennial Tower N° 949, Calle 21 de Mayo (entre Busch y Cañada Strongest) - Santa Cruz",(591-3) 3111291
+318,97,,"Calle Angel Mariano Cuellar, Entre Bolivar y Sucre. Nro. 121 - Montero",
+319,97,,"Calle Bolívar N° 327, esq. Calle Méndez; Edif. sin nombre Piso 1, Of. Nº 2, (zona Central) - Tarija",(591-4) 6113702
+320,98,,La Paz,"2114757,2150137"
+321,98,,SANTA CRUZ,3122444
+322,98,,COCHABAMBA,"4508263,4264033"
+323,98,,CHUQUISACA,46911914
+324,98,,TARIJA,639441
+325,98,,POTOSI,26124723
+326,98,,ORURO,5111963
+327,98,,BENI,33122444
+328,98,,PANDO,8424750
+329,98,,EL ALTO,22115349
+330,85,,"Ciudad La Paz, Teleférico Celeste (Planta Baja), Estación El Prado, pasaje Marina Núñez del Prado",76710768
+331,102,,"Avenida Sucre, esquina Ramon Loayza N° 810",2283013
+332,104,,"Av. Mariscal Santa Cruz No. 1392, Edif. Cámara de Comercio Piso 16","2310801,2310554"
+333,107,,Calle Destacamento 111 Nro. 462,"64-53136,64-53135"
+334,110,,Cll. Calama 107,26223227
+335,109,,Calle capitán Ravelo predios de la escuela de salud zona sopocachi #2199,2440122
+336,73,,DISTRITO GEOGRÁFICO LA PAZ,72007789
+337,113,,Av. 6 de agosto Nro. 2577 Edificio Las Dos Torres Piso 2,2152400
+338,114,4,Calle Murguia y Pagador Nº 6279,5284729
+339,116,,"C/ Claudio Sanjinez, edificio: INSO, ZONA MIRAFLORES BAJO, frente al Instituto Nacional del Torax",2245414
+340,117,6,"Cale Oconor esquina ingavi,Calle Celedonio avila Campus Universitario","46644913,46672989"
+341,3,,"Calle AURELIO MELEAN #0487, DETRÁS DE LA ESCUELA TÉCNICA DE SALUD",
+342,118,8,Av. Cipriano Barace esq. Av. La Salle N°668,34622425
+343,84,3,ZONA SOPOCACHI CALLE MUÑOZ CORNEJO ESQ. CALLE VINCENTI # 2808,800 101 102
+344,105,,"Avenida Mariscal Santa Cruz, esq. Oruro, Palacio de Comunicaciones, Piso 11 y 15",2189000
+345,25,,Distrito Comercial Santa Cruz,3524133
+346,25,,Distrito Comercial Oruro,"25256344,25275854"
+347,25,,Distrito Comercial Potosí,"6243832,6243841"
+348,25,,Distrito Comercial Tarija,6645880
+349,25,,Distrito Comercial Centro (Cochabamba),4760128
+350,25,,Distrito Comercial Chuquisaca,6462608
+351,25,,Distrito Comercial Amazónico,8523463
+352,25,,Distrito Comercial La Paz,2176371
+353,94,,Edificio Ministerio de Defensa Nº 2502,"2432525,2610400"
+354,94,,"La Paz, Av. Saavedra entre la calle Díaz Romero, Instalaciones de la Intendencia Central de las Fuer",2221193
+355,94,,"Oficina de la Unidad Boliviana de Pesca Maritima, Edificio del Ministerio de Defensa","2610631,2610469,+591 72057878"
+356,94,,"Oficina Unidad de Puertos y Vias Navegables, Av. Saavedra entre la calle Díaz Romero, Intendencia",2913542
+357,120,,LA PAZ ZONA CALACOTO CALLE 11 ESQUINA SANCHEZ BUSTAMANTE,2916371
+358,121,2,Av. Mcal. Santa Cruz - Edif. Centro de Comunicaciones La Paz Piso 8,"2159800,2159811,800 107 222"
+359,122,,Oficina Central La Paz Av. Arce No 2631 - Edificio Multicine Piso 9,"2444450,800100272"
+360,122,,Regional Santa Cruz Aeropuerto El Trompillo Calle Plácido Molina Hangar No 76,"33546064,33546065"
+361,122,,Regional Cochabamba Final Ayopaya No 1308 Zona Jaihuaico,"44590837,44591983"
+362,122,,Regional Trinidad Calle Ejército entre Antonio J. de Sucre y Antonio Vaca Diez,34622655
+363,122,,Regional Tarija Aeropuerto Oriel Lea Plaza,46645996
+364,122,,Sub Regional Sucre Aeropuerto Alcantarí,46933125
+365,122,,Sub Regional Riberalta Aeropuerto Selin Zeitum López,38522517
+366,122,,Sub Regional Cobija Aeropuerto Cap. Anibal Arab Fadul,38423966
+367,122,,Sub Regional Guayaramerín Avenida Beni entre Sucre y 25 de Mayo,38553011
+368,122,,Sub Regional Puerto Suárez Aeropuerto Salvador Ogaya,39762847
+369,122,,Sub Regional Oruro Aeropuerto Internacional Tcnl. Juan Mendoza Bermúdez,67902706
+370,122,,Sub Regional Potosí Aeropuerto Capitán Nicolás Rojas,71821161
+371,122,,Sub Regional Uyuni Aeropuerto La Joya Andina,67900485
+372,122,,Sub Regional Chimoré Aeropuerto de Chimoré,72914970
+373,122,,Sub Regional Rurrenabaque Aeropuerto Rurrenabaque,73582938
+374,122,,Sub Regional Santa Ana de Yacuma Aeropuerto Santa Ana de Yacuma,34842331
+375,122,,Sub Regional Yacuiba Terminal Aeroportuaria Yacuiba,46825041
+376,121,2,Av. 20 de Octubre N° 1829 esq. Landaeta,"2494544,2495043"
+377,121,7,Av. Roca y Coronado N| 950 entre 3° y 4° anillo frente Hotel Buganvillas,"3547031,3579157"
+378,121,5,Av. Sargento Flores N|5 Prolongación Velasco Galvarro,26230171
+379,121,3,Av. Villazon Km 1 1/2 N° 2345 Edif. SNC 3er. Piso,"4492264,4492265"
+380,121,4,Av. Velasco Galvarro N° 5260 entre 1° de Noviembre y Leon,5282677
+381,121,6,Av. Julio Arce esq. Manuel Alvarez s/n,6647918
+382,121,9,Calle 6 de Junio N° 243 Barrio Nazaria,"8423560,8423685"
+383,121,1,Calle Urculio N° 49 Zona Central,6437942
+384,121,8,Calle Lazaro de Rivero esq. Batelón N° 190,"4620918,4621677,4628923"
+385,9,,"Edificio Centro de Comunicaciones La Paz, Viceministerio de Transporte, Piso 10",
+386,123,2,Oficina Central: Calle Campos N°233 entre Av. 6 de Agosto y Av. Arce,800-10-6505
+387,123,3,"Oficina Regional: Av. Villazón Km 4, C. San Antonio de Padua (plena esquina) zona Quintanilla",4315547
+388,123,4,Oficina Regional: Calle Sucre entre Arica e Iquique N° 775,5285162
+389,123,5,Oficina: C. Zambrana N° 159 entre Salguero y 4 de octubre (detrás de la escuela Enrique Viaña),2146367
+390,123,6,"Oficina Regional: Av. La Paz barrio Andaluz, zona Lourdes",2146367
+391,123,7,Oficina Regional: Zona La Barranca Av. Nueva Asunción N° 697 esq. calle Incahuasi,3112508
+392,123,1,"Oficina Regional: C. Albino Cuellar N° 14, Z. Alto Delicias cerca al col. Marcelo Quiroga Santa Cruz",
+393,123,,Oficina Punata (Cochabamba): Av. Juan Manuel Sánchez entre C. Pichincha y C. 6 de Junio.,
+394,123,,"Oficina Montero (Santa Cruz): C. 19 de abril (ex C. Amador Parada), entre C. Bs. Aires y C. Arenales",
+395,123,,Regional La Paz: Cruce Villa Adela carretera a Viacha esquina calle Sucre N°21 frente al puente.,2146367
+396,124,,"Zona Lajas tambo s/n, detrás del Hospital San Pedro Claver",464-36564
+397,35,,Edif. Stria Mcpal de Finanzas y Administración | Calle Pedro de la Rocha entre La Paz y Mamore,
