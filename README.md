@@ -1,72 +1,80 @@
 # Proyecto Final – Base de Datos I (UCB Cochabamba, Gestión 2-2026)
 
-**Proyecto integrador:** de datos no normalizados a una base de datos relacional.
-**Defensa:** martes 15 de diciembre de 2026.
+**Proyecto:** de datos no normalizados a una base de datos relacional – Trámites del Estado boliviano (portal gob.bo).
+**Docente:** Mauricio Quezada · **Defensa:** martes 15 de diciembre de 2026.
 
-## Integrantes y responsabilidades
+## Integrantes
 
-| # | Integrante | Rol | Carpetas / archivos a su cargo |
-|---|---|---|---|
-| 1 | _(nombre)_ | Datos: fuente, limpieza y carga | `datos/`, `scripts/transformacion/`, `scripts/02_carga_datos.sql` |
-| 2 | _(nombre)_ | Modelado y normalización | `diagramas/`, `informe/normalizacion.md`, `informe/diccionario_datos.md` |
-| 3 | _(nombre)_ | DDL, vistas y funciones | `scripts/01_creacion_esquema.sql`, `03_vistas.sql`, `04_funciones.sql`, este README |
-| 4 | _(nombre)_ | Triggers, procedimientos y pruebas | `scripts/05_triggers.sql`, `06_procedimientos.sql`, `07_pruebas.sql`, `informe/` final |
+| Integrante | Rol | Evidencia principal |
+|---|---|---|
+| Mariana Pinto | Modelado, normalización y coordinación | `informe/`, `diagramas/`, `scripts/01`–`07`, `scripts/transformacion/` |
+| Diego Padilla | Datos: diagnóstico de calidad y limpieza en SQL | `aportes/diego/` |
+| Sebastian Florero | SQL A: DDL, vistas, funciones, guía de instalación | `aportes/sebastian/` |
+| Cristian Valdez | SQL B: triggers, procedimientos y pruebas | cambios en `scripts/05`–`07`, `informe/matriz_pruebas.md` |
+
+Detalle: `CONTRIBUCIONES.md` y el historial de commits.
 
 ## Estructura
 
 ```
 datos/
-  original/        -> copia SIN modificar del dataset
-  transformados/   -> datos limpios listos para cargar
-diagramas/         -> DER conceptual, Barker, esquema relacional
+  original/gobbo_tramites_pre.csv   -> dataset original SIN modificar (CC BY 4.0)
+  transformados/                    -> 17 CSV limpios (uno por tabla) + reporte_limpieza.md
+diagramas/                          -> der.png, barker.png, barker.drawio, der_conceptual.md
 scripts/
-  transformacion/  -> scripts de limpieza (Python/SQL)
-  01_creacion_esquema.sql
-  02_carga_datos.sql
-  03_vistas.sql
-  04_funciones.sql
-  05_triggers.sql
-  06_procedimientos.sql
-  07_pruebas.sql
-informe/           -> secciones del informe y PDF final
-evidencias/        -> capturas y resultados de ejecución
-CONTRIBUCIONES.md  -> registro de aportes de cada integrante
+  transformacion/transformar.py     -> limpieza y transformación reproducible (Python 3)
+  01_creacion_esquema.sql           -> base tramites_bo y 17 tablas
+  02_carga_datos.sql                -> carga de datos + verificación de conteos
+  03_vistas.sql                     -> 4 vistas
+  04_funciones.sql                  -> 4 funciones
+  05_triggers.sql                   -> tabla auditoria_costo + 6 triggers
+  06_procedimientos.sql             -> 4 procedimientos almacenados
+  07_pruebas.sql                    -> 47 pruebas automáticas y matriz de resultados
+informe/                            -> normalización, diccionario de datos, matriz de pruebas
+evidencias/                         -> capturas y salidas de ejecución
+respaldo/tramites_bo_respaldo.sql   -> exportación completa (mysqldump) de la base
+aportes/                            -> versiones alternativas hechas por integrantes
+                                       (no forman parte de la instalación)
+CONTRIBUCIONES.md                   -> registro de aportes individuales
 ```
 
 ## Requisitos
 
-- SGBD principal: **MySQL 8.0** (los scripts deben correr ahí; PostgreSQL como alternativa)
-- Otros: _(Python 3.x + pandas, si se usa para la limpieza)_
+| Componente | Versión |
+|---|---|
+| MySQL Community Server | **8.4.11 LTS** (InnoDB, utf8mb4) |
+| Cliente `mysql` | incluido con el servidor |
+| Python 3 | solo para regenerar los datos limpios (sin librerías extra) |
 
 ## Reconstruir la base desde cero
 
-**Opcional – volver a generar los datos limpios** (necesita Python 3, sin librerías extra):
+**Opcional – regenerar los datos limpios:**
 
 ```
 python scripts/transformacion/transformar.py
 ```
 
-Esto lee `datos/original/gobbo_tramites_pre.csv` y vuelve a crear `datos/transformados/*.csv`, `datos/transformados/reporte_limpieza.md` y `scripts/02_carga_datos.sql`.
+**Crear, cargar y probar** (PowerShell, en la carpeta del proyecto):
 
-**En MySQL 8** (Workbench: *File → Open SQL Script* y ejecutar con el rayo ⚡; o en terminal: `mysql -u root -p < archivo.sql`), en este orden:
+```powershell
+& "C:\Program Files\MySQL\MySQL Server 8.4\bin\mysql.exe" -u root -p --default-character-set=utf8mb4 --table -e "source scripts/01_creacion_esquema.sql; source scripts/02_carga_datos.sql; source scripts/03_vistas.sql; source scripts/04_funciones.sql; source scripts/05_triggers.sql; source scripts/06_procedimientos.sql; source scripts/07_pruebas.sql"
+```
 
-1. `scripts/01_creacion_esquema.sql` → crea la base `tramites_bo` y las 17 tablas
-2. `scripts/02_carga_datos.sql` → carga los datos; al final muestra una tabla de verificación (todo debe decir **OK**)
-3. `scripts/03_vistas.sql`
-4. `scripts/04_funciones.sql`
-5. `scripts/05_triggers.sql`
-6. `scripts/06_procedimientos.sql`
-7. `scripts/07_pruebas.sql` (verificación)
+Los scripts 04–07 usan `DELIMITER`, por eso se ejecutan con el cliente `mysql` (algunas versiones de Workbench no lo interpretan).
+
+**Alternativa – restaurar el respaldo:**
+
+```powershell
+& "C:\Program Files\MySQL\MySQL Server 8.4\bin\mysql.exe" -u root -p --default-character-set=utf8mb4 -e "CREATE DATABASE IF NOT EXISTS tramites_bo; USE tramites_bo; source respaldo/tramites_bo_respaldo.sql"
+```
+
+## Verificación
+
+- Al final de `02`: las tablas de la verificación dicen **OK** (1.315 trámites).
+- Al final de `07`: **47 PASA**, 0 FALLA.
 
 ## Fuente de datos
 
-- Nombre: **Trámites del portal único de trámites de Bolivia (gob.bo)**. 1.315 trámites de 125 instituciones, 26 columnas (archivo `gobbo_tramites_pre.csv`)
-- Enlace: https://huggingface.co/datasets/strymsg/gob.bo (datos originales del portal https://www.gob.bo)
-- Fecha de consulta: 12/12/2026
-- Licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
-
-## Reglas del equipo
-
-- Cada uno trabaja en sus archivos y hace commits con mensajes claros (`git pull` antes de empezar).
-- **El esquema se congela el sábado 12 al mediodía.** Si alguien necesita cambiar una tabla, debe avisar en el grupo.
-- Todos deben entender el proyecto completo: la defensa (40 %) es individual.
+- **Trámites del portal único de trámites de Bolivia (gob.bo)** – 1.315 trámites, 26 columnas.
+- https://huggingface.co/datasets/strymsg/gob.bo (datos del portal https://www.gob.bo)
+- Licencia: Creative Commons Attribution 4.0 (CC BY 4.0) · Consultado: 12/12/2026
