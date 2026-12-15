@@ -1,4 +1,4 @@
-# Proyecto Final – Base de Datos I (UCB Cochabamba, Gestión 2-2026)
+﻿# Proyecto Final – Base de Datos I (UCB Cochabamba, Gestión 2-2026)
 
 **Proyecto:** de datos no normalizados a una base de datos relacional – Trámites del Estado boliviano (portal gob.bo).
 **Docente:** Mauricio Quezada · **Defensa:** martes 15 de diciembre de 2026.
@@ -42,7 +42,7 @@ CONTRIBUCIONES.md                   -> registro de aportes individuales
 
 | Componente | Versión |
 |---|---|
-| MySQL Community Server | **8.4.11 LTS** (InnoDB, utf8mb4) |
+| MySQL Community Server | **8.4.13 LTS** (InnoDB, utf8mb4) |
 | Cliente `mysql` | incluido con el servidor |
 | Python 3 | solo para regenerar los datos limpios (sin librerías extra) |
 
@@ -78,3 +78,4 @@ Los scripts 04–07 usan `DELIMITER`, por eso se ejecutan con el cliente `mysql`
 - **Trámites del portal único de trámites de Bolivia (gob.bo)** – 1.315 trámites, 26 columnas.
 - https://huggingface.co/datasets/strymsg/gob.bo (datos del portal https://www.gob.bo)
 - Licencia: Creative Commons Attribution 4.0 (CC BY 4.0) · Consultado: 12/12/2026
+
